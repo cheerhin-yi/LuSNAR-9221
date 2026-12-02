@@ -1,0 +1,87 @@
+[stock 2026-11-23 16:12:52] gate PASS: available=54160MiB PSI=0%
+[stock 2026-11-23 16:12:52] stock train start run=segformer_b2_stock_20k_trial2k iters=2000 batch=48 workers=6 trial=1
+WARNING:__main__:
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmengine/utils/dl_utils/setup_env.py:56: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmengine/utils/dl_utils/setup_env.py:56: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/mnt/data/LuSNAR_Seg/official_split_compare/stock_repro/scripts/train.py", line 104, in <module>
+    main()
+  File "/mnt/data/LuSNAR_Seg/official_split_compare/stock_repro/scripts/train.py", line 93, in main
+    runner = Runner.from_cfg(cfg)
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmengine/runner/runner.py", line 462, in from_cfg
+    runner = cls(
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmengine/runner/runner.py", line 403, in __init__
+    self._log_env(env_cfg)
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmengine/runner/runner.py", line 2368, in _log_env
+    env = collect_env()
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmengine/utils/dl_utils/collect_env.py", line 73, in collect_env
+Traceback (most recent call last):
+  File "/mnt/data/LuSNAR_Seg/official_split_compare/stock_repro/scripts/train.py", line 104, in <module>
+    main()
+  File "/mnt/data/LuSNAR_Seg/official_split_compare/stock_repro/scripts/train.py", line 93, in main
+    runner = Runner.from_cfg(cfg)
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmengine/runner/runner.py", line 462, in from_cfg
+    runner = cls(
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmengine/runner/runner.py", line 403, in __init__
+    self._log_env(env_cfg)
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmengine/runner/runner.py", line 2368, in _log_env
+    env = collect_env()
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmengine/utils/dl_utils/collect_env.py", line 73, in collect_env
+        CUDA_HOME = _get_cuda_home()CUDA_HOME = _get_cuda_home()
+
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmengine/utils/dl_utils/collect_env.py", line 25, in _get_cuda_home
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmengine/utils/dl_utils/collect_env.py", line 25, in _get_cuda_home
+    from torch.utils.cpp_extension import CUDA_HOME
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/torch/utils/cpp_extension.py", line 25, in <module>
+    from torch.utils.cpp_extension import CUDA_HOME
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/torch/utils/cpp_extension.py", line 25, in <module>
+    from pkg_resources import packaging  # type: ignore[attr-defined]
+ModuleNotFoundError: No module named 'pkg_resources'
+    from pkg_resources import packaging  # type: ignore[attr-defined]
+ModuleNotFoundError: No module named 'pkg_resources'
+ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 0 (pid: 26822) of binary: /home/cui/miniconda3/envs/lusnar_stock/bin/python
+Traceback (most recent call last):
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/torch/distributed/run.py", line 798, in <module>
+    main()
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 346, in wrapper
+    return f(*args, **kwargs)
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/torch/distributed/run.py", line 794, in main
+    run(args)
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/torch/distributed/run.py", line 785, in run
+    elastic_launch(
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 134, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 250, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/mnt/data/LuSNAR_Seg/official_split_compare/stock_repro/scripts/train.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-11-23_16:13:03
+  host      : cui-System-Product-Name
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 26823)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-11-23_16:13:03
+  host      : cui-System-Product-Name
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 26822)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+[stock 2026-11-23 16:13:04] stock train end run=segformer_b2_stock_20k_trial2k exit=1

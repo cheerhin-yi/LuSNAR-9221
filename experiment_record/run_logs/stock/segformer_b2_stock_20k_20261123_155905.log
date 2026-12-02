@@ -1,0 +1,4 @@
+[stock 2026-11-23 15:59:05] gate PASS: available=54145MiB PSI=0%
+[stock 2026-11-23 15:59:05] stock train start run=segformer_b2_stock_20k_trial2k iters=2000 batch=48 workers=6 trial=1
+/home/cui/miniconda3/envs/lusnar_stock/bin/python: can't open file '/mnt/data/LuSNAR_Seg/tools/train.py': [Errno 2] No such file or directory
+[stock 2026-11-23 15:59:05] stock train end run=segformer_b2_stock_20k_trial2k exit=2

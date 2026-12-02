@@ -1,0 +1,1307 @@
+[stock 2026-11-24 11:06:09] gate PASS: available=52182MiB PSI=0%
+[stock 2026-11-24 11:06:09] stock train start run=segformer_b2_stock_20k iters=20000 batch=24 workers=6 trial=0
+WARNING:__main__:
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmengine/utils/dl_utils/setup_env.py:56: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmengine/utils/dl_utils/setup_env.py:56: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/torch/utils/cpp_extension.py:25: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import packaging  # type: ignore[attr-defined]
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/torch/utils/cpp_extension.py:25: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import packaging  # type: ignore[attr-defined]
+11/24 11:06:26 - mmengine - INFO - 
+------------------------------------------------------------
+System environment:
+    sys.platform: linux
+    Python: 3.10.22 (main, Oct 29 2026, 20:33:25) [GCC 14.3.0]
+    CUDA available: True
+    MUSA available: False
+    numpy_random_seed: 42
+    GPU 0,1: NVIDIA GeForce RTX 4090
+    CUDA_HOME: None
+    GCC: gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+    PyTorch: 2.0.1+cu118
+    PyTorch compiling details: PyTorch built with:
+  - GCC 9.3
+  - C++ Version: 201703
+  - Intel(R) oneAPI Math Kernel Library Version 2022.2-Product Build 20220804 for Intel(R) 64 architecture applications
+  - Intel(R) MKL-DNN v2.7.3 (Git Hash 6dbeffbae1f23cbbeae17adb7b5b13f1f37c080e)
+  - OpenMP 201511 (a.k.a. OpenMP 4.5)
+  - LAPACK is enabled (usually provided by MKL)
+  - NNPACK is enabled
+  - CPU capability usage: AVX2
+  - CUDA Runtime 11.8
+  - NVCC architecture flags: -gencode;arch=compute_37,code=sm_37;-gencode;arch=compute_50,code=sm_50;-gencode;arch=compute_60,code=sm_60;-gencode;arch=compute_70,code=sm_70;-gencode;arch=compute_75,code=sm_75;-gencode;arch=compute_80,code=sm_80;-gencode;arch=compute_86,code=sm_86;-gencode;arch=compute_90,code=sm_90
+  - CuDNN 8.7
+  - Magma 2.6.1
+  - Build settings: BLAS_INFO=mkl, BUILD_TYPE=Release, CUDA_VERSION=11.8, CUDNN_VERSION=8.7.0, CXX_COMPILER=/opt/rh/devtoolset-9/root/usr/bin/c++, CXX_FLAGS= -D_GLIBCXX_USE_CXX11_ABI=0 -fabi-version=11 -Wno-deprecated -fvisibility-inlines-hidden -DUSE_PTHREADPOOL -DNDEBUG -DUSE_KINETO -DLIBKINETO_NOROCTRACER -DUSE_FBGEMM -DUSE_QNNPACK -DUSE_PYTORCH_QNNPACK -DUSE_XNNPACK -DSYMBOLICATE_MOBILE_DEBUG_HANDLE -O2 -fPIC -Wall -Wextra -Werror=return-type -Werror=non-virtual-dtor -Werror=bool-operation -Wnarrowing -Wno-missing-field-initializers -Wno-type-limits -Wno-array-bounds -Wno-unknown-pragmas -Wunused-local-typedefs -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -Wno-strict-overflow -Wno-strict-aliasing -Wno-error=deprecated-declarations -Wno-stringop-overflow -Wno-psabi -Wno-error=pedantic -Wno-error=redundant-decls -Wno-error=old-style-cast -fdiagnostics-color=always -faligned-new -Wno-unused-but-set-variable -Wno-maybe-uninitialized -fno-math-errno -fno-trapping-math -Werror=format -Werror=cast-function-type -Wno-stringop-overflow, LAPACK_INFO=mkl, PERF_WITH_AVX=1, PERF_WITH_AVX2=1, PERF_WITH_AVX512=1, TORCH_DISABLE_GPU_ASSERTS=ON, TORCH_VERSION=2.0.1, USE_CUDA=ON, USE_CUDNN=ON, USE_EXCEPTION_PTR=1, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_MKL=ON, USE_MKLDNN=ON, USE_MPI=OFF, USE_NCCL=1, USE_NNPACK=ON, USE_OPENMP=ON, USE_ROCM=OFF, 
+
+    TorchVision: 0.15.2+cu118
+    OpenCV: 5.1.0
+    MMEngine: 0.10.7
+
+Runtime environment:
+    cudnn_benchmark: True
+    mp_cfg: {'mp_start_method': 'fork', 'opencv_num_threads': 0}
+    dist_cfg: {'backend': 'nccl'}
+    seed: 42
+    deterministic: False
+    diff_rank_seed: True
+    Distributed launcher: pytorch
+    Distributed training: True
+    GPU number: 2
+------------------------------------------------------------
+
+11/24 11:06:26 - mmengine - INFO - Config:
+auto_scale_lr = dict(base_batch_size=16, enable=False)
+crop_size = (
+    512,
+    512,
+)
+custom_imports = dict(
+    allow_failed_imports=False, imports=[
+        'lusnar_stock_dataset',
+    ])
+data_preprocessor = dict(
+    bgr_to_rgb=True,
+    mean=[
+        123.675,
+        116.28,
+        103.53,
+    ],
+    pad_val=0,
+    seg_pad_val=255,
+    size=(
+        512,
+        512,
+    ),
+    std=[
+        58.395,
+        57.12,
+        57.375,
+    ],
+    type='SegDataPreProcessor')
+data_root = '/mnt/data/LuSNAR_Seg/official_split_compare/data/train'
+default_hooks = dict(
+    checkpoint=dict(
+        by_epoch=False, interval=1000, max_keep_ckpts=3,
+        type='CheckpointHook'),
+    logger=dict(interval=50, log_metric_by_epoch=False, type='LoggerHook'),
+    param_scheduler=dict(type='ParamSchedulerHook'),
+    sampler_seed=dict(type='DistSamplerSeedHook'),
+    timer=dict(type='IterTimerHook'))
+default_scope = 'mmseg'
+env_cfg = dict(
+    cudnn_benchmark=True,
+    dist_cfg=dict(backend='nccl'),
+    mp_cfg=dict(mp_start_method='fork', opencv_num_threads=0))
+launcher = 'pytorch'
+log_config = dict(
+    hooks=[
+        dict(type='TextLoggerHook'),
+    ], interval=50)
+log_processor = dict(by_epoch=False, type='LogProcessor', window_size=50)
+model = dict(
+    backbone=dict(
+        drop_path_rate=0.1,
+        embed_dims=64,
+        init_cfg=dict(
+            checkpoint=
+            '/mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth',
+            type='Pretrained'),
+        num_heads=[
+            1,
+            2,
+            5,
+            8,
+        ],
+        num_layers=[
+            3,
+            4,
+            6,
+            3,
+        ],
+        type='MixVisionTransformer'),
+    data_preprocessor=dict(
+        bgr_to_rgb=True,
+        mean=[
+            123.675,
+            116.28,
+            103.53,
+        ],
+        pad_val=0,
+        seg_pad_val=255,
+        size=(
+            512,
+            512,
+        ),
+        std=[
+            58.395,
+            57.12,
+            57.375,
+        ],
+        type='SegDataPreProcessor'),
+    decode_head=dict(
+        align_corners=False,
+        channels=768,
+        dropout_ratio=0.1,
+        in_channels=[
+            64,
+            128,
+            320,
+            512,
+        ],
+        in_index=[
+            0,
+            1,
+            2,
+            3,
+        ],
+        loss_decode=dict(
+            loss_weight=1.0, type='CrossEntropyLoss', use_sigmoid=False),
+        num_classes=5,
+        type='SegformerHead'),
+    test_cfg=dict(mode='whole'),
+    train_cfg=dict(),
+    type='EncoderDecoder')
+optim_wrapper = dict(
+    clip_grad=None,
+    loss_scale='dynamic',
+    optimizer=dict(
+        betas=(
+            0.9,
+            0.999,
+        ), lr=6e-05, type='AdamW', weight_decay=0.01),
+    paramwise_cfg=dict(
+        custom_keys=dict(
+            backbone=dict(lr_mult=1.0),
+            decode_head=dict(lr_mult=10.0),
+            norm=dict(decay_mult=0.0))),
+    type='AmpOptimWrapper')
+pair_list = '/mnt/data/LuSNAR_Seg/official_split_compare/stock_repro/lists/train_scenes_idx.txt'
+param_scheduler = [
+    dict(
+        begin=0, by_epoch=False, end=1500, start_factor=1e-06,
+        type='LinearLR'),
+    dict(
+        begin=1500,
+        by_epoch=False,
+        end=20000,
+        eta_min=0.0,
+        power=1.0,
+        type='PolyLR'),
+]
+pretrain = '/mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth'
+randomness = dict(deterministic=False, diff_rank_seed=True, seed=42)
+resume = False
+test_cfg = None
+train_cfg = dict(max_iters=20000, type='IterBasedTrainLoop', val_interval=None)
+train_dataloader = dict(
+    batch_size=24,
+    dataset=dict(
+        data_root=None,
+        img_suffix='.png',
+        pair_list=
+        '/mnt/data/LuSNAR_Seg/official_split_compare/stock_repro/lists/train_scenes_idx.txt',
+        pipeline=[
+            dict(type='LoadImageFromFile'),
+            dict(type='LoadAnnotations'),
+            dict(keep_ratio=False, scale=(
+                1024,
+                1024,
+            ), type='Resize'),
+            dict(
+                cat_max_ratio=0.75, crop_size=(
+                    512,
+                    512,
+                ), type='RandomCrop'),
+            dict(prob=0.5, type='RandomFlip'),
+            dict(type='PhotoMetricDistortion'),
+            dict(type='PackSegInputs'),
+        ],
+        reduce_zero_label=False,
+        seg_map_suffix='.png',
+        type='LuSNARStockDataset'),
+    num_workers=6,
+    persistent_workers=True,
+    sampler=dict(shuffle=True, type='InfiniteSampler'))
+train_pipeline = [
+    dict(type='LoadImageFromFile'),
+    dict(type='LoadAnnotations'),
+    dict(keep_ratio=False, scale=(
+        1024,
+        1024,
+    ), type='Resize'),
+    dict(cat_max_ratio=0.75, crop_size=(
+        512,
+        512,
+    ), type='RandomCrop'),
+    dict(prob=0.5, type='RandomFlip'),
+    dict(type='PhotoMetricDistortion'),
+    dict(type='PackSegInputs'),
+]
+val_cfg = None
+vis_backends = [
+    dict(type='LocalVisBackend'),
+]
+visualizer = dict(
+    name='visualizer',
+    type='SegLocalVisualizer',
+    vis_backends=[
+        dict(type='LocalVisBackend'),
+    ])
+work_dir = '/mnt/data/LuSNAR_Seg/official_split_compare/stock_repro/work_dirs/segformer_b2_stock_20k'
+
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmseg/models/builder.py:36: UserWarning: ``build_loss`` would be deprecated soon, please use ``mmseg.registry.MODELS.build()`` 
+  warnings.warn('``build_loss`` would be deprecated soon, please use '
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmseg/models/losses/cross_entropy_loss.py:250: UserWarning: Default ``avg_non_ignore`` is False, if you would like to ignore the certain label and average loss over non-ignore labels, which is the same with PyTorch official cross_entropy, set ``avg_non_ignore=True``.
+  warnings.warn(
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmseg/models/builder.py:36: UserWarning: ``build_loss`` would be deprecated soon, please use ``mmseg.registry.MODELS.build()`` 
+  warnings.warn('``build_loss`` would be deprecated soon, please use '
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmseg/models/losses/cross_entropy_loss.py:250: UserWarning: Default ``avg_non_ignore`` is False, if you would like to ignore the certain label and average loss over non-ignore labels, which is the same with PyTorch official cross_entropy, set ``avg_non_ignore=True``.
+  warnings.warn(
+11/24 11:06:28 - mmengine - INFO - Hooks will be executed in the following order:
+before_run:
+(VERY_HIGH   ) RuntimeInfoHook                    
+(BELOW_NORMAL) LoggerHook                         
+ -------------------- 
+before_train:
+(VERY_HIGH   ) RuntimeInfoHook                    
+(NORMAL      ) IterTimerHook                      
+(VERY_LOW    ) CheckpointHook                     
+ -------------------- 
+before_train_epoch:
+(VERY_HIGH   ) RuntimeInfoHook                    
+(NORMAL      ) IterTimerHook                      
+(NORMAL      ) DistSamplerSeedHook                
+ -------------------- 
+before_train_iter:
+(VERY_HIGH   ) RuntimeInfoHook                    
+(NORMAL      ) IterTimerHook                      
+ -------------------- 
+after_train_iter:
+(VERY_HIGH   ) RuntimeInfoHook                    
+(NORMAL      ) IterTimerHook                      
+(BELOW_NORMAL) LoggerHook                         
+(LOW         ) ParamSchedulerHook                 
+(VERY_LOW    ) CheckpointHook                     
+ -------------------- 
+after_train_epoch:
+(NORMAL      ) IterTimerHook                      
+(LOW         ) ParamSchedulerHook                 
+(VERY_LOW    ) CheckpointHook                     
+ -------------------- 
+before_val:
+(VERY_HIGH   ) RuntimeInfoHook                    
+ -------------------- 
+before_val_epoch:
+(NORMAL      ) IterTimerHook                      
+ -------------------- 
+before_val_iter:
+(NORMAL      ) IterTimerHook                      
+ -------------------- 
+after_val_iter:
+(NORMAL      ) IterTimerHook                      
+(BELOW_NORMAL) LoggerHook                         
+ -------------------- 
+after_val_epoch:
+(VERY_HIGH   ) RuntimeInfoHook                    
+(NORMAL      ) IterTimerHook                      
+(BELOW_NORMAL) LoggerHook                         
+(LOW         ) ParamSchedulerHook                 
+(VERY_LOW    ) CheckpointHook                     
+ -------------------- 
+after_val:
+(VERY_HIGH   ) RuntimeInfoHook                    
+ -------------------- 
+after_train:
+(VERY_HIGH   ) RuntimeInfoHook                    
+(VERY_LOW    ) CheckpointHook                     
+ -------------------- 
+before_test:
+(VERY_HIGH   ) RuntimeInfoHook                    
+ -------------------- 
+before_test_epoch:
+(NORMAL      ) IterTimerHook                      
+ -------------------- 
+before_test_iter:
+(NORMAL      ) IterTimerHook                      
+ -------------------- 
+after_test_iter:
+(NORMAL      ) IterTimerHook                      
+(BELOW_NORMAL) LoggerHook                         
+ -------------------- 
+after_test_epoch:
+(VERY_HIGH   ) RuntimeInfoHook                    
+(NORMAL      ) IterTimerHook                      
+(BELOW_NORMAL) LoggerHook                         
+ -------------------- 
+after_test:
+(VERY_HIGH   ) RuntimeInfoHook                    
+ -------------------- 
+after_run:
+(BELOW_NORMAL) LoggerHook                         
+ -------------------- 
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.0.projection.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.0.projection.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.0.projection.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.0.projection.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.0.projection.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.0.projection.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.0.norm.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.0.norm.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.0.norm.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.0.norm.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.0.norm.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.0.norm.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.norm1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.norm1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.norm1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.norm1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.norm1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.norm1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.attn.attn.in_proj_weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.attn.attn.in_proj_weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.attn.attn.in_proj_weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.attn.attn.in_proj_bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.attn.attn.in_proj_bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.attn.attn.in_proj_bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.attn.attn.out_proj.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.attn.attn.out_proj.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.attn.attn.out_proj.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.attn.attn.out_proj.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.attn.attn.out_proj.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.attn.attn.out_proj.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.attn.sr.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.attn.sr.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.attn.sr.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.attn.sr.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.attn.sr.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.attn.sr.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.attn.norm.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.attn.norm.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.attn.norm.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.attn.norm.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.attn.norm.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.attn.norm.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.norm2.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.norm2.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.norm2.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.norm2.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.norm2.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.norm2.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.ffn.layers.0.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.ffn.layers.0.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.ffn.layers.0.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.ffn.layers.0.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.ffn.layers.0.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.ffn.layers.0.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.ffn.layers.1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.ffn.layers.1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.ffn.layers.1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.ffn.layers.1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.ffn.layers.1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.ffn.layers.1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.ffn.layers.4.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.ffn.layers.4.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.ffn.layers.4.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.ffn.layers.4.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.ffn.layers.4.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.0.ffn.layers.4.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.norm1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.norm1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.norm1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.norm1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.norm1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.norm1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.attn.attn.in_proj_weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.attn.attn.in_proj_weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.attn.attn.in_proj_weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.attn.attn.in_proj_bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.attn.attn.in_proj_bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.attn.attn.in_proj_bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.attn.attn.out_proj.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.attn.attn.out_proj.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.attn.attn.out_proj.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.attn.attn.out_proj.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.attn.attn.out_proj.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.attn.attn.out_proj.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.attn.sr.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.attn.sr.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.attn.sr.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.attn.sr.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.attn.sr.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.attn.sr.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.attn.norm.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.attn.norm.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.attn.norm.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.attn.norm.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.attn.norm.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.attn.norm.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.norm2.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.norm2.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.norm2.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.norm2.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.norm2.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.norm2.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.ffn.layers.0.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.ffn.layers.0.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.ffn.layers.0.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.ffn.layers.0.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.ffn.layers.0.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.ffn.layers.0.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.ffn.layers.1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.ffn.layers.1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.ffn.layers.1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.ffn.layers.1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.ffn.layers.1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.ffn.layers.1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.ffn.layers.4.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.ffn.layers.4.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.ffn.layers.4.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.ffn.layers.4.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.ffn.layers.4.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.1.ffn.layers.4.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.norm1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.norm1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.norm1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.norm1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.norm1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.norm1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.attn.attn.in_proj_weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.attn.attn.in_proj_weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.attn.attn.in_proj_weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.attn.attn.in_proj_bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.attn.attn.in_proj_bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.attn.attn.in_proj_bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.attn.attn.out_proj.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.attn.attn.out_proj.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.attn.attn.out_proj.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.attn.attn.out_proj.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.attn.attn.out_proj.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.attn.attn.out_proj.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.attn.sr.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.attn.sr.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.attn.sr.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.attn.sr.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.attn.sr.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.attn.sr.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.attn.norm.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.attn.norm.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.attn.norm.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.attn.norm.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.attn.norm.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.attn.norm.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.norm2.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.norm2.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.norm2.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.norm2.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.norm2.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.norm2.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.ffn.layers.0.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.ffn.layers.0.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.ffn.layers.0.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.ffn.layers.0.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.ffn.layers.0.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.ffn.layers.0.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.ffn.layers.1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.ffn.layers.1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.ffn.layers.1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.ffn.layers.1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.ffn.layers.1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.ffn.layers.1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.ffn.layers.4.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.ffn.layers.4.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.ffn.layers.4.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.ffn.layers.4.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.ffn.layers.4.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.1.2.ffn.layers.4.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.2.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.2.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.2.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.2.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.2.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.0.2.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.0.projection.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.0.projection.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.0.projection.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.0.projection.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.0.projection.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.0.projection.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.0.norm.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.0.norm.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.0.norm.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.0.norm.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.0.norm.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.0.norm.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.norm1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.norm1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.norm1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.norm1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.norm1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.norm1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.attn.attn.in_proj_weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.attn.attn.in_proj_weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.attn.attn.in_proj_weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.attn.attn.in_proj_bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.attn.attn.in_proj_bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.attn.attn.in_proj_bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.attn.attn.out_proj.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.attn.attn.out_proj.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.attn.attn.out_proj.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.attn.attn.out_proj.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.attn.attn.out_proj.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.attn.attn.out_proj.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.attn.sr.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.attn.sr.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.attn.sr.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.attn.sr.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.attn.sr.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.attn.sr.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.attn.norm.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.attn.norm.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.attn.norm.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.attn.norm.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.attn.norm.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.attn.norm.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.norm2.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.norm2.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.norm2.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.norm2.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.norm2.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.norm2.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.ffn.layers.0.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.ffn.layers.0.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.ffn.layers.0.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.ffn.layers.0.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.ffn.layers.0.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.ffn.layers.0.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.ffn.layers.1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.ffn.layers.1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.ffn.layers.1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.ffn.layers.1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.ffn.layers.1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.ffn.layers.1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.ffn.layers.4.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.ffn.layers.4.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.ffn.layers.4.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.ffn.layers.4.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.ffn.layers.4.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.0.ffn.layers.4.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.norm1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.norm1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.norm1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.norm1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.norm1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.norm1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.attn.attn.in_proj_weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.attn.attn.in_proj_weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.attn.attn.in_proj_weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.attn.attn.in_proj_bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.attn.attn.in_proj_bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.attn.attn.in_proj_bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.attn.attn.out_proj.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.attn.attn.out_proj.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.attn.attn.out_proj.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.attn.attn.out_proj.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.attn.attn.out_proj.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.attn.attn.out_proj.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.attn.sr.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.attn.sr.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.attn.sr.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.attn.sr.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.attn.sr.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.attn.sr.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.attn.norm.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.attn.norm.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.attn.norm.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.attn.norm.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.attn.norm.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.attn.norm.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.norm2.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.norm2.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.norm2.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.norm2.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.norm2.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.norm2.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.ffn.layers.0.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.ffn.layers.0.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.ffn.layers.0.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.ffn.layers.0.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.ffn.layers.0.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.ffn.layers.0.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.ffn.layers.1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.ffn.layers.1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.ffn.layers.1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.ffn.layers.1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.ffn.layers.1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.ffn.layers.1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.ffn.layers.4.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.ffn.layers.4.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.ffn.layers.4.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.ffn.layers.4.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.ffn.layers.4.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.1.ffn.layers.4.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.norm1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.norm1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.norm1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.norm1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.norm1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.norm1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.attn.attn.in_proj_weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.attn.attn.in_proj_weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.attn.attn.in_proj_weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.attn.attn.in_proj_bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.attn.attn.in_proj_bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.attn.attn.in_proj_bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.attn.attn.out_proj.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.attn.attn.out_proj.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.attn.attn.out_proj.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.attn.attn.out_proj.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.attn.attn.out_proj.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.attn.attn.out_proj.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.attn.sr.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.attn.sr.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.attn.sr.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.attn.sr.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.attn.sr.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.attn.sr.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.attn.norm.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.attn.norm.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.attn.norm.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.attn.norm.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.attn.norm.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.attn.norm.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.norm2.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.norm2.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.norm2.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.norm2.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.norm2.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.norm2.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.ffn.layers.0.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.ffn.layers.0.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.ffn.layers.0.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.ffn.layers.0.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.ffn.layers.0.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.ffn.layers.0.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.ffn.layers.1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.ffn.layers.1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.ffn.layers.1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.ffn.layers.1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.ffn.layers.1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.ffn.layers.1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.ffn.layers.4.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.ffn.layers.4.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.ffn.layers.4.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.ffn.layers.4.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.ffn.layers.4.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.2.ffn.layers.4.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.norm1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.norm1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.norm1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.norm1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.norm1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.norm1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.attn.attn.in_proj_weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.attn.attn.in_proj_weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.attn.attn.in_proj_weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.attn.attn.in_proj_bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.attn.attn.in_proj_bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.attn.attn.in_proj_bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.attn.attn.out_proj.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.attn.attn.out_proj.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.attn.attn.out_proj.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.attn.attn.out_proj.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.attn.attn.out_proj.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.attn.attn.out_proj.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.attn.sr.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.attn.sr.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.attn.sr.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.attn.sr.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.attn.sr.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.attn.sr.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.attn.norm.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.attn.norm.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.attn.norm.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.attn.norm.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.attn.norm.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.attn.norm.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.norm2.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.norm2.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.norm2.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.norm2.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.norm2.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.norm2.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.ffn.layers.0.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.ffn.layers.0.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.ffn.layers.0.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.ffn.layers.0.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.ffn.layers.0.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.ffn.layers.0.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.ffn.layers.1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.ffn.layers.1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.ffn.layers.1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.ffn.layers.1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.ffn.layers.1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.ffn.layers.1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.ffn.layers.4.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.ffn.layers.4.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.ffn.layers.4.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.ffn.layers.4.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.ffn.layers.4.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.1.3.ffn.layers.4.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.2.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.2.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.2.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.2.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.2.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.1.2.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.0.projection.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.0.projection.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.0.projection.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.0.projection.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.0.projection.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.0.projection.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.0.norm.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.0.norm.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.0.norm.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.0.norm.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.0.norm.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.0.norm.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.norm1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.norm1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.norm1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.norm1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.norm1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.norm1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.attn.attn.in_proj_weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.attn.attn.in_proj_weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.attn.attn.in_proj_weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.attn.attn.in_proj_bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.attn.attn.in_proj_bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.attn.attn.in_proj_bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.attn.attn.out_proj.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.attn.attn.out_proj.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.attn.attn.out_proj.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.attn.attn.out_proj.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.attn.attn.out_proj.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.attn.attn.out_proj.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.attn.sr.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.attn.sr.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.attn.sr.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.attn.sr.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.attn.sr.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.attn.sr.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.attn.norm.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.attn.norm.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.attn.norm.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.attn.norm.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.attn.norm.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.attn.norm.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.norm2.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.norm2.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.norm2.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.norm2.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.norm2.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.norm2.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.ffn.layers.0.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.ffn.layers.0.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.ffn.layers.0.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.ffn.layers.0.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.ffn.layers.0.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.ffn.layers.0.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.ffn.layers.1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.ffn.layers.1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.ffn.layers.1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.ffn.layers.1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.ffn.layers.1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.ffn.layers.1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.ffn.layers.4.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.ffn.layers.4.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.ffn.layers.4.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.ffn.layers.4.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.ffn.layers.4.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.0.ffn.layers.4.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.norm1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.norm1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.norm1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.norm1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.norm1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.norm1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.attn.attn.in_proj_weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.attn.attn.in_proj_weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.attn.attn.in_proj_weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.attn.attn.in_proj_bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.attn.attn.in_proj_bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.attn.attn.in_proj_bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.attn.attn.out_proj.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.attn.attn.out_proj.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.attn.attn.out_proj.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.attn.attn.out_proj.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.attn.attn.out_proj.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.attn.attn.out_proj.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.attn.sr.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.attn.sr.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.attn.sr.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.attn.sr.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.attn.sr.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.attn.sr.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.attn.norm.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.attn.norm.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.attn.norm.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.attn.norm.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.attn.norm.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.attn.norm.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.norm2.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.norm2.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.norm2.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.norm2.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.norm2.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.norm2.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.ffn.layers.0.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.ffn.layers.0.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.ffn.layers.0.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.ffn.layers.0.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.ffn.layers.0.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.ffn.layers.0.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.ffn.layers.1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.ffn.layers.1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.ffn.layers.1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.ffn.layers.1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.ffn.layers.1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.ffn.layers.1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.ffn.layers.4.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.ffn.layers.4.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.ffn.layers.4.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.ffn.layers.4.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.ffn.layers.4.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.1.ffn.layers.4.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.norm1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.norm1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.norm1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.norm1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.norm1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.norm1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.attn.attn.in_proj_weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.attn.attn.in_proj_weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.attn.attn.in_proj_weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.attn.attn.in_proj_bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.attn.attn.in_proj_bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.attn.attn.in_proj_bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.attn.attn.out_proj.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.attn.attn.out_proj.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.attn.attn.out_proj.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.attn.attn.out_proj.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.attn.attn.out_proj.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.attn.attn.out_proj.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.attn.sr.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.attn.sr.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.attn.sr.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.attn.sr.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.attn.sr.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.attn.sr.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.attn.norm.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.attn.norm.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.attn.norm.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.attn.norm.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.attn.norm.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.attn.norm.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.norm2.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.norm2.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.norm2.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.norm2.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.norm2.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.norm2.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.ffn.layers.0.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.ffn.layers.0.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.ffn.layers.0.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.ffn.layers.0.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.ffn.layers.0.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.ffn.layers.0.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.ffn.layers.1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.ffn.layers.1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.ffn.layers.1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.ffn.layers.1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.ffn.layers.1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.ffn.layers.1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.ffn.layers.4.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.ffn.layers.4.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.ffn.layers.4.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.ffn.layers.4.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.ffn.layers.4.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.2.ffn.layers.4.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.norm1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.norm1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.norm1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.norm1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.norm1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.norm1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.attn.attn.in_proj_weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.attn.attn.in_proj_weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.attn.attn.in_proj_weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.attn.attn.in_proj_bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.attn.attn.in_proj_bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.attn.attn.in_proj_bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.attn.attn.out_proj.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.attn.attn.out_proj.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.attn.attn.out_proj.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.attn.attn.out_proj.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.attn.attn.out_proj.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.attn.attn.out_proj.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.attn.sr.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.attn.sr.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.attn.sr.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.attn.sr.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.attn.sr.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.attn.sr.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.attn.norm.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.attn.norm.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.attn.norm.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.attn.norm.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.attn.norm.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.attn.norm.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.norm2.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.norm2.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.norm2.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.norm2.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.norm2.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.norm2.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.ffn.layers.0.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.ffn.layers.0.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.ffn.layers.0.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.ffn.layers.0.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.ffn.layers.0.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.ffn.layers.0.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.ffn.layers.1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.ffn.layers.1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.ffn.layers.1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.ffn.layers.1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.ffn.layers.1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.ffn.layers.1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.ffn.layers.4.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.ffn.layers.4.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.ffn.layers.4.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.ffn.layers.4.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.ffn.layers.4.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.3.ffn.layers.4.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.norm1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.norm1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.norm1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.norm1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.norm1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.norm1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.attn.attn.in_proj_weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.attn.attn.in_proj_weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.attn.attn.in_proj_weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.attn.attn.in_proj_bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.attn.attn.in_proj_bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.attn.attn.in_proj_bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.attn.attn.out_proj.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.attn.attn.out_proj.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.attn.attn.out_proj.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.attn.attn.out_proj.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.attn.attn.out_proj.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.attn.attn.out_proj.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.attn.sr.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.attn.sr.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.attn.sr.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.attn.sr.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.attn.sr.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.attn.sr.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.attn.norm.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.attn.norm.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.attn.norm.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.attn.norm.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.attn.norm.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.attn.norm.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.norm2.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.norm2.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.norm2.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.norm2.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.norm2.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.norm2.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.ffn.layers.0.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.ffn.layers.0.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.ffn.layers.0.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.ffn.layers.0.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.ffn.layers.0.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.ffn.layers.0.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.ffn.layers.1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.ffn.layers.1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.ffn.layers.1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.ffn.layers.1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.ffn.layers.1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.ffn.layers.1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.ffn.layers.4.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.ffn.layers.4.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.ffn.layers.4.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.ffn.layers.4.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.ffn.layers.4.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.4.ffn.layers.4.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.norm1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.norm1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.norm1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.norm1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.norm1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.norm1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.attn.attn.in_proj_weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.attn.attn.in_proj_weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.attn.attn.in_proj_weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.attn.attn.in_proj_bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.attn.attn.in_proj_bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.attn.attn.in_proj_bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.attn.attn.out_proj.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.attn.attn.out_proj.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.attn.attn.out_proj.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.attn.attn.out_proj.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.attn.attn.out_proj.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.attn.attn.out_proj.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.attn.sr.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.attn.sr.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.attn.sr.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.attn.sr.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.attn.sr.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.attn.sr.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.attn.norm.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.attn.norm.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.attn.norm.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.attn.norm.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.attn.norm.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.attn.norm.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.norm2.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.norm2.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.norm2.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.norm2.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.norm2.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.norm2.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.ffn.layers.0.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.ffn.layers.0.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.ffn.layers.0.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.ffn.layers.0.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.ffn.layers.0.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.ffn.layers.0.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.ffn.layers.1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.ffn.layers.1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.ffn.layers.1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.ffn.layers.1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.ffn.layers.1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.ffn.layers.1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.ffn.layers.4.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.ffn.layers.4.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.ffn.layers.4.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.ffn.layers.4.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.ffn.layers.4.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.1.5.ffn.layers.4.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.2.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.2.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.2.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.2.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.2.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.2.2.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.0.projection.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.0.projection.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.0.projection.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.0.projection.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.0.projection.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.0.projection.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.0.norm.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.0.norm.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.0.norm.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.0.norm.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.0.norm.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.0.norm.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.norm1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.norm1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.norm1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.norm1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.norm1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.norm1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.attn.attn.in_proj_weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.attn.attn.in_proj_weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.attn.attn.in_proj_weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.attn.attn.in_proj_bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.attn.attn.in_proj_bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.attn.attn.in_proj_bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.attn.attn.out_proj.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.attn.attn.out_proj.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.attn.attn.out_proj.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.attn.attn.out_proj.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.attn.attn.out_proj.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.attn.attn.out_proj.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.norm2.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.norm2.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.norm2.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.norm2.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.norm2.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.norm2.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.ffn.layers.0.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.ffn.layers.0.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.ffn.layers.0.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.ffn.layers.0.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.ffn.layers.0.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.ffn.layers.0.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.ffn.layers.1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.ffn.layers.1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.ffn.layers.1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.ffn.layers.1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.ffn.layers.1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.ffn.layers.1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.ffn.layers.4.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.ffn.layers.4.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.ffn.layers.4.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.ffn.layers.4.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.ffn.layers.4.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.0.ffn.layers.4.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.norm1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.norm1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.norm1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.norm1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.norm1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.norm1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.attn.attn.in_proj_weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.attn.attn.in_proj_weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.attn.attn.in_proj_weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.attn.attn.in_proj_bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.attn.attn.in_proj_bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.attn.attn.in_proj_bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.attn.attn.out_proj.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.attn.attn.out_proj.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.attn.attn.out_proj.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.attn.attn.out_proj.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.attn.attn.out_proj.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.attn.attn.out_proj.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.norm2.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.norm2.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.norm2.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.norm2.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.norm2.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.norm2.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.ffn.layers.0.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.ffn.layers.0.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.ffn.layers.0.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.ffn.layers.0.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.ffn.layers.0.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.ffn.layers.0.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.ffn.layers.1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.ffn.layers.1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.ffn.layers.1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.ffn.layers.1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.ffn.layers.1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.ffn.layers.1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.ffn.layers.4.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.ffn.layers.4.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.ffn.layers.4.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.ffn.layers.4.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.ffn.layers.4.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.1.ffn.layers.4.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.norm1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.norm1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.norm1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.norm1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.norm1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.norm1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.attn.attn.in_proj_weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.attn.attn.in_proj_weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.attn.attn.in_proj_weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.attn.attn.in_proj_bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.attn.attn.in_proj_bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.attn.attn.in_proj_bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.attn.attn.out_proj.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.attn.attn.out_proj.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.attn.attn.out_proj.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.attn.attn.out_proj.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.attn.attn.out_proj.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.attn.attn.out_proj.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.norm2.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.norm2.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.norm2.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.norm2.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.norm2.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.norm2.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.ffn.layers.0.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.ffn.layers.0.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.ffn.layers.0.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.ffn.layers.0.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.ffn.layers.0.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.ffn.layers.0.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.ffn.layers.1.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.ffn.layers.1.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.ffn.layers.1.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.ffn.layers.1.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.ffn.layers.1.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.ffn.layers.1.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.ffn.layers.4.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.ffn.layers.4.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.ffn.layers.4.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.ffn.layers.4.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.ffn.layers.4.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.1.2.ffn.layers.4.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.2.weight:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.2.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.2.weight:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.2.bias:lr=6e-05
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.2.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- backbone.layers.3.2.bias:lr_mult=1.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.conv_seg.weight:lr=0.0006000000000000001
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.conv_seg.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.conv_seg.weight:lr_mult=10.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.conv_seg.bias:lr=0.0006000000000000001
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.conv_seg.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.conv_seg.bias:lr_mult=10.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.convs.0.conv.weight:lr=0.0006000000000000001
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.convs.0.conv.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.convs.0.conv.weight:lr_mult=10.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.convs.0.conv.bias:lr=0.0006000000000000001
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.convs.0.conv.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.convs.0.conv.bias:lr_mult=10.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.convs.1.conv.weight:lr=0.0006000000000000001
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.convs.1.conv.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.convs.1.conv.weight:lr_mult=10.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.convs.1.conv.bias:lr=0.0006000000000000001
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.convs.1.conv.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.convs.1.conv.bias:lr_mult=10.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.convs.2.conv.weight:lr=0.0006000000000000001
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.convs.2.conv.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.convs.2.conv.weight:lr_mult=10.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.convs.2.conv.bias:lr=0.0006000000000000001
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.convs.2.conv.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.convs.2.conv.bias:lr_mult=10.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.convs.3.conv.weight:lr=0.0006000000000000001
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.convs.3.conv.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.convs.3.conv.weight:lr_mult=10.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.convs.3.conv.bias:lr=0.0006000000000000001
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.convs.3.conv.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.convs.3.conv.bias:lr_mult=10.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.fusion_conv.conv.weight:lr=0.0006000000000000001
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.fusion_conv.conv.weight:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.fusion_conv.conv.weight:lr_mult=10.0
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.fusion_conv.conv.bias:lr=0.0006000000000000001
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.fusion_conv.conv.bias:weight_decay=0.01
+11/24 11:06:28 - mmengine - INFO - paramwise_options -- decode_head.fusion_conv.conv.bias:lr_mult=10.0
+11/24 11:06:28 - mmengine - INFO - load model from: /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth
+11/24 11:06:28 - mmengine - INFO - Loads checkpoint by local backend from path: /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth
+11/24 11:06:29 - mmengine - WARNING - "FileClient" will be deprecated in future. Please use io functions in https://mmengine.readthedocs.io/en/latest/api/fileio.html#file-io
+11/24 11:06:29 - mmengine - WARNING - "HardDiskBackend" is the alias of "LocalBackend" and the former will be deprecated in future.
+11/24 11:06:29 - mmengine - INFO - Checkpoints will be saved to /mnt/data/LuSNAR_Seg/official_split_compare/stock_repro/work_dirs/segformer_b2_stock_20k.
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/torch/autograd/__init__.py:200: UserWarning: Grad strides do not match bucket view strides. This may indicate grad was not created according to the gradient layout contract, or that the param's strides changed since DDP was constructed.  This is not an error, but may impair performance.
+grad.sizes() = [5, 768, 1, 1], strides() = [768, 1, 768, 768]
+bucket_view.sizes() = [5, 768, 1, 1], strides() = [768, 1, 1, 1] (Triggered internally at ../torch/csrc/distributed/c10d/reducer.cpp:323.)
+  Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/torch/autograd/__init__.py:200: UserWarning: Grad strides do not match bucket view strides. This may indicate grad was not created according to the gradient layout contract, or that the param's strides changed since DDP was constructed.  This is not an error, but may impair performance.
+grad.sizes() = [5, 768, 1, 1], strides() = [768, 1, 768, 768]
+bucket_view.sizes() = [5, 768, 1, 1], strides() = [768, 1, 1, 1] (Triggered internally at ../torch/csrc/distributed/c10d/reducer.cpp:323.)
+  Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+11/24 11:07:03 - mmengine - INFO - Iter(train) [   50/20000]  base_lr: 1.9614e-06 lr: 1.9614e-06  eta: 3:43:36  time: 0.6725  data_time: 0.0450  memory: 21736  loss: 1.2910  decode.loss_ce: 1.2910  decode.acc_seg: 65.1248
+11/24 11:07:24 - mmengine - INFO - Iter(train) [  100/20000]  base_lr: 3.9627e-06 lr: 3.9627e-06  eta: 3:02:03  time: 0.4253  data_time: 0.0299  memory: 19793  loss: 0.6388  decode.loss_ce: 0.6388  decode.acc_seg: 86.6151
+11/24 11:07:44 - mmengine - INFO - Iter(train) [  150/20000]  base_lr: 5.9640e-06 lr: 5.9640e-06  eta: 2:45:49  time: 0.4059  data_time: 0.0283  memory: 19793  loss: 0.2662  decode.loss_ce: 0.2662  decode.acc_seg: 94.8510
+11/24 11:08:05 - mmengine - INFO - Iter(train) [  200/20000]  base_lr: 7.9654e-06 lr: 7.9654e-06  eta: 2:37:41  time: 0.4076  data_time: 0.0282  memory: 19793  loss: 0.1713  decode.loss_ce: 0.1713  decode.acc_seg: 95.2699
+11/24 11:08:26 - mmengine - INFO - Iter(train) [  250/20000]  base_lr: 9.9667e-06 lr: 9.9667e-06  eta: 2:33:47  time: 0.4249  data_time: 0.0296  memory: 19793  loss: 0.1318  decode.loss_ce: 0.1318  decode.acc_seg: 95.5123
+11/24 11:08:46 - mmengine - INFO - Iter(train) [  300/20000]  base_lr: 1.1968e-05 lr: 1.1968e-05  eta: 2:30:14  time: 0.4094  data_time: 0.0298  memory: 19793  loss: 0.1080  decode.loss_ce: 0.1080  decode.acc_seg: 96.3863
+11/24 11:09:07 - mmengine - INFO - Iter(train) [  350/20000]  base_lr: 1.3969e-05 lr: 1.3969e-05  eta: 2:27:27  time: 0.4063  data_time: 0.0286  memory: 19793  loss: 0.0879  decode.loss_ce: 0.0879  decode.acc_seg: 97.5651

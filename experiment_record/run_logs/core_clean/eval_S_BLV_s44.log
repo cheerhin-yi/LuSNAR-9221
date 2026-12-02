@@ -1,0 +1,2781 @@
+{'phase': 'start', 'label': 'S_BLV_s44', 'n': 4455, 'gpus': 2}
+/home/cui/miniconda3/envs/lusnar/lib/python3.10/site-packages/mmseg/models/builder.py:36: UserWarning: ``build_loss`` would be deprecated soon, please use ``mmseg.registry.MODELS.build()`` 
+  warnings.warn('``build_loss`` would be deprecated soon, please use '
+/home/cui/miniconda3/envs/lusnar/lib/python3.10/site-packages/mmseg/models/losses/cross_entropy_loss.py:250: UserWarning: Default ``avg_non_ignore`` is False, if you would like to ignore the certain label and average loss over non-ignore labels, which is the same with PyTorch official cross_entropy, set ``avg_non_ignore=True``.
+  warnings.warn(
+11/28 06:12:39 - mmengine - INFO - load model from: /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth
+11/28 06:12:39 - mmengine - INFO - Loads checkpoint by local backend from path: /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.0.projection.weight - torch.Size([64, 3, 7, 7]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.0.projection.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.0.norm.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.0.norm.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.0.norm1.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.0.norm1.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.0.attn.attn.in_proj_weight - torch.Size([192, 64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.0.attn.attn.in_proj_bias - torch.Size([192]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.0.attn.attn.out_proj.weight - torch.Size([64, 64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.0.attn.attn.out_proj.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.0.attn.sr.weight - torch.Size([64, 64, 8, 8]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.0.attn.sr.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.0.attn.norm.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.0.attn.norm.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.0.norm2.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.0.norm2.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.0.ffn.layers.0.weight - torch.Size([256, 64, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.0.ffn.layers.0.bias - torch.Size([256]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.0.ffn.layers.1.weight - torch.Size([256, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.0.ffn.layers.1.bias - torch.Size([256]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.0.ffn.layers.4.weight - torch.Size([64, 256, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.0.ffn.layers.4.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.1.norm1.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.1.norm1.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.1.attn.attn.in_proj_weight - torch.Size([192, 64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.1.attn.attn.in_proj_bias - torch.Size([192]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.1.attn.attn.out_proj.weight - torch.Size([64, 64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.1.attn.attn.out_proj.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.1.attn.sr.weight - torch.Size([64, 64, 8, 8]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.1.attn.sr.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.1.attn.norm.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.1.attn.norm.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.1.norm2.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.1.norm2.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.1.ffn.layers.0.weight - torch.Size([256, 64, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.1.ffn.layers.0.bias - torch.Size([256]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.1.ffn.layers.1.weight - torch.Size([256, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.1.ffn.layers.1.bias - torch.Size([256]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.1.ffn.layers.4.weight - torch.Size([64, 256, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.1.ffn.layers.4.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.2.norm1.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.2.norm1.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.2.attn.attn.in_proj_weight - torch.Size([192, 64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.2.attn.attn.in_proj_bias - torch.Size([192]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.2.attn.attn.out_proj.weight - torch.Size([64, 64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.2.attn.attn.out_proj.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.2.attn.sr.weight - torch.Size([64, 64, 8, 8]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.2.attn.sr.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.2.attn.norm.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.2.attn.norm.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.2.norm2.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.2.norm2.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.2.ffn.layers.0.weight - torch.Size([256, 64, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.2.ffn.layers.0.bias - torch.Size([256]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.2.ffn.layers.1.weight - torch.Size([256, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.2.ffn.layers.1.bias - torch.Size([256]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.2.ffn.layers.4.weight - torch.Size([64, 256, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.1.2.ffn.layers.4.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.2.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.0.2.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.0.projection.weight - torch.Size([128, 64, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.0.projection.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.0.norm.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.0.norm.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.0.norm1.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.0.norm1.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.0.attn.attn.in_proj_weight - torch.Size([384, 128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.0.attn.attn.in_proj_bias - torch.Size([384]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.0.attn.attn.out_proj.weight - torch.Size([128, 128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.0.attn.attn.out_proj.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.0.attn.sr.weight - torch.Size([128, 128, 4, 4]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.0.attn.sr.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.0.attn.norm.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.0.attn.norm.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.0.norm2.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.0.norm2.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.0.ffn.layers.0.weight - torch.Size([512, 128, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.0.ffn.layers.0.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.0.ffn.layers.1.weight - torch.Size([512, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.0.ffn.layers.1.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.0.ffn.layers.4.weight - torch.Size([128, 512, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.0.ffn.layers.4.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.1.norm1.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.1.norm1.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.1.attn.attn.in_proj_weight - torch.Size([384, 128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.1.attn.attn.in_proj_bias - torch.Size([384]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.1.attn.attn.out_proj.weight - torch.Size([128, 128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.1.attn.attn.out_proj.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.1.attn.sr.weight - torch.Size([128, 128, 4, 4]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.1.attn.sr.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.1.attn.norm.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.1.attn.norm.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.1.norm2.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.1.norm2.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.1.ffn.layers.0.weight - torch.Size([512, 128, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.1.ffn.layers.0.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.1.ffn.layers.1.weight - torch.Size([512, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.1.ffn.layers.1.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.1.ffn.layers.4.weight - torch.Size([128, 512, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.1.ffn.layers.4.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.2.norm1.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.2.norm1.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.2.attn.attn.in_proj_weight - torch.Size([384, 128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.2.attn.attn.in_proj_bias - torch.Size([384]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.2.attn.attn.out_proj.weight - torch.Size([128, 128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.2.attn.attn.out_proj.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.2.attn.sr.weight - torch.Size([128, 128, 4, 4]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.2.attn.sr.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.2.attn.norm.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.2.attn.norm.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.2.norm2.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.2.norm2.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.2.ffn.layers.0.weight - torch.Size([512, 128, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.2.ffn.layers.0.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.2.ffn.layers.1.weight - torch.Size([512, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.2.ffn.layers.1.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.2.ffn.layers.4.weight - torch.Size([128, 512, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.2.ffn.layers.4.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.3.norm1.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.3.norm1.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.3.attn.attn.in_proj_weight - torch.Size([384, 128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.3.attn.attn.in_proj_bias - torch.Size([384]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.3.attn.attn.out_proj.weight - torch.Size([128, 128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.3.attn.attn.out_proj.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.3.attn.sr.weight - torch.Size([128, 128, 4, 4]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.3.attn.sr.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.3.attn.norm.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.3.attn.norm.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.3.norm2.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.3.norm2.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.3.ffn.layers.0.weight - torch.Size([512, 128, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.3.ffn.layers.0.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.3.ffn.layers.1.weight - torch.Size([512, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.3.ffn.layers.1.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.3.ffn.layers.4.weight - torch.Size([128, 512, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.1.3.ffn.layers.4.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.2.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.1.2.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.0.projection.weight - torch.Size([320, 128, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.0.projection.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.0.norm.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.0.norm.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.0.norm1.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.0.norm1.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.0.attn.attn.in_proj_weight - torch.Size([960, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.0.attn.attn.in_proj_bias - torch.Size([960]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.0.attn.attn.out_proj.weight - torch.Size([320, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.0.attn.attn.out_proj.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.0.attn.sr.weight - torch.Size([320, 320, 2, 2]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.0.attn.sr.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.0.attn.norm.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.0.attn.norm.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.0.norm2.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.0.norm2.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.0.ffn.layers.0.weight - torch.Size([1280, 320, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.0.ffn.layers.0.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.0.ffn.layers.1.weight - torch.Size([1280, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.0.ffn.layers.1.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.0.ffn.layers.4.weight - torch.Size([320, 1280, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.0.ffn.layers.4.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.1.norm1.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.1.norm1.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.1.attn.attn.in_proj_weight - torch.Size([960, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.1.attn.attn.in_proj_bias - torch.Size([960]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.1.attn.attn.out_proj.weight - torch.Size([320, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.1.attn.attn.out_proj.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.1.attn.sr.weight - torch.Size([320, 320, 2, 2]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.1.attn.sr.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.1.attn.norm.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.1.attn.norm.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.1.norm2.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.1.norm2.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.1.ffn.layers.0.weight - torch.Size([1280, 320, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.1.ffn.layers.0.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.1.ffn.layers.1.weight - torch.Size([1280, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.1.ffn.layers.1.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.1.ffn.layers.4.weight - torch.Size([320, 1280, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.1.ffn.layers.4.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.2.norm1.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.2.norm1.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.2.attn.attn.in_proj_weight - torch.Size([960, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.2.attn.attn.in_proj_bias - torch.Size([960]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.2.attn.attn.out_proj.weight - torch.Size([320, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.2.attn.attn.out_proj.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.2.attn.sr.weight - torch.Size([320, 320, 2, 2]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.2.attn.sr.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.2.attn.norm.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.2.attn.norm.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.2.norm2.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.2.norm2.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.2.ffn.layers.0.weight - torch.Size([1280, 320, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.2.ffn.layers.0.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.2.ffn.layers.1.weight - torch.Size([1280, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.2.ffn.layers.1.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.2.ffn.layers.4.weight - torch.Size([320, 1280, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.2.ffn.layers.4.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.3.norm1.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.3.norm1.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.3.attn.attn.in_proj_weight - torch.Size([960, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.3.attn.attn.in_proj_bias - torch.Size([960]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.3.attn.attn.out_proj.weight - torch.Size([320, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.3.attn.attn.out_proj.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.3.attn.sr.weight - torch.Size([320, 320, 2, 2]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.3.attn.sr.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.3.attn.norm.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.3.attn.norm.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.3.norm2.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.3.norm2.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.3.ffn.layers.0.weight - torch.Size([1280, 320, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.3.ffn.layers.0.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.3.ffn.layers.1.weight - torch.Size([1280, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.3.ffn.layers.1.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.3.ffn.layers.4.weight - torch.Size([320, 1280, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.3.ffn.layers.4.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.4.norm1.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.4.norm1.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.4.attn.attn.in_proj_weight - torch.Size([960, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.4.attn.attn.in_proj_bias - torch.Size([960]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.4.attn.attn.out_proj.weight - torch.Size([320, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.4.attn.attn.out_proj.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.4.attn.sr.weight - torch.Size([320, 320, 2, 2]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.4.attn.sr.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.4.attn.norm.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.4.attn.norm.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.4.norm2.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.4.norm2.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.4.ffn.layers.0.weight - torch.Size([1280, 320, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.4.ffn.layers.0.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.4.ffn.layers.1.weight - torch.Size([1280, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.4.ffn.layers.1.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.4.ffn.layers.4.weight - torch.Size([320, 1280, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.4.ffn.layers.4.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.5.norm1.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.5.norm1.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.5.attn.attn.in_proj_weight - torch.Size([960, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.5.attn.attn.in_proj_bias - torch.Size([960]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.5.attn.attn.out_proj.weight - torch.Size([320, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.5.attn.attn.out_proj.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.5.attn.sr.weight - torch.Size([320, 320, 2, 2]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.5.attn.sr.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.5.attn.norm.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.5.attn.norm.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.5.norm2.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.5.norm2.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.5.ffn.layers.0.weight - torch.Size([1280, 320, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.5.ffn.layers.0.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.5.ffn.layers.1.weight - torch.Size([1280, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.5.ffn.layers.1.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.5.ffn.layers.4.weight - torch.Size([320, 1280, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.1.5.ffn.layers.4.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.2.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.2.2.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.0.projection.weight - torch.Size([512, 320, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.0.projection.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.0.norm.weight - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.0.norm.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.0.norm1.weight - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.0.norm1.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.0.attn.attn.in_proj_weight - torch.Size([1536, 512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.0.attn.attn.in_proj_bias - torch.Size([1536]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.0.attn.attn.out_proj.weight - torch.Size([512, 512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.0.attn.attn.out_proj.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.0.norm2.weight - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.0.norm2.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.0.ffn.layers.0.weight - torch.Size([2048, 512, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.0.ffn.layers.0.bias - torch.Size([2048]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.0.ffn.layers.1.weight - torch.Size([2048, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.0.ffn.layers.1.bias - torch.Size([2048]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.0.ffn.layers.4.weight - torch.Size([512, 2048, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.0.ffn.layers.4.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.1.norm1.weight - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.1.norm1.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.1.attn.attn.in_proj_weight - torch.Size([1536, 512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.1.attn.attn.in_proj_bias - torch.Size([1536]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.1.attn.attn.out_proj.weight - torch.Size([512, 512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.1.attn.attn.out_proj.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.1.norm2.weight - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.1.norm2.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.1.ffn.layers.0.weight - torch.Size([2048, 512, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.1.ffn.layers.0.bias - torch.Size([2048]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.1.ffn.layers.1.weight - torch.Size([2048, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.1.ffn.layers.1.bias - torch.Size([2048]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.1.ffn.layers.4.weight - torch.Size([512, 2048, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.1.ffn.layers.4.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.2.norm1.weight - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.2.norm1.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.2.attn.attn.in_proj_weight - torch.Size([1536, 512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.2.attn.attn.in_proj_bias - torch.Size([1536]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.2.attn.attn.out_proj.weight - torch.Size([512, 512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.2.attn.attn.out_proj.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.2.norm2.weight - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.2.norm2.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.2.ffn.layers.0.weight - torch.Size([2048, 512, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.2.ffn.layers.0.bias - torch.Size([2048]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.2.ffn.layers.1.weight - torch.Size([2048, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.2.ffn.layers.1.bias - torch.Size([2048]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.2.ffn.layers.4.weight - torch.Size([512, 2048, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.1.2.ffn.layers.4.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.2.weight - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+backbone.layers.3.2.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+decode_head.conv_seg.weight - torch.Size([5, 256, 1, 1]): 
+NormalInit: mean=0, std=0.01, bias=0 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+decode_head.conv_seg.bias - torch.Size([5]): 
+NormalInit: mean=0, std=0.01, bias=0 
+ 
+11/28 06:12:39 - mmengine - INFO - 
+decode_head.convs.0.conv.weight - torch.Size([256, 64, 1, 1]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:39 - mmengine - INFO - 
+decode_head.convs.0.bn.weight - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:39 - mmengine - INFO - 
+decode_head.convs.0.bn.bias - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:39 - mmengine - INFO - 
+decode_head.convs.1.conv.weight - torch.Size([256, 128, 1, 1]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:39 - mmengine - INFO - 
+decode_head.convs.1.bn.weight - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:39 - mmengine - INFO - 
+decode_head.convs.1.bn.bias - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:39 - mmengine - INFO - 
+decode_head.convs.2.conv.weight - torch.Size([256, 320, 1, 1]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:39 - mmengine - INFO - 
+decode_head.convs.2.bn.weight - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:39 - mmengine - INFO - 
+decode_head.convs.2.bn.bias - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:39 - mmengine - INFO - 
+decode_head.convs.3.conv.weight - torch.Size([256, 512, 1, 1]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:39 - mmengine - INFO - 
+decode_head.convs.3.bn.weight - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:39 - mmengine - INFO - 
+decode_head.convs.3.bn.bias - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:39 - mmengine - INFO - 
+decode_head.fusion_conv.conv.weight - torch.Size([256, 1024, 1, 1]): 
+Initialized by user-defined `init_weights` in ConvModule  
+ 
+11/28 06:12:39 - mmengine - INFO - 
+decode_head.fusion_conv.bn.weight - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:39 - mmengine - INFO - 
+decode_head.fusion_conv.bn.bias - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+/home/cui/miniconda3/envs/lusnar/lib/python3.10/site-packages/mmseg/models/builder.py:36: UserWarning: ``build_loss`` would be deprecated soon, please use ``mmseg.registry.MODELS.build()`` 
+  warnings.warn('``build_loss`` would be deprecated soon, please use '
+/home/cui/miniconda3/envs/lusnar/lib/python3.10/site-packages/mmseg/models/losses/cross_entropy_loss.py:250: UserWarning: Default ``avg_non_ignore`` is False, if you would like to ignore the certain label and average loss over non-ignore labels, which is the same with PyTorch official cross_entropy, set ``avg_non_ignore=True``.
+  warnings.warn(
+11/28 06:12:40 - mmengine - INFO - load model from: /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth
+11/28 06:12:40 - mmengine - INFO - Loads checkpoint by local backend from path: /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.0.projection.weight - torch.Size([64, 3, 7, 7]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.0.projection.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.0.norm.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.0.norm.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.0.norm1.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.0.norm1.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.0.attn.attn.in_proj_weight - torch.Size([192, 64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.0.attn.attn.in_proj_bias - torch.Size([192]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.0.attn.attn.out_proj.weight - torch.Size([64, 64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.0.attn.attn.out_proj.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.0.attn.sr.weight - torch.Size([64, 64, 8, 8]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.0.attn.sr.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.0.attn.norm.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.0.attn.norm.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.0.norm2.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.0.norm2.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.0.ffn.layers.0.weight - torch.Size([256, 64, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.0.ffn.layers.0.bias - torch.Size([256]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.0.ffn.layers.1.weight - torch.Size([256, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.0.ffn.layers.1.bias - torch.Size([256]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.0.ffn.layers.4.weight - torch.Size([64, 256, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.0.ffn.layers.4.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.1.norm1.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.1.norm1.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.1.attn.attn.in_proj_weight - torch.Size([192, 64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.1.attn.attn.in_proj_bias - torch.Size([192]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.1.attn.attn.out_proj.weight - torch.Size([64, 64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.1.attn.attn.out_proj.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.1.attn.sr.weight - torch.Size([64, 64, 8, 8]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.1.attn.sr.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.1.attn.norm.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.1.attn.norm.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.1.norm2.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.1.norm2.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.1.ffn.layers.0.weight - torch.Size([256, 64, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.1.ffn.layers.0.bias - torch.Size([256]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.1.ffn.layers.1.weight - torch.Size([256, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.1.ffn.layers.1.bias - torch.Size([256]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.1.ffn.layers.4.weight - torch.Size([64, 256, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.1.ffn.layers.4.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.2.norm1.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.2.norm1.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.2.attn.attn.in_proj_weight - torch.Size([192, 64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.2.attn.attn.in_proj_bias - torch.Size([192]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.2.attn.attn.out_proj.weight - torch.Size([64, 64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.2.attn.attn.out_proj.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.2.attn.sr.weight - torch.Size([64, 64, 8, 8]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.2.attn.sr.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.2.attn.norm.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.2.attn.norm.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.2.norm2.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.2.norm2.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.2.ffn.layers.0.weight - torch.Size([256, 64, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.2.ffn.layers.0.bias - torch.Size([256]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.2.ffn.layers.1.weight - torch.Size([256, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.2.ffn.layers.1.bias - torch.Size([256]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.2.ffn.layers.4.weight - torch.Size([64, 256, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.1.2.ffn.layers.4.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.2.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.0.2.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.0.projection.weight - torch.Size([128, 64, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.0.projection.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.0.norm.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.0.norm.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.0.norm1.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.0.norm1.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.0.attn.attn.in_proj_weight - torch.Size([384, 128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.0.attn.attn.in_proj_bias - torch.Size([384]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.0.attn.attn.out_proj.weight - torch.Size([128, 128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.0.attn.attn.out_proj.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.0.attn.sr.weight - torch.Size([128, 128, 4, 4]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.0.attn.sr.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.0.attn.norm.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.0.attn.norm.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.0.norm2.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.0.norm2.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.0.ffn.layers.0.weight - torch.Size([512, 128, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.0.ffn.layers.0.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.0.ffn.layers.1.weight - torch.Size([512, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.0.ffn.layers.1.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.0.ffn.layers.4.weight - torch.Size([128, 512, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.0.ffn.layers.4.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.1.norm1.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.1.norm1.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.1.attn.attn.in_proj_weight - torch.Size([384, 128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.1.attn.attn.in_proj_bias - torch.Size([384]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.1.attn.attn.out_proj.weight - torch.Size([128, 128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.1.attn.attn.out_proj.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.1.attn.sr.weight - torch.Size([128, 128, 4, 4]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.1.attn.sr.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.1.attn.norm.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.1.attn.norm.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.1.norm2.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.1.norm2.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.1.ffn.layers.0.weight - torch.Size([512, 128, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.1.ffn.layers.0.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.1.ffn.layers.1.weight - torch.Size([512, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.1.ffn.layers.1.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.1.ffn.layers.4.weight - torch.Size([128, 512, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.1.ffn.layers.4.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.2.norm1.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.2.norm1.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.2.attn.attn.in_proj_weight - torch.Size([384, 128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.2.attn.attn.in_proj_bias - torch.Size([384]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.2.attn.attn.out_proj.weight - torch.Size([128, 128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.2.attn.attn.out_proj.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.2.attn.sr.weight - torch.Size([128, 128, 4, 4]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.2.attn.sr.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.2.attn.norm.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.2.attn.norm.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.2.norm2.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.2.norm2.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.2.ffn.layers.0.weight - torch.Size([512, 128, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.2.ffn.layers.0.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.2.ffn.layers.1.weight - torch.Size([512, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.2.ffn.layers.1.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.2.ffn.layers.4.weight - torch.Size([128, 512, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.2.ffn.layers.4.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.3.norm1.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.3.norm1.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.3.attn.attn.in_proj_weight - torch.Size([384, 128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.3.attn.attn.in_proj_bias - torch.Size([384]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.3.attn.attn.out_proj.weight - torch.Size([128, 128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.3.attn.attn.out_proj.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.3.attn.sr.weight - torch.Size([128, 128, 4, 4]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.3.attn.sr.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.3.attn.norm.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.3.attn.norm.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.3.norm2.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.3.norm2.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.3.ffn.layers.0.weight - torch.Size([512, 128, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.3.ffn.layers.0.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.3.ffn.layers.1.weight - torch.Size([512, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.3.ffn.layers.1.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.3.ffn.layers.4.weight - torch.Size([128, 512, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.1.3.ffn.layers.4.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.2.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.1.2.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.0.projection.weight - torch.Size([320, 128, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.0.projection.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.0.norm.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.0.norm.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.0.norm1.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.0.norm1.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.0.attn.attn.in_proj_weight - torch.Size([960, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.0.attn.attn.in_proj_bias - torch.Size([960]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.0.attn.attn.out_proj.weight - torch.Size([320, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.0.attn.attn.out_proj.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.0.attn.sr.weight - torch.Size([320, 320, 2, 2]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.0.attn.sr.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.0.attn.norm.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.0.attn.norm.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.0.norm2.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.0.norm2.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.0.ffn.layers.0.weight - torch.Size([1280, 320, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.0.ffn.layers.0.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.0.ffn.layers.1.weight - torch.Size([1280, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.0.ffn.layers.1.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.0.ffn.layers.4.weight - torch.Size([320, 1280, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.0.ffn.layers.4.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.1.norm1.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.1.norm1.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.1.attn.attn.in_proj_weight - torch.Size([960, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.1.attn.attn.in_proj_bias - torch.Size([960]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.1.attn.attn.out_proj.weight - torch.Size([320, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.1.attn.attn.out_proj.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.1.attn.sr.weight - torch.Size([320, 320, 2, 2]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.1.attn.sr.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.1.attn.norm.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.1.attn.norm.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.1.norm2.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.1.norm2.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.1.ffn.layers.0.weight - torch.Size([1280, 320, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.1.ffn.layers.0.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.1.ffn.layers.1.weight - torch.Size([1280, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.1.ffn.layers.1.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.1.ffn.layers.4.weight - torch.Size([320, 1280, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.1.ffn.layers.4.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.2.norm1.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.2.norm1.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.2.attn.attn.in_proj_weight - torch.Size([960, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.2.attn.attn.in_proj_bias - torch.Size([960]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.2.attn.attn.out_proj.weight - torch.Size([320, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.2.attn.attn.out_proj.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.2.attn.sr.weight - torch.Size([320, 320, 2, 2]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.2.attn.sr.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.2.attn.norm.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.2.attn.norm.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.2.norm2.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.2.norm2.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.2.ffn.layers.0.weight - torch.Size([1280, 320, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.2.ffn.layers.0.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.2.ffn.layers.1.weight - torch.Size([1280, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.2.ffn.layers.1.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.2.ffn.layers.4.weight - torch.Size([320, 1280, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.2.ffn.layers.4.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.3.norm1.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.3.norm1.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.3.attn.attn.in_proj_weight - torch.Size([960, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.3.attn.attn.in_proj_bias - torch.Size([960]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.3.attn.attn.out_proj.weight - torch.Size([320, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.3.attn.attn.out_proj.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.3.attn.sr.weight - torch.Size([320, 320, 2, 2]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.3.attn.sr.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.3.attn.norm.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.3.attn.norm.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.3.norm2.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.3.norm2.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.3.ffn.layers.0.weight - torch.Size([1280, 320, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.3.ffn.layers.0.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.3.ffn.layers.1.weight - torch.Size([1280, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.3.ffn.layers.1.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.3.ffn.layers.4.weight - torch.Size([320, 1280, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.3.ffn.layers.4.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.4.norm1.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.4.norm1.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.4.attn.attn.in_proj_weight - torch.Size([960, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.4.attn.attn.in_proj_bias - torch.Size([960]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.4.attn.attn.out_proj.weight - torch.Size([320, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.4.attn.attn.out_proj.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.4.attn.sr.weight - torch.Size([320, 320, 2, 2]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.4.attn.sr.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.4.attn.norm.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.4.attn.norm.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.4.norm2.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.4.norm2.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.4.ffn.layers.0.weight - torch.Size([1280, 320, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.4.ffn.layers.0.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.4.ffn.layers.1.weight - torch.Size([1280, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.4.ffn.layers.1.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.4.ffn.layers.4.weight - torch.Size([320, 1280, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.4.ffn.layers.4.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.5.norm1.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.5.norm1.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.5.attn.attn.in_proj_weight - torch.Size([960, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.5.attn.attn.in_proj_bias - torch.Size([960]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.5.attn.attn.out_proj.weight - torch.Size([320, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.5.attn.attn.out_proj.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.5.attn.sr.weight - torch.Size([320, 320, 2, 2]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.5.attn.sr.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.5.attn.norm.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.5.attn.norm.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.5.norm2.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.5.norm2.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.5.ffn.layers.0.weight - torch.Size([1280, 320, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.5.ffn.layers.0.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.5.ffn.layers.1.weight - torch.Size([1280, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.5.ffn.layers.1.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.5.ffn.layers.4.weight - torch.Size([320, 1280, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.1.5.ffn.layers.4.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.2.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.2.2.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.3.0.projection.weight - torch.Size([512, 320, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.3.0.projection.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.3.0.norm.weight - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.3.0.norm.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.3.1.0.norm1.weight - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.3.1.0.norm1.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.3.1.0.attn.attn.in_proj_weight - torch.Size([1536, 512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.3.1.0.attn.attn.in_proj_bias - torch.Size([1536]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.3.1.0.attn.attn.out_proj.weight - torch.Size([512, 512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.3.1.0.attn.attn.out_proj.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.3.1.0.norm2.weight - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.3.1.0.norm2.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:40 - mmengine - INFO - 
+backbone.layers.3.1.0.ffn.layers.0.weight - torch.Size([2048, 512, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.0.ffn.layers.0.bias - torch.Size([2048]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.0.ffn.layers.1.weight - torch.Size([2048, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.0.ffn.layers.1.bias - torch.Size([2048]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.0.ffn.layers.4.weight - torch.Size([512, 2048, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.0.ffn.layers.4.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.1.norm1.weight - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.1.norm1.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.1.attn.attn.in_proj_weight - torch.Size([1536, 512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.1.attn.attn.in_proj_bias - torch.Size([1536]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.1.attn.attn.out_proj.weight - torch.Size([512, 512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.1.attn.attn.out_proj.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.1.norm2.weight - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.1.norm2.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.1.ffn.layers.0.weight - torch.Size([2048, 512, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.1.ffn.layers.0.bias - torch.Size([2048]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.1.ffn.layers.1.weight - torch.Size([2048, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.1.ffn.layers.1.bias - torch.Size([2048]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.1.ffn.layers.4.weight - torch.Size([512, 2048, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.1.ffn.layers.4.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.2.norm1.weight - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.2.norm1.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.2.attn.attn.in_proj_weight - torch.Size([1536, 512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.2.attn.attn.in_proj_bias - torch.Size([1536]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.2.attn.attn.out_proj.weight - torch.Size([512, 512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.2.attn.attn.out_proj.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.2.norm2.weight - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.2.norm2.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.2.ffn.layers.0.weight - torch.Size([2048, 512, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.2.ffn.layers.0.bias - torch.Size([2048]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.2.ffn.layers.1.weight - torch.Size([2048, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.2.ffn.layers.1.bias - torch.Size([2048]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.2.ffn.layers.4.weight - torch.Size([512, 2048, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.1.2.ffn.layers.4.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.2.weight - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+backbone.layers.3.2.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+decode_head.conv_seg.weight - torch.Size([5, 256, 1, 1]): 
+NormalInit: mean=0, std=0.01, bias=0 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+decode_head.conv_seg.bias - torch.Size([5]): 
+NormalInit: mean=0, std=0.01, bias=0 
+ 
+11/28 06:12:41 - mmengine - INFO - 
+decode_head.convs.0.conv.weight - torch.Size([256, 64, 1, 1]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:41 - mmengine - INFO - 
+decode_head.convs.0.bn.weight - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:41 - mmengine - INFO - 
+decode_head.convs.0.bn.bias - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:41 - mmengine - INFO - 
+decode_head.convs.1.conv.weight - torch.Size([256, 128, 1, 1]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:41 - mmengine - INFO - 
+decode_head.convs.1.bn.weight - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:41 - mmengine - INFO - 
+decode_head.convs.1.bn.bias - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:41 - mmengine - INFO - 
+decode_head.convs.2.conv.weight - torch.Size([256, 320, 1, 1]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:41 - mmengine - INFO - 
+decode_head.convs.2.bn.weight - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:41 - mmengine - INFO - 
+decode_head.convs.2.bn.bias - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:41 - mmengine - INFO - 
+decode_head.convs.3.conv.weight - torch.Size([256, 512, 1, 1]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:41 - mmengine - INFO - 
+decode_head.convs.3.bn.weight - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:41 - mmengine - INFO - 
+decode_head.convs.3.bn.bias - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:41 - mmengine - INFO - 
+decode_head.fusion_conv.conv.weight - torch.Size([256, 1024, 1, 1]): 
+Initialized by user-defined `init_weights` in ConvModule  
+ 
+11/28 06:12:41 - mmengine - INFO - 
+decode_head.fusion_conv.bn.weight - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/28 06:12:41 - mmengine - INFO - 
+decode_head.fusion_conv.bn.bias - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+[gpu1] 20/2227 elapsed=7s
+[gpu0] 20/2228 elapsed=7s
+[gpu1] 40/2227 elapsed=13s
+[gpu0] 40/2228 elapsed=13s
+[gpu1] 60/2227 elapsed=19s
+[gpu0] 60/2228 elapsed=19s
+[gpu1] 80/2227 elapsed=25s
+[gpu0] 80/2228 elapsed=25s
+[gpu1] 100/2227 elapsed=31s
+[gpu0] 100/2228 elapsed=31s
+[gpu1] 120/2227 elapsed=37s
+[gpu0] 120/2228 elapsed=37s
+[gpu1] 140/2227 elapsed=43s
+[gpu0] 140/2228 elapsed=43s
+[gpu1] 160/2227 elapsed=49s
+[gpu0] 160/2228 elapsed=49s
+[gpu1] 180/2227 elapsed=55s
+[gpu0] 180/2228 elapsed=55s
+[gpu1] 200/2227 elapsed=61s
+[gpu0] 200/2228 elapsed=61s
+[gpu1] 220/2227 elapsed=68s
+[gpu0] 220/2228 elapsed=67s
+[gpu1] 240/2227 elapsed=74s
+[gpu0] 240/2228 elapsed=73s
+[gpu1] 260/2227 elapsed=80s
+[gpu0] 260/2228 elapsed=80s
+[gpu1] 280/2227 elapsed=86s
+[gpu0] 280/2228 elapsed=86s
+[gpu1] 300/2227 elapsed=93s
+[gpu0] 300/2228 elapsed=92s
+[gpu1] 320/2227 elapsed=99s
+[gpu0] 320/2228 elapsed=98s
+[gpu1] 340/2227 elapsed=105s
+[gpu0] 340/2228 elapsed=104s
+[gpu1] 360/2227 elapsed=111s
+[gpu0] 360/2228 elapsed=110s
+[gpu1] 380/2227 elapsed=117s
+[gpu0] 380/2228 elapsed=117s
+[gpu1] 400/2227 elapsed=123s
+[gpu0] 400/2228 elapsed=123s
+[gpu1] 420/2227 elapsed=129s
+[gpu0] 420/2228 elapsed=129s
+[gpu1] 440/2227 elapsed=135s
+[gpu0] 440/2228 elapsed=135s
+[gpu1] 460/2227 elapsed=141s
+[gpu0] 460/2228 elapsed=141s
+[gpu1] 480/2227 elapsed=148s
+[gpu0] 480/2228 elapsed=147s
+[gpu1] 500/2227 elapsed=154s
+[gpu0] 500/2228 elapsed=153s
+[gpu1] 520/2227 elapsed=160s
+[gpu0] 520/2228 elapsed=159s
+[gpu1] 540/2227 elapsed=166s
+[gpu0] 540/2228 elapsed=165s
+[gpu1] 560/2227 elapsed=172s
+[gpu0] 560/2228 elapsed=171s
+[gpu1] 580/2227 elapsed=178s
+[gpu0] 580/2228 elapsed=177s
+[gpu1] 600/2227 elapsed=184s
+[gpu0] 600/2228 elapsed=183s
+[gpu1] 620/2227 elapsed=190s
+[gpu0] 620/2228 elapsed=189s
+[gpu1] 640/2227 elapsed=196s
+[gpu0] 640/2228 elapsed=195s
+[gpu1] 660/2227 elapsed=202s
+[gpu0] 660/2228 elapsed=202s
+[gpu1] 680/2227 elapsed=209s
+[gpu0] 680/2228 elapsed=208s
+[gpu1] 700/2227 elapsed=215s
+[gpu0] 700/2228 elapsed=214s
+[gpu1] 720/2227 elapsed=221s
+[gpu0] 720/2228 elapsed=220s
+[gpu1] 740/2227 elapsed=227s
+[gpu0] 740/2228 elapsed=226s
+[gpu1] 760/2227 elapsed=233s
+[gpu0] 760/2228 elapsed=232s
+[gpu1] 780/2227 elapsed=239s
+[gpu0] 780/2228 elapsed=238s
+[gpu1] 800/2227 elapsed=245s
+[gpu0] 800/2228 elapsed=244s
+[gpu1] 820/2227 elapsed=251s
+[gpu0] 820/2228 elapsed=250s
+[gpu1] 840/2227 elapsed=258s
+[gpu0] 840/2228 elapsed=256s
+[gpu1] 860/2227 elapsed=264s
+[gpu0] 860/2228 elapsed=263s
+[gpu1] 880/2227 elapsed=270s
+[gpu0] 880/2228 elapsed=269s
+[gpu1] 900/2227 elapsed=276s
+[gpu0] 900/2228 elapsed=275s
+[gpu1] 920/2227 elapsed=283s
+[gpu0] 920/2228 elapsed=281s
+[gpu1] 940/2227 elapsed=289s
+[gpu0] 940/2228 elapsed=287s
+[gpu0] 960/2228 elapsed=293s
+[gpu1] 960/2227 elapsed=295s
+[gpu0] 980/2228 elapsed=299s
+[gpu1] 980/2227 elapsed=301s
+[gpu1] 1000/2227 elapsed=307s
+[gpu0] 1000/2228 elapsed=306s
+[gpu1] 1020/2227 elapsed=313s
+[gpu0] 1020/2228 elapsed=312s
+[gpu0] 1040/2228 elapsed=318s
+[gpu1] 1040/2227 elapsed=319s
+[gpu0] 1060/2228 elapsed=324s
+[gpu1] 1060/2227 elapsed=326s
+[gpu0] 1080/2228 elapsed=330s
+[gpu1] 1080/2227 elapsed=332s
+[gpu0] 1100/2228 elapsed=336s
+[gpu1] 1100/2227 elapsed=338s
+[gpu0] 1120/2228 elapsed=342s
+[gpu1] 1120/2227 elapsed=344s
+[gpu1] 1140/2227 elapsed=350s
+[gpu0] 1140/2228 elapsed=349s
+[gpu1] 1160/2227 elapsed=356s
+[gpu0] 1160/2228 elapsed=355s
+[gpu1] 1180/2227 elapsed=363s
+[gpu0] 1180/2228 elapsed=361s
+[gpu1] 1200/2227 elapsed=369s
+[gpu0] 1200/2228 elapsed=367s
+[gpu1] 1220/2227 elapsed=375s
+[gpu0] 1220/2228 elapsed=373s
+[gpu1] 1240/2227 elapsed=381s
+[gpu0] 1240/2228 elapsed=379s
+[gpu1] 1260/2227 elapsed=387s
+[gpu0] 1260/2228 elapsed=386s
+[gpu1] 1280/2227 elapsed=393s
+[gpu0] 1280/2228 elapsed=392s
+[gpu1] 1300/2227 elapsed=399s
+[gpu0] 1300/2228 elapsed=398s
+[gpu1] 1320/2227 elapsed=406s
+[gpu0] 1320/2228 elapsed=404s
+[gpu1] 1340/2227 elapsed=412s
+[gpu0] 1340/2228 elapsed=410s
+[gpu1] 1360/2227 elapsed=418s
+[gpu0] 1360/2228 elapsed=417s
+[gpu1] 1380/2227 elapsed=424s
+[gpu0] 1380/2228 elapsed=423s
+[gpu1] 1400/2227 elapsed=430s
+[gpu0] 1400/2228 elapsed=429s
+[gpu1] 1420/2227 elapsed=436s
+[gpu0] 1420/2228 elapsed=435s
+[gpu1] 1440/2227 elapsed=442s
+[gpu0] 1440/2228 elapsed=441s
+[gpu1] 1460/2227 elapsed=448s
+[gpu0] 1460/2228 elapsed=447s
+[gpu1] 1480/2227 elapsed=455s
+[gpu0] 1480/2228 elapsed=454s
+[gpu1] 1500/2227 elapsed=461s
+[gpu0] 1500/2228 elapsed=460s
+[gpu1] 1520/2227 elapsed=467s
+[gpu0] 1520/2228 elapsed=466s
+[gpu1] 1540/2227 elapsed=473s
+[gpu0] 1540/2228 elapsed=472s
+[gpu1] 1560/2227 elapsed=479s
+[gpu0] 1560/2228 elapsed=478s
+[gpu1] 1580/2227 elapsed=485s
+[gpu0] 1580/2228 elapsed=484s
+[gpu1] 1600/2227 elapsed=491s
+[gpu0] 1600/2228 elapsed=490s
+[gpu1] 1620/2227 elapsed=497s
+[gpu0] 1620/2228 elapsed=496s
+[gpu1] 1640/2227 elapsed=503s
+[gpu0] 1640/2228 elapsed=502s
+[gpu1] 1660/2227 elapsed=509s
+[gpu0] 1660/2228 elapsed=508s
+[gpu1] 1680/2227 elapsed=515s
+[gpu0] 1680/2228 elapsed=515s
+[gpu1] 1700/2227 elapsed=522s
+[gpu0] 1700/2228 elapsed=521s
+[gpu1] 1720/2227 elapsed=528s
+[gpu0] 1720/2228 elapsed=527s
+[gpu1] 1740/2227 elapsed=534s
+[gpu0] 1740/2228 elapsed=533s
+[gpu1] 1760/2227 elapsed=540s
+[gpu0] 1760/2228 elapsed=539s
+[gpu1] 1780/2227 elapsed=546s
+[gpu0] 1780/2228 elapsed=545s
+[gpu1] 1800/2227 elapsed=552s
+[gpu0] 1800/2228 elapsed=551s
+[gpu1] 1820/2227 elapsed=558s
+[gpu0] 1820/2228 elapsed=557s
+[gpu1] 1840/2227 elapsed=564s
+[gpu0] 1840/2228 elapsed=563s
+[gpu1] 1860/2227 elapsed=570s
+[gpu0] 1860/2228 elapsed=569s
+[gpu1] 1880/2227 elapsed=576s
+[gpu0] 1880/2228 elapsed=575s
+[gpu1] 1900/2227 elapsed=582s
+[gpu0] 1900/2228 elapsed=581s
+[gpu1] 1920/2227 elapsed=588s
+[gpu0] 1920/2228 elapsed=587s
+[gpu1] 1940/2227 elapsed=594s
+[gpu0] 1940/2228 elapsed=593s
+[gpu1] 1960/2227 elapsed=600s
+[gpu0] 1960/2228 elapsed=599s
+[gpu1] 1980/2227 elapsed=606s
+[gpu0] 1980/2228 elapsed=605s
+[gpu1] 2000/2227 elapsed=612s
+[gpu0] 2000/2228 elapsed=611s
+[gpu1] 2020/2227 elapsed=618s
+[gpu0] 2020/2228 elapsed=617s
+[gpu1] 2040/2227 elapsed=624s
+[gpu0] 2040/2228 elapsed=623s
+[gpu1] 2060/2227 elapsed=630s
+[gpu0] 2060/2228 elapsed=629s
+[gpu1] 2080/2227 elapsed=636s
+[gpu0] 2080/2228 elapsed=636s
+[gpu1] 2100/2227 elapsed=642s
+[gpu0] 2100/2228 elapsed=642s
+[gpu1] 2120/2227 elapsed=648s
+[gpu0] 2120/2228 elapsed=648s
+[gpu1] 2140/2227 elapsed=654s
+[gpu0] 2140/2228 elapsed=654s
+[gpu1] 2160/2227 elapsed=660s
+[gpu0] 2160/2228 elapsed=660s
+[gpu1] 2180/2227 elapsed=666s
+[gpu0] 2180/2228 elapsed=666s
+[gpu1] 2200/2227 elapsed=672s
+[gpu0] 2200/2228 elapsed=672s
+[gpu1] 2220/2227 elapsed=678s
+[gpu0] 2220/2228 elapsed=678s
+[gpu1] 2227/2227 elapsed=680s
+{'phase': 'worker_done', 'rank': 1, 'n': 2227}
+[gpu0] 2228/2228 elapsed=680s
+{'phase': 'worker_done', 'rank': 0, 'n': 2228}
+{
+  "json": "/mnt/data/LuSNAR_Seg/official_split_compare/core_clean/results/official_S_BLV_s44_20261128_062404.json",
+  "md": "/mnt/data/LuSNAR_Seg/official_split_compare/core_clean/results/official_S_BLV_s44_20261128_062404.md",
+  "pooled_mIoU": 0.9283381443007436,
+  "scene_mean": 0.9309801536772425
+}

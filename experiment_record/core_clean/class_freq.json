@@ -1,0 +1,30 @@
+{
+  "scenes": [
+    1,
+    2,
+    4,
+    6,
+    8,
+    9
+  ],
+  "n_images": 8551,
+  "class_counts": [
+    6142309259,
+    250093898,
+    114866988,
+    301872142,
+    2157231089
+  ],
+  "class_freq": [
+    0.6850383094062221,
+    0.027892425121333695,
+    0.012810863788860358,
+    0.0336671393596001,
+    0.24059126232398378
+  ],
+  "labeled_pixels": 8966373376,
+  "unmapped_pixels": 0,
+  "pair_list_sha256": "c7ba0b5a753b5b1b849002d497c5fe2ac0c0dd608b3dc637d59a3f615c49e591",
+  "source": "scan_scene_pairs official_split_compare/data/train Moon_1/2/4/6/8/9",
+  "note": "Used only by S_BLV and S_ROW_BLV. Not the 1600-image smoke meta."
+}

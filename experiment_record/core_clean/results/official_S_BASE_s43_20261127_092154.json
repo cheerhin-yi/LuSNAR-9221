@@ -1,0 +1,96 @@
+{
+  "created_at": "2026-11-27 09:21:54",
+  "timezone": "Asia/Shanghai",
+  "role": "paper-split official test, pre-registered ladder; never for competition submission",
+  "checkpoint": "/mnt/data/LuSNAR_Seg/official_split_compare/core_clean/work_dirs/train_S_BASE_20k_core_s43_b24/last.pth",
+  "config_label": "S_BASE_s43",
+  "split": "train Moon_1/2/4/6/8/9, test Moon_3/5/7",
+  "primary_metric": "pooled mIoU over Moon_3/5/7",
+  "pooled_overall_mIoU": 0.9340229259205424,
+  "pooled_per_class_IoU": {
+    "regolith": 0.9934495324337568,
+    "rock": 0.8871179035783593,
+    "crater": 0.8411189374896014,
+    "mountain": 0.9505035147007855,
+    "sky": 0.9979247414002094
+  },
+  "paper_score_scene_mean_mIoU": 0.9364674680159119,
+  "paper_score_percent": 93.64674680159119,
+  "per_scene": {
+    "Moon_3": {
+      "n_images": 1230,
+      "unmapped_gt_pixels": 0,
+      "present_classes": [
+        "regolith",
+        "rock",
+        "crater",
+        "mountain",
+        "sky"
+      ],
+      "mIoU": 0.9396250982280316,
+      "per_class_IoU": {
+        "regolith": 0.9956022486524571,
+        "rock": 0.9072008020135586,
+        "crater": 0.8715623985989998,
+        "mountain": 0.9266631941407271,
+        "sky": 0.9970968477344152
+      }
+    },
+    "Moon_5": {
+      "n_images": 1599,
+      "unmapped_gt_pixels": 0,
+      "present_classes": [
+        "regolith",
+        "rock",
+        "crater",
+        "mountain",
+        "sky"
+      ],
+      "mIoU": 0.9321933238599188,
+      "per_class_IoU": {
+        "regolith": 0.9935528458887746,
+        "rock": 0.8618546293679548,
+        "crater": 0.8692408995878528,
+        "mountain": 0.938753421993359,
+        "sky": 0.9975648224616528
+      }
+    },
+    "Moon_7": {
+      "n_images": 1626,
+      "unmapped_gt_pixels": 0,
+      "present_classes": [
+        "regolith",
+        "rock",
+        "crater",
+        "mountain",
+        "sky"
+      ],
+      "mIoU": 0.9375839819597852,
+      "per_class_IoU": {
+        "regolith": 0.9916679075244494,
+        "rock": 0.903480871603004,
+        "crater": 0.8145142590944733,
+        "mountain": 0.9793948415053079,
+        "sky": 0.9988620300716913
+      }
+    }
+  },
+  "n_images": 4455,
+  "wall_s": 633.9,
+  "gpus": 2,
+  "inference": {
+    "crop": 512,
+    "stride": 256,
+    "scales": [
+      1.0
+    ]
+  },
+  "label_alignment": "official RGB palette -> COLOR_TO_ID",
+  "hist_npz": "/mnt/data/LuSNAR_Seg/official_split_compare/core_clean/results/official_S_BASE_s43_20261127_092154_hist.npz",
+  "unmapped_gt_pixels": {
+    "Moon_3": 0,
+    "Moon_5": 0,
+    "Moon_7": 0
+  },
+  "checkpoint_selection": "last iteration only; this eval did not select the checkpoint"
+}

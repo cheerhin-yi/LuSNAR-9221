@@ -1,0 +1,4 @@
+[matrix 2026-11-21 13:24:28] matrix start arms=[V_B1C M_ROW M_BLV M_ROW_BLV A0] seeds=[42] workers=8
+[matrix 2026-11-21 13:24:28] arm=V_B1C seed=42 BEGIN
+[matrix 2026-11-21 13:24:28] ram_guard available=48502MiB (red line 16000MiB)
+[matrix 2026-11-21 13:24:28] arm=V_B1C seed=42 round: from_iter=0 end=2000

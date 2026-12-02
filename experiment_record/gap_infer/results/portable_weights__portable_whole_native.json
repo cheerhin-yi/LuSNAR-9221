@@ -1,0 +1,114 @@
+{
+  "created_at": "2026-11-29 13:30:52",
+  "timezone": "Asia/Shanghai",
+  "role": "inference-protocol attribution only; not a training result",
+  "tag": "portable_weights__portable_whole_native",
+  "split": "test Moon_3/5/7; train scenes were not re-scored",
+  "checkpoint": "/mnt/data/LuSNAR_Seg/official_split_compare/core_clean/work_dirs/train_S_BASE_20k_core_s42_b24/last.pth",
+  "weights_family": "portable",
+  "family": "portable",
+  "protocol": "portable_whole_native",
+  "description": "one forward at 1024, portable BGR norm, bf16, bilinear to 1024",
+  "checkpoint_selection": "not used; last or iter_20000 only",
+  "test_set_already_seen": true,
+  "primary_metric": "pooled mIoU over Moon_3/5/7",
+  "pooled_overall_mIoU": 0.9304755250409311,
+  "pooled_per_class_IoU": {
+    "regolith": 0.9928763816310046,
+    "rock": 0.8746374453021967,
+    "crater": 0.8455907904506146,
+    "mountain": 0.9432841191321706,
+    "sky": 0.9959888886886691
+  },
+  "pooled_gt_pixels": {
+    "regolith": 3225692987,
+    "rock": 90789106,
+    "crater": 65719980,
+    "mountain": 132974670,
+    "sky": 1156229337
+  },
+  "scene_mean_mIoU": 0.932121547796263,
+  "per_scene": {
+    "Moon_3": {
+      "present_classes": [
+        "regolith",
+        "rock",
+        "crater",
+        "mountain",
+        "sky"
+      ],
+      "mIoU": 0.9355231820921084,
+      "per_class_IoU": {
+        "regolith": 0.9941606560904265,
+        "rock": 0.9027649174897058,
+        "crater": 0.8524847029746153,
+        "mountain": 0.933993737150385,
+        "sky": 0.9942118967554096
+      },
+      "gt_pixels": {
+        "regolith": 898130938,
+        "rock": 21776516,
+        "crater": 9522515,
+        "mountain": 38479155,
+        "sky": 321839356
+      },
+      "n_images": 1230
+    },
+    "Moon_5": {
+      "present_classes": [
+        "regolith",
+        "rock",
+        "crater",
+        "mountain",
+        "sky"
+      ],
+      "mIoU": 0.9233781337437957,
+      "per_class_IoU": {
+        "regolith": 0.9930758310041239,
+        "rock": 0.8389643134406193,
+        "crater": 0.8688487804179978,
+        "mountain": 0.9198533428034209,
+        "sky": 0.9961484010528169
+      },
+      "gt_pixels": {
+        "regolith": 1175938184,
+        "rock": 36472359,
+        "crater": 22634161,
+        "mountain": 44319067,
+        "sky": 397309253
+      },
+      "n_images": 1599
+    },
+    "Moon_7": {
+      "present_classes": [
+        "regolith",
+        "rock",
+        "crater",
+        "mountain",
+        "sky"
+      ],
+      "mIoU": 0.9374633275528851,
+      "per_class_IoU": {
+        "regolith": 0.9916723445268228,
+        "rock": 0.8987750925553417,
+        "crater": 0.8285713424547274,
+        "mountain": 0.9711408689755426,
+        "sky": 0.9971569892519904
+      },
+      "gt_pixels": {
+        "regolith": 1151623865,
+        "rock": 32540231,
+        "crater": 33563304,
+        "mountain": 50176448,
+        "sky": 437080728
+      },
+      "n_images": 1626
+    }
+  },
+  "n_images": 4455,
+  "wall_s": 1882.4,
+  "wall_s_is_combined_pass": true,
+  "gpus": 2,
+  "hist_definition": "hist[gt, pred]",
+  "disclosure": "Moon_3/5/7 were already viewed in historical TTA, I1a and SIR. This pass does not choose a checkpoint, seed, or module."
+}

@@ -1,0 +1,25 @@
+[stock 2026-11-23 16:06:25] gate PASS: available=54227MiB PSI=0%
+[stock 2026-11-23 16:06:25] stock train start run=segformer_b2_stock_20k_trial2k iters=2000 batch=48 workers=6 trial=1
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmengine/utils/dl_utils/setup_env.py:46: UserWarning: Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmengine/utils/dl_utils/setup_env.py:56: UserWarning: Setting MKL_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/mnt/data/LuSNAR_Seg/official_split_compare/stock_repro/scripts/train.py", line 104, in <module>
+    main()
+  File "/mnt/data/LuSNAR_Seg/official_split_compare/stock_repro/scripts/train.py", line 93, in main
+    runner = Runner.from_cfg(cfg)
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmengine/runner/runner.py", line 462, in from_cfg
+    runner = cls(
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmengine/runner/runner.py", line 372, in __init__
+    self.setup_env(env_cfg)
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmengine/runner/runner.py", line 675, in setup_env
+    init_dist(self.launcher, **dist_cfg)
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmengine/dist/utils.py", line 85, in init_dist
+    _init_dist_pytorch(backend, init_backend=init_backend, **kwargs)
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmengine/dist/utils.py", line 102, in _init_dist_pytorch
+    rank = int(os.environ['RANK'])
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/os.py", line 680, in __getitem__
+    raise KeyError(key) from None
+KeyError: 'RANK'
+[stock 2026-11-23 16:06:28] stock train end run=segformer_b2_stock_20k_trial2k exit=1

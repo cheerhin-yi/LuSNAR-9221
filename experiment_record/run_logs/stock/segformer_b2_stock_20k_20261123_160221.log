@@ -1,0 +1,21 @@
+[stock 2026-11-23 16:02:21] gate PASS: available=54416MiB PSI=0%
+[stock 2026-11-23 16:02:21] stock train start run=segformer_b2_stock_20k_trial2k iters=2000 batch=48 workers=6 trial=1
+Traceback (most recent call last):
+  File "/mnt/data/LuSNAR_Seg/official_split_compare/stock_repro/scripts/train.py", line 104, in <module>
+    main()
+  File "/mnt/data/LuSNAR_Seg/official_split_compare/stock_repro/scripts/train.py", line 93, in main
+    runner = Runner.from_cfg(cfg)
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmengine/runner/runner.py", line 461, in from_cfg
+    cfg = copy.deepcopy(cfg)
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/copy.py", line 153, in deepcopy
+    y = copier(memo)
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmengine/config/config.py", line 1532, in __deepcopy__
+    super(Config, other).__setattr__(key, copy.deepcopy(value, memo))
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/copy.py", line 153, in deepcopy
+    y = copier(memo)
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmengine/config/config.py", line 144, in __deepcopy__
+    other[copy.deepcopy(key, memo)] = copy.deepcopy(value, memo)
+  File "/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/copy.py", line 161, in deepcopy
+    rv = reductor(4)
+TypeError: cannot pickle 'module' object
+[stock 2026-11-23 16:02:24] stock train end run=segformer_b2_stock_20k_trial2k exit=1

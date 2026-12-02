@@ -1,0 +1,78 @@
+{
+  "role": "qualitative errors, not a checkpoint selection",
+  "checkpoint": "/mnt/data/LuSNAR_Seg/official_split_compare/core_clean/work_dirs/train_S_BASE_20k_core_s42_b24/last.pth",
+  "frames": [
+    {
+      "reason": "low_rock_iou",
+      "scene": 3,
+      "name": "1693290393605975040.png",
+      "iou": 0.14217633042096903,
+      "gt_pixels": 4162,
+      "file": "low_rock_iou_Moon3_1693290393605975040.png",
+      "panel": "BGR image | GT color | portable S_BASE seed 42 slide prediction"
+    },
+    {
+      "reason": "low_rock_iou",
+      "scene": 5,
+      "name": "1693360241342560000.png",
+      "iou": 0.3226468325211593,
+      "gt_pixels": 2664,
+      "file": "low_rock_iou_Moon5_1693360241342560000.png",
+      "panel": "BGR image | GT color | portable S_BASE seed 42 slide prediction"
+    },
+    {
+      "reason": "low_rock_iou",
+      "scene": 5,
+      "name": "1693360239459217408.png",
+      "iou": 0.35139393939393937,
+      "gt_pixels": 3094,
+      "file": "low_rock_iou_Moon5_1693360239459217408.png",
+      "panel": "BGR image | GT color | portable S_BASE seed 42 slide prediction"
+    },
+    {
+      "reason": "low_rock_iou",
+      "scene": 5,
+      "name": "1693360236825687808.png",
+      "iou": 0.35977653631284917,
+      "gt_pixels": 1743,
+      "file": "low_rock_iou_Moon5_1693360236825687808.png",
+      "panel": "BGR image | GT color | portable S_BASE seed 42 slide prediction"
+    },
+    {
+      "reason": "low_crater_iou",
+      "scene": 5,
+      "name": "1693360268568763648.png",
+      "iou": 0.0,
+      "gt_pixels": 401,
+      "file": "low_crater_iou_Moon5_1693360268568763648.png",
+      "panel": "BGR image | GT color | portable S_BASE seed 42 slide prediction"
+    },
+    {
+      "reason": "low_crater_iou",
+      "scene": 7,
+      "name": "1693385354126117632.png",
+      "iou": 0.0,
+      "gt_pixels": 424,
+      "file": "low_crater_iou_Moon7_1693385354126117632.png",
+      "panel": "BGR image | GT color | portable S_BASE seed 42 slide prediction"
+    },
+    {
+      "reason": "low_crater_iou",
+      "scene": 7,
+      "name": "1693385356455779328.png",
+      "iou": 0.0,
+      "gt_pixels": 407,
+      "file": "low_crater_iou_Moon7_1693385356455779328.png",
+      "panel": "BGR image | GT color | portable S_BASE seed 42 slide prediction"
+    },
+    {
+      "reason": "low_crater_iou",
+      "scene": 7,
+      "name": "1693385356344335872.png",
+      "iou": 0.0,
+      "gt_pixels": 505,
+      "file": "low_crater_iou_Moon7_1693385356344335872.png",
+      "panel": "BGR image | GT color | portable S_BASE seed 42 slide prediction"
+    }
+  ]
+}

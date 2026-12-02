@@ -1,0 +1,12 @@
+[matrix-cui 2026-11-22 12:26:14] matrix-cui v4 start arms=[V_B1C M_ROW M_BLV M_ROW_BLV] seeds=[42] batch=24 workers=12 night-window=22-08
+[matrix-cui 2026-11-22 12:26:14] SKIP V_B1C seed42 (complete + evaluated)
+[matrix-cui 2026-11-22 12:26:14] resting 600s between arms
+[matrix-cui 2026-11-22 12:36:14] arm=M_ROW seed=42 BEGIN (batch=24 workers=12)
+[matrix-cui 2026-11-22 12:36:14] ram_guard PASS: available=52834MiB, PSI=0%, no compile/train/GPU conflicts
+[matrix-cui 2026-11-22 12:36:14] arm=M_ROW seed=42 round: from_iter=10000 end=12000
+[matrix-cui 2026-11-22 13:07:50] arm=M_ROW seed=42 round ok reached=12000 duration=1896s
+[matrix-cui 2026-11-22 13:07:50] arm=M_ROW seed=42 resting 600s
+[matrix-cui 2026-11-22 13:17:50] ram_guard PASS: available=51808MiB, PSI=0%, no compile/train/GPU conflicts
+[matrix-cui 2026-11-22 13:17:50] arm=M_ROW seed=42 round: from_iter=12000 end=14000
+[matrix-cui 2026-11-22 13:55:05] arm=M_ROW seed=42 round ok reached=14000 duration=2235s
+[matrix-cui 2026-11-22 13:55:05] arm=M_ROW seed=42 resting 600s

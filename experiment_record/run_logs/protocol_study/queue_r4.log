@@ -1,0 +1,81 @@
+QUEUE r4 start 2026-12-01 13:36:57 pid=1220071
+cache clean begin 2026-12-01 13:36:57
+cache clean done 2026-12-01 13:37:05
+START train r4_stock_nophoto_s43 2026-12-01 13:37:07
+TRAIN_OK r4_stock_nophoto_s43 2026-12-01 16:08:47
+WAIT resources n=1 avail=49423MiB psi=0 2026-12-01 16:08:47
+WAIT resources n=2 avail=49594MiB psi=0 2026-12-01 16:13:47
+WAIT resources n=3 avail=49592MiB psi=0 2026-12-01 16:18:47
+WAIT resources n=4 avail=49598MiB psi=0 2026-12-01 16:23:47
+WAIT resources n=5 avail=49585MiB psi=0 2026-12-01 16:28:47
+WAIT resources n=6 avail=49577MiB psi=0 2026-12-01 16:33:47
+WAIT resources n=7 avail=49648MiB psi=0 2026-12-01 16:38:47
+WAIT resources n=8 avail=49481MiB psi=0 2026-12-01 16:43:48
+WAIT resources n=9 avail=49581MiB psi=0 2026-12-01 16:48:48
+WAIT resources n=10 avail=49623MiB psi=0 2026-12-01 16:53:48
+WAIT resources n=11 avail=49405MiB psi=0 2026-12-01 16:58:48
+WAIT resources n=12 avail=49646MiB psi=0 2026-12-01 17:03:48
+WAIT resources n=13 avail=49569MiB psi=0 2026-12-01 17:08:48
+WAIT resources n=14 avail=49578MiB psi=0 2026-12-01 17:13:48
+WAIT resources n=15 avail=49630MiB psi=0 2026-12-01 17:18:48
+WAIT resources n=16 avail=49566MiB psi=0 2026-12-01 17:23:48
+WAIT resources n=17 avail=49538MiB psi=0 2026-12-01 17:28:48
+WAIT resources n=18 avail=49584MiB psi=0 2026-12-01 17:33:49
+WAIT resources n=19 avail=49498MiB psi=0 2026-12-01 17:38:49
+WAIT resources n=20 avail=49607MiB psi=0 2026-12-01 17:43:49
+WAIT resources n=21 avail=49648MiB psi=0 2026-12-01 17:48:49
+WAIT resources n=22 avail=49587MiB psi=0 2026-12-01 17:53:49
+WAIT resources n=23 avail=49612MiB psi=0 2026-12-01 17:58:49
+WAIT resources n=24 avail=49581MiB psi=0 2026-12-01 18:03:49
+WAIT resources n=25 avail=49621MiB psi=0 2026-12-01 18:08:49
+WAIT resources n=26 avail=49663MiB psi=0 2026-12-01 18:13:49
+WAIT resources n=27 avail=49546MiB psi=0 2026-12-01 18:18:49
+WAIT resources n=28 avail=49582MiB psi=0 2026-12-01 18:23:50
+EVAL r4_stock_nophoto_s43 2026-12-01 18:28:50
+SCORE r4_stock_nophoto_s43 0.9174407862767889
+WAIT resources n=1 avail=44910MiB psi=0 2026-12-01 18:42:13
+WAIT resources n=2 avail=44565MiB psi=0 2026-12-01 18:47:13
+WAIT resources n=3 avail=44472MiB psi=0 2026-12-01 18:52:13
+WAIT resources n=4 avail=44492MiB psi=0 2026-12-01 18:57:14
+WAIT resources n=5 avail=44514MiB psi=0 2026-12-01 19:02:14
+WAIT resources n=6 avail=44604MiB psi=0 2026-12-01 19:07:14
+WAIT resources n=7 avail=44621MiB psi=0 2026-12-01 19:12:14
+WAIT resources n=8 avail=44678MiB psi=0 2026-12-01 19:17:14
+WAIT resources n=9 avail=44631MiB psi=0 2026-12-01 19:22:14
+WAIT resources n=10 avail=44622MiB psi=0 2026-12-01 19:27:14
+WAIT resources n=11 avail=44578MiB psi=0 2026-12-01 19:32:14
+WAIT resources n=12 avail=44489MiB psi=0 2026-12-01 19:37:14
+WAIT resources n=13 avail=44597MiB psi=0 2026-12-01 19:42:14
+WAIT resources n=14 avail=44359MiB psi=0 2026-12-01 19:47:15
+WAIT resources n=15 avail=44294MiB psi=0 2026-12-01 19:52:15
+WAIT resources n=16 avail=44255MiB psi=0 2026-12-01 19:57:15
+WAIT resources n=17 avail=44273MiB psi=0 2026-12-01 20:02:15
+WAIT resources n=18 avail=44291MiB psi=0 2026-12-01 20:07:15
+WAIT resources n=19 avail=48950MiB psi=0 2026-12-01 20:12:15
+WAIT resources n=20 avail=48909MiB psi=0 2026-12-01 20:17:15
+WAIT resources n=21 avail=49054MiB psi=0 2026-12-01 20:22:15
+WAIT resources n=22 avail=48966MiB psi=0 2026-12-01 20:27:15
+WAIT resources n=23 avail=48959MiB psi=0 2026-12-01 20:32:16
+WAIT resources n=24 avail=48953MiB psi=0 2026-12-01 20:37:16
+WAIT resources n=25 avail=48977MiB psi=0 2026-12-01 20:42:16
+WAIT resources n=26 avail=53135MiB psi=0 2026-12-01 20:47:16
+WAIT resources n=27 avail=53062MiB psi=0 2026-12-01 20:52:16
+WAIT resources n=28 avail=53185MiB psi=0 2026-12-01 20:57:16
+WAIT resources n=29 avail=53127MiB psi=0 2026-12-01 21:02:16
+WAIT resources n=30 avail=49921MiB psi=0 2026-12-01 21:07:16
+WAIT resources n=31 avail=52485MiB psi=0 2026-12-01 21:12:17
+WAIT resources n=32 avail=52520MiB psi=0 2026-12-01 21:17:17
+WAIT resources n=33 avail=52501MiB psi=0 2026-12-01 21:22:17
+WAIT resources n=34 avail=52486MiB psi=0 2026-12-01 21:27:17
+WAIT resources n=35 avail=52424MiB psi=0 2026-12-01 21:32:17
+WAIT resources n=36 avail=52261MiB psi=0 2026-12-01 21:37:17
+WAIT resources n=37 avail=51118MiB psi=0 2026-12-01 21:42:17
+WAIT resources n=38 avail=52524MiB psi=0 2026-12-01 21:47:18
+WAIT resources n=39 avail=52422MiB psi=0 2026-12-01 21:52:18
+cache clean begin 2026-12-01 21:57:18
+cache clean done 2026-12-01 21:57:25
+START train r4_stock_nophoto_s44 2026-12-01 21:57:27
+TRAIN_OK r4_stock_nophoto_s44 2026-12-02 00:00:09
+EVAL r4_stock_nophoto_s44 2026-12-02 00:00:09
+SCORE r4_stock_nophoto_s44 0.9137104781761396
+DONE: R4 seeds 43 and 44 finished 2026-12-02 00:08:55

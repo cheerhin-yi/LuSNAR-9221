@@ -1,0 +1,17 @@
+{
+  "time": "2026-11-20T22:34:44.183563+08:00",
+  "status": "blocked",
+  "training_started": false,
+  "launcher_pid": null,
+  "training_pids": [],
+  "training_log": null,
+  "iter": null,
+  "loss": null,
+  "reason": "Stock MMSeg module registration fails: ModuleNotFoundError: No module named 'mmcv._ext'; installed mmcv-lite 2.1.0 has no compiled extension",
+  "hardware": "Both GPUs visible/idle. No NVRM/Xid/AER/fallen messages found in current kernel output since21:34; user says onsite handling complete; no new hardware failure seen. Launch blocked by dependency, not old-history gate.",
+  "pretrain_sha256": "66e8bf7068891148bc097433ddf8e55e690b6f9e17f543edb405f1112b8d330e",
+  "pretrain_load_validated": false,
+  "environment_modified": false,
+  "source_modified": false,
+  "gpu_model_test_performed": false
+}

@@ -1,0 +1,4 @@
+2026-11-20T22:34:44.183563+08:00
+               total        used        free      shared  buff/cache   available
+内存：          61Gi        11Gi       825Mi       652Mi        50Gi        49Gi
+交换：         8.0Gi       494Mi       7.5Gi

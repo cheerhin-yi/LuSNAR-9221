@@ -1,0 +1,19 @@
+{'phase': 'start', 'n_images': 1102, 'gpus': 2}
+Traceback (most recent call last):
+  File "/mnt/data/LuSNAR_Seg/official_split_compare/dev_holdout/scripts/eval_moon6.py", line 154, in <module>
+    main()
+  File "/mnt/data/LuSNAR_Seg/official_split_compare/dev_holdout/scripts/eval_moon6.py", line 106, in main
+    p.start()
+  File "/home/cui/miniconda3/envs/lusnar/lib/python3.10/multiprocessing/process.py", line 121, in start
+    self._popen = self._Popen(self)
+  File "/home/cui/miniconda3/envs/lusnar/lib/python3.10/multiprocessing/context.py", line 288, in _Popen
+    return Popen(process_obj)
+  File "/home/cui/miniconda3/envs/lusnar/lib/python3.10/multiprocessing/popen_spawn_posix.py", line 32, in __init__
+    super().__init__(process_obj)
+  File "/home/cui/miniconda3/envs/lusnar/lib/python3.10/multiprocessing/popen_fork.py", line 19, in __init__
+    self._launch(process_obj)
+  File "/home/cui/miniconda3/envs/lusnar/lib/python3.10/multiprocessing/popen_spawn_posix.py", line 47, in _launch
+    reduction.dump(process_obj, fp)
+  File "/home/cui/miniconda3/envs/lusnar/lib/python3.10/multiprocessing/reduction.py", line 60, in dump
+    ForkingPickler(file, protocol).dump(obj)
+AttributeError: Can't pickle local object 'main.<locals>.child'

@@ -1,0 +1,97 @@
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmseg/models/builder.py:36: UserWarning: ``build_loss`` would be deprecated soon, please use ``mmseg.registry.MODELS.build()`` 
+  warnings.warn('``build_loss`` would be deprecated soon, please use '
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmseg/models/losses/cross_entropy_loss.py:250: UserWarning: Default ``avg_non_ignore`` is False, if you would like to ignore the certain label and average loss over non-ignore labels, which is the same with PyTorch official cross_entropy, set ``avg_non_ignore=True``.
+  warnings.warn(
+Loads checkpoint by local backend from path: /mnt/data/LuSNAR_Seg/official_split_compare/stock_repro/work_dirs/segformer_b2_stock_20k/iter_20000.pth
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+DUMP stock 50/4455
+DUMP stock 100/4455
+DUMP stock 150/4455
+DUMP stock 200/4455
+DUMP stock 250/4455
+DUMP stock 300/4455
+DUMP stock 350/4455
+DUMP stock 400/4455
+DUMP stock 450/4455
+DUMP stock 500/4455
+DUMP stock 550/4455
+DUMP stock 600/4455
+DUMP stock 650/4455
+DUMP stock 700/4455
+DUMP stock 750/4455
+DUMP stock 800/4455
+DUMP stock 850/4455
+DUMP stock 900/4455
+DUMP stock 950/4455
+DUMP stock 1000/4455
+DUMP stock 1050/4455
+DUMP stock 1100/4455
+DUMP stock 1150/4455
+DUMP stock 1200/4455
+DUMP stock 1250/4455
+DUMP stock 1300/4455
+DUMP stock 1350/4455
+DUMP stock 1400/4455
+DUMP stock 1450/4455
+DUMP stock 1500/4455
+DUMP stock 1550/4455
+DUMP stock 1600/4455
+DUMP stock 1650/4455
+DUMP stock 1700/4455
+DUMP stock 1750/4455
+DUMP stock 1800/4455
+DUMP stock 1850/4455
+DUMP stock 1900/4455
+DUMP stock 1950/4455
+DUMP stock 2000/4455
+DUMP stock 2050/4455
+DUMP stock 2100/4455
+DUMP stock 2150/4455
+DUMP stock 2200/4455
+DUMP stock 2250/4455
+DUMP stock 2300/4455
+DUMP stock 2350/4455
+DUMP stock 2400/4455
+DUMP stock 2450/4455
+DUMP stock 2500/4455
+DUMP stock 2550/4455
+DUMP stock 2600/4455
+DUMP stock 2650/4455
+DUMP stock 2700/4455
+DUMP stock 2750/4455
+DUMP stock 2800/4455
+DUMP stock 2850/4455
+DUMP stock 2900/4455
+DUMP stock 2950/4455
+DUMP stock 3000/4455
+DUMP stock 3050/4455
+DUMP stock 3100/4455
+DUMP stock 3150/4455
+DUMP stock 3200/4455
+DUMP stock 3250/4455
+DUMP stock 3300/4455
+DUMP stock 3350/4455
+DUMP stock 3400/4455
+DUMP stock 3450/4455
+DUMP stock 3500/4455
+DUMP stock 3550/4455
+DUMP stock 3600/4455
+DUMP stock 3650/4455
+DUMP stock 3700/4455
+DUMP stock 3750/4455
+DUMP stock 3800/4455
+DUMP stock 3850/4455
+DUMP stock 3900/4455
+DUMP stock 3950/4455
+DUMP stock 4000/4455
+DUMP stock 4050/4455
+DUMP stock 4100/4455
+DUMP stock 4150/4455
+DUMP stock 4200/4455
+DUMP stock 4250/4455
+DUMP stock 4300/4455
+DUMP stock 4350/4455
+DUMP stock 4400/4455
+DUMP stock 4450/4455
+SCORE dump stock 0.8972790910 delta 0.000000e+00

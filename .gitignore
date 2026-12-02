@@ -39,6 +39,8 @@ __pycache__/
 logs/
 *.log
 !results/**/*.md
+# experiment_record/run_logs is the archived copy of training logs.
+!experiment_record/**/*.log
 
 # OS / editor
 .DS_Store

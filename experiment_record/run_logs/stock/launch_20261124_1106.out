@@ -1,0 +1,2 @@
+[stock 2026-11-24 11:06:09] gate PASS: available=52182MiB PSI=0%
+[stock 2026-11-24 11:06:09] stock train start run=segformer_b2_stock_20k iters=20000 batch=24 workers=6 trial=0

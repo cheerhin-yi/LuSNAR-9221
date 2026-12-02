@@ -1,0 +1,111 @@
+{
+  "created_at": "2026-12-02 00:08:55",
+  "timezone": "Asia/Shanghai",
+  "role": "stock MMSeg reference row on the paper split; never used for competition submission",
+  "split": "train Moon_1/2/4/6/8/9, test Moon_3/5/7",
+  "checkpoint": "/mnt/data/LuSNAR_Seg/official_split_compare/protocol_study/work_dirs/r4_stock_nophoto_s44/iter_20000.pth",
+  "recipe": "stock MMSeg 1.2.2 SegFormer-B2, crop 512, 20k iter, AdamW lr 6e-5, no val, no ROW/BLV/V_B1C",
+  "primary_metric": "pooled mIoU over Moon_3/5/7",
+  "pooled_overall_mIoU": 0.9137104781761396,
+  "pooled_per_class_IoU": {
+    "regolith": 0.991259673453336,
+    "rock": 0.8720973602357155,
+    "crater": 0.7699885775042941,
+    "mountain": 0.9368427333961001,
+    "sky": 0.9983640462912525
+  },
+  "paper_score_scene_mean_mIoU": 0.9136579164626099,
+  "paper_score_percent": 91.36579164626099,
+  "per_scene": {
+    "Moon_3": {
+      "n_images": 1230,
+      "unmapped_gt_pixels": 0,
+      "present_classes": [
+        "regolith",
+        "rock",
+        "crater",
+        "mountain",
+        "sky"
+      ],
+      "mIoU": 0.9031634709112568,
+      "per_class_IoU": {
+        "regolith": 0.9934347098397291,
+        "rock": 0.8760753182765456,
+        "crater": 0.7521651691995022,
+        "mountain": 0.8964809134849965,
+        "sky": 0.9976612437555109
+      },
+      "gt_pixels": {
+        "regolith": 898130938,
+        "rock": 21776516,
+        "crater": 9522515,
+        "mountain": 38479155,
+        "sky": 321839356
+      }
+    },
+    "Moon_5": {
+      "n_images": 1599,
+      "unmapped_gt_pixels": 0,
+      "present_classes": [
+        "regolith",
+        "rock",
+        "crater",
+        "mountain",
+        "sky"
+      ],
+      "mIoU": 0.9158924021324569,
+      "per_class_IoU": {
+        "regolith": 0.9917084324659782,
+        "rock": 0.8467234990861028,
+        "crater": 0.8200821356186335,
+        "mountain": 0.9228027293909556,
+        "sky": 0.9981452141006147
+      },
+      "gt_pixels": {
+        "regolith": 1175938184,
+        "rock": 36472359,
+        "crater": 22634161,
+        "mountain": 44319067,
+        "sky": 397309253
+      }
+    },
+    "Moon_7": {
+      "n_images": 1626,
+      "unmapped_gt_pixels": 0,
+      "present_classes": [
+        "regolith",
+        "rock",
+        "crater",
+        "mountain",
+        "sky"
+      ],
+      "mIoU": 0.9219178763441154,
+      "per_class_IoU": {
+        "regolith": 0.9891084211776697,
+        "rock": 0.8999786698358322,
+        "crater": 0.7412383050258771,
+        "mountain": 0.9801826076114437,
+        "sky": 0.9990813780697533
+      },
+      "gt_pixels": {
+        "regolith": 1151623865,
+        "rock": 32540231,
+        "crater": 33563304,
+        "mountain": 50176448,
+        "sky": 437080728
+      }
+    }
+  },
+  "n_images": 4455,
+  "n_pred": 4455,
+  "wall_s": 524.1,
+  "gpus": 2,
+  "inference": {
+    "crop": 512,
+    "stride": 256,
+    "scales": [
+      1.0
+    ]
+  },
+  "label_alignment": "official RGB palette -> COLOR_TO_ID (same as training)"
+}

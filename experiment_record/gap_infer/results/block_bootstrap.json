@@ -1,0 +1,323 @@
+{
+  "block": 32,
+  "draws": 2000,
+  "seed": 0,
+  "items": {
+    "portable_weights__bgr_slide_fp32_per_image.npz": {
+      "point_pooled_mIoU": 0.9344869123886805,
+      "block_bootstrap_95": {
+        "p2.5": 0.9233737064689475,
+        "p50": 0.9351109195137222,
+        "p97.5": 0.9434012496759793
+      },
+      "segments": {
+        "3": {
+          "n_images": 1230,
+          "median_gap_ns": 108408320.0,
+          "n_segments": 1,
+          "n_blocks": 39
+        },
+        "5": {
+          "n_images": 1599,
+          "median_gap_ns": 108369408.0,
+          "n_segments": 1,
+          "n_blocks": 50
+        },
+        "7": {
+          "n_images": 1626,
+          "median_gap_ns": 108515072.0,
+          "n_segments": 1,
+          "n_blocks": 51
+        }
+      },
+      "class_presence": {
+        "n_images": 4455,
+        "frames_with_crater_gt": 3091,
+        "frames_with_rock_gt": 4455,
+        "crater_gt_pixels": 65719980,
+        "rock_gt_pixels": 90789106,
+        "note": "A frame count is not a count of physical craters. The same crater is photographed across many consecutive frames."
+      }
+    },
+    "portable_weights__portable_slide_bf16_per_image.npz": {
+      "point_pooled_mIoU": 0.9345041290088238,
+      "block_bootstrap_95": {
+        "p2.5": 0.9228531415212868,
+        "p50": 0.9351301450264393,
+        "p97.5": 0.9433955258518496
+      },
+      "segments": {
+        "3": {
+          "n_images": 1230,
+          "median_gap_ns": 108408320.0,
+          "n_segments": 1,
+          "n_blocks": 39
+        },
+        "5": {
+          "n_images": 1599,
+          "median_gap_ns": 108369408.0,
+          "n_segments": 1,
+          "n_blocks": 50
+        },
+        "7": {
+          "n_images": 1626,
+          "median_gap_ns": 108515072.0,
+          "n_segments": 1,
+          "n_blocks": 51
+        }
+      }
+    },
+    "portable_weights__portable_whole_native_per_image.npz": {
+      "point_pooled_mIoU": 0.9304755250409311,
+      "block_bootstrap_95": {
+        "p2.5": 0.9230388891950122,
+        "p50": 0.9305966409647766,
+        "p97.5": 0.9372132044657261
+      },
+      "segments": {
+        "3": {
+          "n_images": 1230,
+          "median_gap_ns": 108408320.0,
+          "n_segments": 1,
+          "n_blocks": 39
+        },
+        "5": {
+          "n_images": 1599,
+          "median_gap_ns": 108369408.0,
+          "n_segments": 1,
+          "n_blocks": 50
+        },
+        "7": {
+          "n_images": 1626,
+          "median_gap_ns": 108515072.0,
+          "n_segments": 1,
+          "n_blocks": 51
+        }
+      }
+    },
+    "portable_weights__portable_whole_resize512_per_image.npz": {
+      "point_pooled_mIoU": 0.8902180301833651,
+      "block_bootstrap_95": {
+        "p2.5": 0.8802722616210188,
+        "p50": 0.8902422903565868,
+        "p97.5": 0.8985881015107442
+      },
+      "segments": {
+        "3": {
+          "n_images": 1230,
+          "median_gap_ns": 108408320.0,
+          "n_segments": 1,
+          "n_blocks": 39
+        },
+        "5": {
+          "n_images": 1599,
+          "median_gap_ns": 108369408.0,
+          "n_segments": 1,
+          "n_blocks": 50
+        },
+        "7": {
+          "n_images": 1626,
+          "median_gap_ns": 108515072.0,
+          "n_segments": 1,
+          "n_blocks": 51
+        }
+      }
+    },
+    "portable_weights__stock_slide_fp32_per_image.npz": {
+      "point_pooled_mIoU": 0.9299540544962783,
+      "block_bootstrap_95": {
+        "p2.5": 0.917949537271654,
+        "p50": 0.9306809603795021,
+        "p97.5": 0.939836432837155
+      },
+      "segments": {
+        "3": {
+          "n_images": 1230,
+          "median_gap_ns": 108408320.0,
+          "n_segments": 1,
+          "n_blocks": 39
+        },
+        "5": {
+          "n_images": 1599,
+          "median_gap_ns": 108369408.0,
+          "n_segments": 1,
+          "n_blocks": 50
+        },
+        "7": {
+          "n_images": 1626,
+          "median_gap_ns": 108515072.0,
+          "n_segments": 1,
+          "n_blocks": 51
+        }
+      }
+    },
+    "s43__portable_weights__portable_slide_bf16_per_image.npz": {
+      "point_pooled_mIoU": 0.9340229259205424,
+      "block_bootstrap_95": {
+        "p2.5": 0.9265796373514221,
+        "p50": 0.934001941097886,
+        "p97.5": 0.940367945334282
+      },
+      "segments": {
+        "3": {
+          "n_images": 1230,
+          "median_gap_ns": 108408320.0,
+          "n_segments": 1,
+          "n_blocks": 39
+        },
+        "5": {
+          "n_images": 1599,
+          "median_gap_ns": 108369408.0,
+          "n_segments": 1,
+          "n_blocks": 50
+        },
+        "7": {
+          "n_images": 1626,
+          "median_gap_ns": 108515072.0,
+          "n_segments": 1,
+          "n_blocks": 51
+        }
+      }
+    },
+    "s44__portable_weights__portable_slide_bf16_per_image.npz": {
+      "point_pooled_mIoU": 0.9364720299616165,
+      "block_bootstrap_95": {
+        "p2.5": 0.9271524950113792,
+        "p50": 0.9366133054613603,
+        "p97.5": 0.9439241854789854
+      },
+      "segments": {
+        "3": {
+          "n_images": 1230,
+          "median_gap_ns": 108408320.0,
+          "n_segments": 1,
+          "n_blocks": 39
+        },
+        "5": {
+          "n_images": 1599,
+          "median_gap_ns": 108369408.0,
+          "n_segments": 1,
+          "n_blocks": 50
+        },
+        "7": {
+          "n_images": 1626,
+          "median_gap_ns": 108515072.0,
+          "n_segments": 1,
+          "n_blocks": 51
+        }
+      }
+    },
+    "stock_weights__bgr_slide_fp32_per_image.npz": {
+      "point_pooled_mIoU": 0.8918600578605995,
+      "block_bootstrap_95": {
+        "p2.5": 0.8797777127087718,
+        "p50": 0.8919198414068152,
+        "p97.5": 0.9029496163542972
+      },
+      "segments": {
+        "3": {
+          "n_images": 1230,
+          "median_gap_ns": 108408320.0,
+          "n_segments": 1,
+          "n_blocks": 39
+        },
+        "5": {
+          "n_images": 1599,
+          "median_gap_ns": 108369408.0,
+          "n_segments": 1,
+          "n_blocks": 50
+        },
+        "7": {
+          "n_images": 1626,
+          "median_gap_ns": 108515072.0,
+          "n_segments": 1,
+          "n_blocks": 51
+        }
+      }
+    },
+    "stock_weights__stock_slide_fp32_per_image.npz": {
+      "point_pooled_mIoU": 0.8972790910453667,
+      "block_bootstrap_95": {
+        "p2.5": 0.8857907866544336,
+        "p50": 0.8975099065631229,
+        "p97.5": 0.9079412584412875
+      },
+      "segments": {
+        "3": {
+          "n_images": 1230,
+          "median_gap_ns": 108408320.0,
+          "n_segments": 1,
+          "n_blocks": 39
+        },
+        "5": {
+          "n_images": 1599,
+          "median_gap_ns": 108369408.0,
+          "n_segments": 1,
+          "n_blocks": 50
+        },
+        "7": {
+          "n_images": 1626,
+          "median_gap_ns": 108515072.0,
+          "n_segments": 1,
+          "n_blocks": 51
+        }
+      }
+    },
+    "stock_weights__stock_whole_native_per_image.npz": {
+      "point_pooled_mIoU": 0.8858677236020889,
+      "block_bootstrap_95": {
+        "p2.5": 0.8730372434027784,
+        "p50": 0.8858661688406505,
+        "p97.5": 0.8978381990858273
+      },
+      "segments": {
+        "3": {
+          "n_images": 1230,
+          "median_gap_ns": 108408320.0,
+          "n_segments": 1,
+          "n_blocks": 39
+        },
+        "5": {
+          "n_images": 1599,
+          "median_gap_ns": 108369408.0,
+          "n_segments": 1,
+          "n_blocks": 50
+        },
+        "7": {
+          "n_images": 1626,
+          "median_gap_ns": 108515072.0,
+          "n_segments": 1,
+          "n_blocks": 51
+        }
+      }
+    },
+    "stock_weights__stock_whole_resize512_per_image.npz": {
+      "point_pooled_mIoU": 0.8419547012385475,
+      "block_bootstrap_95": {
+        "p2.5": 0.8298820468254904,
+        "p50": 0.8414660439148107,
+        "p97.5": 0.8530055332729068
+      },
+      "segments": {
+        "3": {
+          "n_images": 1230,
+          "median_gap_ns": 108408320.0,
+          "n_segments": 1,
+          "n_blocks": 39
+        },
+        "5": {
+          "n_images": 1599,
+          "median_gap_ns": 108369408.0,
+          "n_segments": 1,
+          "n_blocks": 50
+        },
+        "7": {
+          "n_images": 1626,
+          "median_gap_ns": 108515072.0,
+          "n_segments": 1,
+          "n_blocks": 51
+        }
+      }
+    }
+  }
+}

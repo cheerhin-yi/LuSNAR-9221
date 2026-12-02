@@ -1,0 +1,11 @@
+[matrix 2026-11-21 15:04:32] matrix start arms=[V_B1C M_ROW M_BLV M_ROW_BLV A0] seeds=[42] workers=8 batch=32 lr=6e-5
+[matrix 2026-11-21 15:04:32] arm=V_B1C seed=42 BEGIN
+[matrix 2026-11-21 15:04:32] ram_guard PASS: available=53799MiB, no compile jobs
+[matrix 2026-11-21 15:04:32] arm=V_B1C seed=42 round: from_iter=0 end=2000
+[matrix 2026-11-21 15:53:36] arm=V_B1C seed=42 round ok reached=2000 duration=2944s
+[matrix 2026-11-21 15:53:36] arm=V_B1C seed=42 resting 600s
+[matrix 2026-11-21 16:03:36] arm=V_B1C seed=42 training already complete
+[matrix 2026-11-21 16:03:36] arm=V_B1C seed=42 eval Moon_6 begin
+[matrix 2026-11-21 16:03:37] arm=V_B1C seed=42 eval exit=1
+[matrix 2026-11-21 16:03:37] matrix STOPPED at arm=V_B1C seed=42 (failure preserved)
+[matrix 2026-11-21 16:03:37] matrix ended with failure

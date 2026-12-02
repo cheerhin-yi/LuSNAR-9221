@@ -1,0 +1,43 @@
+{
+  "created_at": "2026-11-22 16:13:52",
+  "timezone": "Asia/Shanghai",
+  "role": "dev-holdout (Moon_6) model selection only; never for competition submission",
+  "label": "M_ROW_s42_b24",
+  "checkpoint": "/mnt/data/LuSNAR_Seg/official_split_compare/dev_holdout/work_dirs/train_M_ROW_20k_dev_moon6_s42_b24/last.pth",
+  "ckpt_iter": 20000,
+  "scene": "Moon_6",
+  "n_images": 1102,
+  "primary_protocol": "single_scale",
+  "pooled_mIoU": 0.9208453496470371,
+  "pooled_mIoU_percent": 92.0845349647037,
+  "pooled_per_class_IoU": {
+    "regolith": 0.9918446622787288,
+    "rock": 0.8794414871405959,
+    "crater": 0.7828539739577249,
+    "mountain": 0.9536357712566073,
+    "sky": 0.9964508536015284
+  },
+  "gt_pixels": {
+    "regolith": 800670766,
+    "rock": 15231162,
+    "crater": 20659931,
+    "mountain": 46160622,
+    "sky": 272808271
+  },
+  "unmapped_gt_pixels": 0,
+  "present_classes": [
+    "regolith",
+    "rock",
+    "crater",
+    "mountain",
+    "sky"
+  ],
+  "inference": {
+    "crop": 512,
+    "stride": 256,
+    "scale": 1.0,
+    "row_attn": true
+  },
+  "wall_s": 161.3,
+  "gpus": 2
+}

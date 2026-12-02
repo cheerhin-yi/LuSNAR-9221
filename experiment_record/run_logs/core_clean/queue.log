@@ -1,0 +1,99 @@
+QUEUE start 2026-11-26 15:35:16 batch=24 workers=6
+WAIT resources n=1 avail=51402MiB psi=0 2026-11-26 15:35:16
+cache clean begin 2026-11-26 15:40:17 cached_kb=51675296
+cache clean done 2026-11-26 15:40:31 avail_mb=49967 cached_kb=2751204
+0, 2217 MiB, 46291 MiB
+1, 5809 MiB, 42702 MiB
+START S_BASE seed=42 resume=none 2026-11-26 15:40:33
+TRAIN_OK train_S_BASE_20k_core_s42_b24 list_lines=8551 2026-11-26 19:29:02
+EVAL S_BASE_s42 2026-11-26 19:29:02
+SCORE S_BASE_s42 pooled=0.934504 scene_mean=0.936686 n=4455 json=/mnt/data/LuSNAR_Seg/official_split_compare/core_clean/results/official_S_BASE_s42_20261126_193945.json
+cache clean begin 2026-11-26 19:39:45 cached_kb=50601188
+cache clean done 2026-11-26 19:39:58 avail_mb=56878 cached_kb=963288
+0, 841 MiB, 47667 MiB
+1, 18 MiB, 48493 MiB
+START S_ROW seed=42 resume=none 2026-11-26 19:39:59
+TRAIN_OK train_S_ROW_20k_core_s42_b24 list_lines=8551 2026-11-26 23:01:46
+EVAL S_ROW_s42 2026-11-26 23:01:46
+SCORE S_ROW_s42 pooled=0.929004 scene_mean=0.931195 n=4455 json=/mnt/data/LuSNAR_Seg/official_split_compare/core_clean/results/official_S_ROW_s42_20261126_231231.json
+cache clean begin 2026-11-26 23:12:31 cached_kb=35253940
+cache clean done 2026-11-26 23:12:37 avail_mb=56322 cached_kb=1502460
+0, 1032 MiB, 47476 MiB
+1, 18 MiB, 48493 MiB
+START S_BLV seed=42 resume=none 2026-11-26 23:12:39
+TRAIN_OK train_S_BLV_20k_core_s42_b24 list_lines=8551 2026-11-27 02:25:05
+EVAL S_BLV_s42 2026-11-27 02:25:05
+SCORE S_BLV_s42 pooled=0.932260 scene_mean=0.935235 n=4455 json=/mnt/data/LuSNAR_Seg/official_split_compare/core_clean/results/official_S_BLV_s42_20261127_023545.json
+cache clean begin 2026-11-27 02:35:45 cached_kb=33334956
+cache clean done 2026-11-27 02:35:51 avail_mb=56558 cached_kb=1374348
+0, 1032 MiB, 47476 MiB
+1, 18 MiB, 48493 MiB
+START S_ROW_BLV seed=42 resume=none 2026-11-27 02:35:53
+TRAIN_OK train_S_ROW_BLV_20k_core_s42_b24 list_lines=8551 2026-11-27 05:48:49
+EVAL S_ROW_BLV_s42 2026-11-27 05:48:49
+SCORE S_ROW_BLV_s42 pooled=0.923007 scene_mean=0.927341 n=4455 json=/mnt/data/LuSNAR_Seg/official_split_compare/core_clean/results/official_S_ROW_BLV_s42_20261127_055929.json
+cache clean begin 2026-11-27 05:59:29 cached_kb=33164772
+cache clean done 2026-11-27 05:59:35 avail_mb=56582 cached_kb=1380900
+0, 1032 MiB, 47476 MiB
+1, 18 MiB, 48493 MiB
+START S_BASE seed=43 resume=none 2026-11-27 05:59:37
+TRAIN_OK train_S_BASE_20k_core_s43_b24 list_lines=8551 2026-11-27 09:11:19
+EVAL S_BASE_s43 2026-11-27 09:11:19
+SCORE S_BASE_s43 pooled=0.934023 scene_mean=0.936467 n=4455 json=/mnt/data/LuSNAR_Seg/official_split_compare/core_clean/results/official_S_BASE_s43_20261127_092154.json
+cache clean begin 2026-11-27 09:21:55 cached_kb=33451252
+cache clean done 2026-11-27 09:22:00 avail_mb=56872 cached_kb=1029372
+0, 847 MiB, 47661 MiB
+1, 18 MiB, 48493 MiB
+START S_ROW seed=43 resume=none 2026-11-27 09:22:02
+TRAIN_OK train_S_ROW_20k_core_s43_b24 list_lines=8551 2026-11-27 12:34:02
+EVAL S_ROW_s43 2026-11-27 12:34:02
+SCORE S_ROW_s43 pooled=0.910595 scene_mean=0.915789 n=4455 json=/mnt/data/LuSNAR_Seg/official_split_compare/core_clean/results/official_S_ROW_s43_20261127_124446.json
+cache clean begin 2026-11-27 12:44:47 cached_kb=34047156
+cache clean done 2026-11-27 12:44:52 avail_mb=56847 cached_kb=1163320
+0, 846 MiB, 47662 MiB
+1, 18 MiB, 48493 MiB
+START S_BLV seed=43 resume=none 2026-11-27 12:44:54
+TRAIN_OK train_S_BLV_20k_core_s43_b24 list_lines=8551 2026-11-27 15:56:15
+EVAL S_BLV_s43 2026-11-27 15:56:15
+SCORE S_BLV_s43 pooled=0.932666 scene_mean=0.934454 n=4455 json=/mnt/data/LuSNAR_Seg/official_split_compare/core_clean/results/official_S_BLV_s43_20261127_160656.json
+cache clean begin 2026-11-27 16:06:57 cached_kb=32587200
+cache clean done 2026-11-27 16:07:02 avail_mb=56796 cached_kb=1167356
+0, 846 MiB, 47662 MiB
+1, 18 MiB, 48493 MiB
+START S_ROW_BLV seed=43 resume=none 2026-11-27 16:07:04
+TRAIN_OK train_S_ROW_BLV_20k_core_s43_b24 list_lines=8551 2026-11-27 19:19:37
+EVAL S_ROW_BLV_s43 2026-11-27 19:19:37
+SCORE S_ROW_BLV_s43 pooled=0.920829 scene_mean=0.925410 n=4455 json=/mnt/data/LuSNAR_Seg/official_split_compare/core_clean/results/official_S_ROW_BLV_s43_20261127_193019.json
+cache clean begin 2026-11-27 19:30:19 cached_kb=32706368
+cache clean done 2026-11-27 19:30:25 avail_mb=56824 cached_kb=1181732
+0, 846 MiB, 47662 MiB
+1, 18 MiB, 48493 MiB
+START S_BASE seed=44 resume=none 2026-11-27 19:30:27
+TRAIN_OK train_S_BASE_20k_core_s44_b24 list_lines=8551 2026-11-27 22:46:38
+EVAL S_BASE_s44 2026-11-27 22:46:38
+SCORE S_BASE_s44 pooled=0.936472 scene_mean=0.936546 n=4455 json=/mnt/data/LuSNAR_Seg/official_split_compare/core_clean/results/official_S_BASE_s44_20261127_225810.json
+cache clean begin 2026-11-27 22:58:11 cached_kb=42300908
+cache clean done 2026-11-27 22:58:17 avail_mb=50900 cached_kb=2274844
+0, 15605 MiB, 32903 MiB
+1, 14842 MiB, 33669 MiB
+START S_ROW seed=44 resume=none 2026-11-27 22:58:19
+TRAIN_OK train_S_ROW_20k_core_s44_b24 list_lines=8551 2026-11-28 02:20:18
+EVAL S_ROW_s44 2026-11-28 02:20:18
+SCORE S_ROW_s44 pooled=0.932658 scene_mean=0.934346 n=4455 json=/mnt/data/LuSNAR_Seg/official_split_compare/core_clean/results/official_S_ROW_s44_20261128_023150.json
+cache clean begin 2026-11-28 02:31:50 cached_kb=40857292
+cache clean done 2026-11-28 02:31:58 avail_mb=51234 cached_kb=1949320
+0, 15617 MiB, 32891 MiB
+1, 14854 MiB, 33657 MiB
+START S_BLV seed=44 resume=none 2026-11-28 02:32:00
+TRAIN_OK train_S_BLV_20k_core_s44_b24 list_lines=8551 2026-11-28 06:12:35
+EVAL S_BLV_s44 2026-11-28 06:12:35
+SCORE S_BLV_s44 pooled=0.928338 scene_mean=0.930980 n=4455 json=/mnt/data/LuSNAR_Seg/official_split_compare/core_clean/results/official_S_BLV_s44_20261128_062404.json
+cache clean begin 2026-11-28 06:24:04 cached_kb=42648280
+cache clean done 2026-11-28 06:24:12 avail_mb=51239 cached_kb=1951268
+0, 15617 MiB, 32891 MiB
+1, 14846 MiB, 33665 MiB
+START S_ROW_BLV seed=44 resume=none 2026-11-28 06:24:13
+TRAIN_OK train_S_ROW_BLV_20k_core_s44_b24 list_lines=8551 2026-11-28 09:57:30
+EVAL S_ROW_BLV_s44 2026-11-28 09:57:30
+SCORE S_ROW_BLV_s44 pooled=0.922692 scene_mean=0.924962 n=4455 json=/mnt/data/LuSNAR_Seg/official_split_compare/core_clean/results/official_S_ROW_BLV_s44_20261128_100806.json
+DONE: clean core queue finished 2026-11-28 10:08:06

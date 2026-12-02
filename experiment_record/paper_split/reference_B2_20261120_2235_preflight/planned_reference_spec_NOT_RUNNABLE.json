@@ -1,0 +1,89 @@
+{
+  "status": "PLANNED_REFERENCE_NOT_RUNNABLE_CONFIG",
+  "classification": "Our fixed stock MMSeg1.2.2 SegFormer-B2 reference, not strict reproduction of TableV89.96",
+  "train_scenes": [
+    1,
+    2,
+    4,
+    6,
+    8,
+    9
+  ],
+  "expected_train_images": 8551,
+  "test_scenes": [
+    3,
+    5,
+    7
+  ],
+  "validation": null,
+  "test_inference": false,
+  "backbone": "MiT-B2",
+  "pretrain": "/mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth",
+  "pretrain_sha256": "66e8bf7068891148bc097433ddf8e55e690b6f9e17f543edb405f1112b8d330e",
+  "num_classes": 5,
+  "classes": [
+    "regolith",
+    "rock",
+    "crater",
+    "mountain",
+    "sky"
+  ],
+  "reduce_zero_label": false,
+  "crop": [
+    512,
+    512
+  ],
+  "seed": 42,
+  "iterations": 20000,
+  "num_gpus": 2,
+  "batch_per_gpu_proposed": 24,
+  "batch_reason": "Conservative stock implementation headroom vs earlier portable batch48; no OOM search. Not launched or memory-tested.",
+  "num_workers_per_gpu": 4,
+  "prefetch_factor": 1,
+  "optimizer": {
+    "type": "AdamW",
+    "lr": 6e-05,
+    "weight_decay": 0.01,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "norm_pos_decay_mult": 0,
+    "head_lr_mult": 10
+  },
+  "scheduler_proposed": [
+    {
+      "type": "LinearLR",
+      "begin": 0,
+      "end": 1500,
+      "start_factor": 1e-06,
+      "by_epoch": false
+    },
+    {
+      "type": "PolyLR",
+      "begin": 1500,
+      "end": 20000,
+      "power": 1,
+      "eta_min": 0,
+      "by_epoch": false
+    }
+  ],
+  "loss_proposed": "stock non-weighted CrossEntropyLoss",
+  "augmentation": "Stock regular resize/random-crop/flip/photometric, exact dataset pipeline to freeze from installed stock config after dependency repair; no copied ADE zero-label reduction",
+  "excluded": [
+    "ROW",
+    "BLV",
+    "RCS",
+    "ACW",
+    "mosaic",
+    "copy-paste",
+    "SIR"
+  ],
+  "checkpoint": "iter/last fixed iteration, no test-selected best",
+  "remaining_checks": [
+    "Compatible compiled mmcv extension",
+    "CPU label/palette sanity and dataset mapping",
+    "CPU checkpoint state_dict key/shape and stock pretrain-load verification",
+    "Final stock declarative config parse and dataset count/disjointness"
+  ]
+}

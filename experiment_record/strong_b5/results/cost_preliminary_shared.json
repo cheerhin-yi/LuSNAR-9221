@@ -1,0 +1,101 @@
+{
+  "created_at": "2026-11-27 21:23:22",
+  "timezone": "Asia/Shanghai",
+  "device": "NVIDIA GeForce RTX 4090",
+  "mem_fraction": 0.35,
+  "contention": "core S_BASE seed 44 DDP was resident on both GPUs; latency and peak memory are preliminary",
+  "paper_number": false,
+  "protocol": "bf16, one 512x512 window, and one 512/256 slide over a 1024x1024 train image",
+  "models": [
+    {
+      "name": "portable_b2_s_base",
+      "variant": "b2",
+      "pretrain": "/mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth",
+      "params_backbone_and_head": 24724421,
+      "params_row": 0,
+      "params_total": 24724421,
+      "window_512_bf16": {
+        "n": 30,
+        "median_ms": 12.898955028504133,
+        "mean_ms": 12.898488726932555,
+        "min_ms": 12.30023696552962,
+        "max_ms": 13.918476994149387,
+        "peak_allocated_mib": 377.2421875,
+        "peak_reserved_mib": 408.0
+      },
+      "image_slide_512_256": {
+        "image": "/mnt/data/LuSNAR_Seg/official_split_compare/data/train/Moon_1/color/1693274726126762752.png",
+        "height": 1024,
+        "width": 1024,
+        "elapsed_s": 0.1837681729812175,
+        "logits_shape": [
+          5,
+          1024,
+          1024
+        ],
+        "peak_allocated_mib": 352.11328125,
+        "peak_reserved_mib": 384.0
+      }
+    },
+    {
+      "name": "portable_b2_s_row",
+      "variant": "b2",
+      "pretrain": "/mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth",
+      "params_backbone_and_head": 24724421,
+      "params_row": 117,
+      "params_total": 24724538,
+      "window_512_bf16": {
+        "n": 30,
+        "median_ms": 13.859555998351425,
+        "mean_ms": 13.887936162063852,
+        "min_ms": 12.71018898114562,
+        "max_ms": 15.40302496869117,
+        "peak_allocated_mib": 321.490234375,
+        "peak_reserved_mib": 348.0
+      },
+      "image_slide_512_256": {
+        "image": "/mnt/data/LuSNAR_Seg/official_split_compare/data/train/Moon_1/color/1693274726126762752.png",
+        "height": 1024,
+        "width": 1024,
+        "elapsed_s": 0.15504657104611397,
+        "logits_shape": [
+          5,
+          1024,
+          1024
+        ],
+        "peak_allocated_mib": 350.302734375,
+        "peak_reserved_mib": 380.0
+      }
+    },
+    {
+      "name": "portable_b5",
+      "variant": "b5",
+      "pretrain": "/mnt/data/LuSNAR_Seg/pretrained/mit_b5_20220624-658746d9.pth",
+      "params_backbone_and_head": 81971141,
+      "params_row": 0,
+      "params_total": 81971141,
+      "window_512_bf16": {
+        "n": 30,
+        "median_ms": 41.367900965269655,
+        "mean_ms": 42.38836716588897,
+        "min_ms": 38.76742901047692,
+        "max_ms": 62.05647997558117,
+        "peak_allocated_mib": 633.7216796875,
+        "peak_reserved_mib": 672.0
+      },
+      "image_slide_512_256": {
+        "image": "/mnt/data/LuSNAR_Seg/official_split_compare/data/train/Moon_1/color/1693274726126762752.png",
+        "height": 1024,
+        "width": 1024,
+        "elapsed_s": 0.3915671560098417,
+        "logits_shape": [
+          5,
+          1024,
+          1024
+        ],
+        "peak_allocated_mib": 664.4091796875,
+        "peak_reserved_mib": 704.0
+      }
+    }
+  ]
+}

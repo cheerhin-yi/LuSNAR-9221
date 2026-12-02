@@ -1,0 +1,14 @@
+{
+  "tag": "stock",
+  "checkpoint": "/mnt/data/LuSNAR_Seg/official_split_compare/stock_repro/work_dirs/segformer_b2_stock_20k/iter_20000.pth",
+  "n": 4455,
+  "pooled_mIoU": 0.8972790910453667,
+  "expected": 0.8972790910453667,
+  "abs_delta": 0.0,
+  "memmap": "/mnt/data/LuSNAR_Seg/official_split_compare/protocol_study/preds/stock_pred_u8.dat",
+  "shape": [
+    4455,
+    1024,
+    1024
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "block": 100,
+  "draws": 2000,
+  "seed": 0,
+  "items": {
+    "portable_weights__portable_slide_bf16_per_image.npz": {
+      "point_pooled_mIoU": 0.9345041290088238,
+      "p2.5": 0.9207244575009031,
+      "p50": 0.9349963331236133,
+      "p97.5": 0.9448857022350012,
+      "segments": {
+        "3": {
+          "n_images": 1230,
+          "median_gap_ns": 108408320.0,
+          "n_segments": 1,
+          "n_blocks": 13
+        },
+        "5": {
+          "n_images": 1599,
+          "median_gap_ns": 108369408.0,
+          "n_segments": 1,
+          "n_blocks": 16
+        },
+        "7": {
+          "n_images": 1626,
+          "median_gap_ns": 108515072.0,
+          "n_segments": 1,
+          "n_blocks": 17
+        }
+      }
+    },
+    "s43__portable_weights__portable_slide_bf16_per_image.npz": {
+      "point_pooled_mIoU": 0.9340229259205424,
+      "p2.5": 0.9238456118695096,
+      "p50": 0.9337893682539959,
+      "p97.5": 0.9423712428828438,
+      "segments": {
+        "3": {
+          "n_images": 1230,
+          "median_gap_ns": 108408320.0,
+          "n_segments": 1,
+          "n_blocks": 13
+        },
+        "5": {
+          "n_images": 1599,
+          "median_gap_ns": 108369408.0,
+          "n_segments": 1,
+          "n_blocks": 16
+        },
+        "7": {
+          "n_images": 1626,
+          "median_gap_ns": 108515072.0,
+          "n_segments": 1,
+          "n_blocks": 17
+        }
+      }
+    },
+    "s44__portable_weights__portable_slide_bf16_per_image.npz": {
+      "point_pooled_mIoU": 0.9364720299616165,
+      "p2.5": 0.924245916939494,
+      "p50": 0.9365620569299915,
+      "p97.5": 0.9456334536042095,
+      "segments": {
+        "3": {
+          "n_images": 1230,
+          "median_gap_ns": 108408320.0,
+          "n_segments": 1,
+          "n_blocks": 13
+        },
+        "5": {
+          "n_images": 1599,
+          "median_gap_ns": 108369408.0,
+          "n_segments": 1,
+          "n_blocks": 16
+        },
+        "7": {
+          "n_images": 1626,
+          "median_gap_ns": 108515072.0,
+          "n_segments": 1,
+          "n_blocks": 17
+        }
+      }
+    },
+    "stock_weights__stock_slide_fp32_per_image.npz": {
+      "point_pooled_mIoU": 0.8972790910453667,
+      "p2.5": 0.8794007930233578,
+      "p50": 0.8966816531505648,
+      "p97.5": 0.912898399464932,
+      "segments": {
+        "3": {
+          "n_images": 1230,
+          "median_gap_ns": 108408320.0,
+          "n_segments": 1,
+          "n_blocks": 13
+        },
+        "5": {
+          "n_images": 1599,
+          "median_gap_ns": 108369408.0,
+          "n_segments": 1,
+          "n_blocks": 16
+        },
+        "7": {
+          "n_images": 1626,
+          "median_gap_ns": 108515072.0,
+          "n_segments": 1,
+          "n_blocks": 17
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "time_zone": "Asia/Shanghai",
+  "written_at": "2026-11-20 21:48:19",
+  "machine": "725ac815-e329-431c-bae6-9d9997802b3b",
+  "hardware_gate": "NO-GO",
+  "training_started": false,
+  "gpu_inference_started": false,
+  "cuda_tests_started": false,
+  "source_code_changed": false,
+  "contest_artifacts_changed": false,
+  "holdout_scene": "Moon_6",
+  "holdout_reason": "Complete official-train scene with rock/crater/mountain present (rock 979/1102, crater 1102/1102, mountain 1102/1102); mid-size 1102 images; Moon_9 retained for crater; Moon_1 ineligible (0 rock).",
+  "dev_train_scenes": [
+    "Moon_1",
+    "Moon_2",
+    "Moon_4",
+    "Moon_8",
+    "Moon_9"
+  ],
+  "dev_train_images": 7449,
+  "dev_val_images": 1102,
+  "xid79_events": [
+    {
+      "time": "2026-11-14 23:30:17 Asia/Shanghai",
+      "pci": "0000:41:00.0",
+      "xid": 79,
+      "boot": "-6"
+    },
+    {
+      "time": "2026-11-15 19:20:38 Asia/Shanghai",
+      "pci": "0000:41:00.0",
+      "xid": 79,
+      "boot": "-5"
+    }
+  ],
+  "journal_coverage": {
+    "oldest": "2026-11-13 21:33:58 Asia/Shanghai",
+    "missing_before_oldest": "2026-11-13 00:00:00 to 2026-11-13 21:33:58",
+    "largest_inter_boot_gap": "2026-11-19 12:43:28 to 16:30:09 (226.7 min)"
+  },
+  "existing_pooled_miou": 0.9348120444883496,
+  "existing_scene_mean_miou": 0.938323118117019,
+  "vs_published_89_96": "not a same-pipeline reproduction",
+  "code_blockers": [
+    "CLI recipe choices lack V_B1C/M_ROW/M_BLV",
+    "default VAL_SCENE=5 is official test",
+    "build_split_lists overwrites list-dir files",
+    "existing smoke/weights include Moon_6"
+  ],
+  "files": {
+    "hardware": "hw_check_conservative.md",
+    "protocol": "stable_tier_protocol_addendum.md",
+    "class_presence": "raw/train_scene_class_presence.json",
+    "proposed_lists": "proposed_lists/"
+  }
+}

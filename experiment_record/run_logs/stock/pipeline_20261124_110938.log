@@ -1,0 +1,287 @@
+[pipeline 2026-11-24 11:09:38] step1 stock retrain begin
+[stock 2026-11-24 11:09:38] gate PASS: available=52032MiB PSI=0%
+[stock 2026-11-24 11:09:38] stock train start run=segformer_b2_stock_20k iters=20000 batch=24 workers=6 trial=0
+[stock 2026-11-24 13:20:07] stock train end run=segformer_b2_stock_20k exit=0
+[pipeline 2026-11-24 13:20:07] step1 stock retrain end rc=0
+[pipeline 2026-11-24 13:20:07] step2 stock eval begin
+{'phase': 'start', 'n': 4455, 'gpus': 2}
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmseg/models/builder.py:36: UserWarning: ``build_loss`` would be deprecated soon, please use ``mmseg.registry.MODELS.build()`` 
+  warnings.warn('``build_loss`` would be deprecated soon, please use '
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmseg/models/losses/cross_entropy_loss.py:250: UserWarning: Default ``avg_non_ignore`` is False, if you would like to ignore the certain label and average loss over non-ignore labels, which is the same with PyTorch official cross_entropy, set ``avg_non_ignore=True``.
+  warnings.warn(
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmseg/models/builder.py:36: UserWarning: ``build_loss`` would be deprecated soon, please use ``mmseg.registry.MODELS.build()`` 
+  warnings.warn('``build_loss`` would be deprecated soon, please use '
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmseg/models/losses/cross_entropy_loss.py:250: UserWarning: Default ``avg_non_ignore`` is False, if you would like to ignore the certain label and average loss over non-ignore labels, which is the same with PyTorch official cross_entropy, set ``avg_non_ignore=True``.
+  warnings.warn(
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+Loads checkpoint by local backend from path: /mnt/data/LuSNAR_Seg/official_split_compare/stock_repro/work_dirs/segformer_b2_stock_20k/iter_20000.pth
+[gpu0] 20/2228 elapsed=5s eta=575s
+Loads checkpoint by local backend from path: /mnt/data/LuSNAR_Seg/official_split_compare/stock_repro/work_dirs/segformer_b2_stock_20k/iter_20000.pth
+[gpu1] 20/2227 elapsed=5s eta=557s
+[gpu0] 40/2228 elapsed=10s eta=546s
+[gpu1] 40/2227 elapsed=10s eta=539s
+[gpu0] 60/2228 elapsed=15s eta=531s
+[gpu1] 60/2227 elapsed=15s eta=529s
+[gpu0] 80/2228 elapsed=19s eta=522s
+[gpu1] 80/2227 elapsed=19s eta=522s
+[gpu0] 100/2228 elapsed=24s eta=515s
+[gpu1] 100/2227 elapsed=24s eta=515s
+[gpu0] 120/2228 elapsed=29s eta=507s
+[gpu1] 120/2227 elapsed=29s eta=508s
+[gpu0] 140/2228 elapsed=34s eta=501s
+[gpu1] 140/2227 elapsed=34s eta=502s
+[gpu0] 160/2228 elapsed=38s eta=496s
+[gpu1] 160/2227 elapsed=38s eta=497s
+[gpu0] 180/2228 elapsed=43s eta=490s
+[gpu1] 180/2227 elapsed=43s eta=492s
+[gpu0] 200/2228 elapsed=48s eta=486s
+[gpu1] 200/2227 elapsed=48s eta=487s
+[gpu0] 220/2228 elapsed=53s eta=481s
+[gpu1] 220/2227 elapsed=53s eta=482s
+[gpu0] 240/2228 elapsed=57s eta=476s
+[gpu1] 240/2227 elapsed=58s eta=477s
+[gpu0] 260/2228 elapsed=62s eta=471s
+[gpu1] 260/2227 elapsed=62s eta=472s
+[gpu0] 280/2228 elapsed=67s eta=466s
+[gpu1] 280/2227 elapsed=67s eta=467s
+[gpu0] 300/2228 elapsed=72s eta=461s
+[gpu1] 300/2227 elapsed=72s eta=462s
+[gpu0] 320/2228 elapsed=76s eta=456s
+[gpu1] 320/2227 elapsed=77s eta=457s
+[gpu0] 340/2228 elapsed=81s eta=451s
+[gpu1] 340/2227 elapsed=81s eta=451s
+[gpu0] 360/2228 elapsed=86s eta=446s
+[gpu1] 360/2227 elapsed=86s eta=446s
+[gpu0] 380/2228 elapsed=91s eta=441s
+[gpu1] 380/2227 elapsed=91s eta=441s
+[gpu0] 400/2228 elapsed=95s eta=436s
+[gpu1] 400/2227 elapsed=96s eta=437s
+[gpu0] 420/2228 elapsed=100s eta=431s
+[gpu1] 420/2227 elapsed=100s eta=432s
+[gpu0] 440/2228 elapsed=105s eta=426s
+[gpu1] 440/2227 elapsed=105s eta=427s
+[gpu0] 460/2228 elapsed=110s eta=421s
+[gpu1] 460/2227 elapsed=110s eta=422s
+[gpu0] 480/2228 elapsed=114s eta=416s
+[gpu1] 480/2227 elapsed=115s eta=417s
+[gpu0] 500/2228 elapsed=119s eta=411s
+[gpu1] 500/2227 elapsed=119s eta=412s
+[gpu0] 520/2228 elapsed=124s eta=407s
+[gpu1] 520/2227 elapsed=124s eta=407s
+[gpu0] 540/2228 elapsed=128s eta=402s
+[gpu1] 540/2227 elapsed=129s eta=403s
+[gpu0] 560/2228 elapsed=133s eta=397s
+[gpu1] 560/2227 elapsed=134s eta=398s
+[gpu0] 580/2228 elapsed=138s eta=392s
+[gpu1] 580/2227 elapsed=138s eta=393s
+[gpu0] 600/2228 elapsed=143s eta=387s
+[gpu1] 600/2227 elapsed=143s eta=388s
+[gpu0] 620/2228 elapsed=147s eta=382s
+[gpu1] 620/2227 elapsed=148s eta=383s
+[gpu0] 640/2228 elapsed=152s eta=378s
+[gpu1] 640/2227 elapsed=153s eta=379s
+[gpu0] 660/2228 elapsed=157s eta=373s
+[gpu1] 660/2227 elapsed=157s eta=374s
+[gpu0] 680/2228 elapsed=162s eta=368s
+[gpu1] 680/2227 elapsed=162s eta=369s
+[gpu0] 700/2228 elapsed=167s eta=364s
+[gpu1] 700/2227 elapsed=167s eta=364s
+[gpu0] 720/2228 elapsed=171s eta=359s
+[gpu1] 720/2227 elapsed=172s eta=360s
+[gpu0] 740/2228 elapsed=176s eta=354s
+[gpu1] 740/2227 elapsed=177s eta=355s
+[gpu0] 760/2228 elapsed=181s eta=349s
+[gpu1] 760/2227 elapsed=181s eta=350s
+[gpu0] 780/2228 elapsed=186s eta=344s
+[gpu1] 780/2227 elapsed=186s eta=345s
+[gpu0] 800/2228 elapsed=190s eta=340s
+[gpu1] 800/2227 elapsed=191s eta=341s
+[gpu0] 820/2228 elapsed=195s eta=335s
+[gpu1] 820/2227 elapsed=196s eta=336s
+[gpu0] 840/2228 elapsed=200s eta=330s
+[gpu1] 840/2227 elapsed=201s eta=331s
+[gpu0] 860/2228 elapsed=205s eta=326s
+[gpu1] 860/2227 elapsed=205s eta=326s
+[gpu0] 880/2228 elapsed=209s eta=321s
+[gpu1] 880/2227 elapsed=210s eta=322s
+[gpu0] 900/2228 elapsed=214s eta=316s
+[gpu1] 900/2227 elapsed=215s eta=317s
+[gpu0] 920/2228 elapsed=219s eta=311s
+[gpu1] 920/2227 elapsed=220s eta=312s
+[gpu0] 940/2228 elapsed=224s eta=307s
+[gpu1] 940/2227 elapsed=224s eta=307s
+[gpu0] 960/2228 elapsed=229s eta=302s
+[gpu1] 960/2227 elapsed=229s eta=303s
+[gpu0] 980/2228 elapsed=233s eta=297s
+[gpu1] 980/2227 elapsed=234s eta=298s
+[gpu0] 1000/2228 elapsed=238s eta=292s
+[gpu1] 1000/2227 elapsed=239s eta=293s
+[gpu0] 1020/2228 elapsed=243s eta=287s
+[gpu1] 1020/2227 elapsed=243s eta=288s
+[gpu0] 1040/2228 elapsed=247s eta=283s
+[gpu1] 1040/2227 elapsed=248s eta=283s
+[gpu0] 1060/2228 elapsed=252s eta=278s
+[gpu1] 1060/2227 elapsed=253s eta=278s
+[gpu0] 1080/2228 elapsed=257s eta=273s
+[gpu1] 1080/2227 elapsed=258s eta=274s
+[gpu0] 1100/2228 elapsed=261s eta=268s
+[gpu1] 1100/2227 elapsed=262s eta=269s
+[gpu0] 1120/2228 elapsed=266s eta=263s
+[gpu1] 1120/2227 elapsed=267s eta=264s
+[gpu0] 1140/2228 elapsed=271s eta=259s
+[gpu1] 1140/2227 elapsed=272s eta=259s
+[gpu0] 1160/2228 elapsed=276s eta=254s
+[gpu1] 1160/2227 elapsed=277s eta=254s
+[gpu0] 1180/2228 elapsed=280s eta=249s
+[gpu1] 1180/2227 elapsed=281s eta=250s
+[gpu0] 1200/2228 elapsed=285s eta=244s
+[gpu1] 1200/2227 elapsed=286s eta=245s
+[gpu0] 1220/2228 elapsed=290s eta=240s
+[gpu1] 1220/2227 elapsed=291s eta=240s
+[gpu0] 1240/2228 elapsed=295s eta=235s
+[gpu1] 1240/2227 elapsed=296s eta=235s
+[gpu0] 1260/2228 elapsed=299s eta=230s
+[gpu1] 1260/2227 elapsed=300s eta=230s
+[gpu0] 1280/2228 elapsed=304s eta=225s
+[gpu1] 1280/2227 elapsed=305s eta=226s
+[gpu0] 1300/2228 elapsed=309s eta=221s
+[gpu1] 1300/2227 elapsed=310s eta=221s
+[gpu0] 1320/2228 elapsed=314s eta=216s
+[gpu1] 1320/2227 elapsed=315s eta=216s
+[gpu0] 1340/2228 elapsed=318s eta=211s
+[gpu1] 1340/2227 elapsed=319s eta=211s
+[gpu0] 1360/2228 elapsed=323s eta=206s
+[gpu1] 1360/2227 elapsed=324s eta=207s
+[gpu0] 1380/2228 elapsed=328s eta=201s
+[gpu1] 1380/2227 elapsed=329s eta=202s
+[gpu0] 1400/2228 elapsed=333s eta=197s
+[gpu1] 1400/2227 elapsed=333s eta=197s
+[gpu0] 1420/2228 elapsed=337s eta=192s
+[gpu1] 1420/2227 elapsed=338s eta=192s
+[gpu0] 1440/2228 elapsed=342s eta=187s
+[gpu1] 1440/2227 elapsed=343s eta=187s
+[gpu0] 1460/2228 elapsed=347s eta=182s
+[gpu1] 1460/2227 elapsed=348s eta=183s
+[gpu0] 1480/2228 elapsed=351s eta=178s
+[gpu1] 1480/2227 elapsed=352s eta=178s
+[gpu0] 1500/2228 elapsed=356s eta=173s
+[gpu1] 1500/2227 elapsed=357s eta=173s
+[gpu0] 1520/2228 elapsed=361s eta=168s
+[gpu1] 1520/2227 elapsed=362s eta=168s
+[gpu0] 1540/2228 elapsed=366s eta=163s
+[gpu1] 1540/2227 elapsed=366s eta=163s
+[gpu0] 1560/2228 elapsed=370s eta=159s
+[gpu1] 1560/2227 elapsed=371s eta=159s
+[gpu0] 1580/2228 elapsed=375s eta=154s
+[gpu1] 1580/2227 elapsed=376s eta=154s
+[gpu0] 1600/2228 elapsed=380s eta=149s
+[gpu1] 1600/2227 elapsed=381s eta=149s
+[gpu0] 1620/2228 elapsed=384s eta=144s
+[gpu1] 1620/2227 elapsed=385s eta=144s
+[gpu0] 1640/2228 elapsed=389s eta=139s
+[gpu1] 1640/2227 elapsed=390s eta=140s
+[gpu0] 1660/2228 elapsed=394s eta=135s
+[gpu1] 1660/2227 elapsed=395s eta=135s
+[gpu0] 1680/2228 elapsed=398s eta=130s
+[gpu1] 1680/2227 elapsed=400s eta=130s
+[gpu0] 1700/2228 elapsed=403s eta=125s
+[gpu1] 1700/2227 elapsed=404s eta=125s
+[gpu0] 1720/2228 elapsed=408s eta=121s
+[gpu1] 1720/2227 elapsed=409s eta=121s
+[gpu0] 1740/2228 elapsed=413s eta=116s
+[gpu1] 1740/2227 elapsed=414s eta=116s
+[gpu0] 1760/2228 elapsed=417s eta=111s
+[gpu1] 1760/2227 elapsed=419s eta=111s
+[gpu0] 1780/2228 elapsed=422s eta=106s
+[gpu1] 1780/2227 elapsed=423s eta=106s
+[gpu0] 1800/2228 elapsed=427s eta=102s
+[gpu1] 1800/2227 elapsed=428s eta=102s
+[gpu0] 1820/2228 elapsed=432s eta=97s
+[gpu1] 1820/2227 elapsed=433s eta=97s
+[gpu0] 1840/2228 elapsed=436s eta=92s
+[gpu1] 1840/2227 elapsed=438s eta=92s
+[gpu0] 1860/2228 elapsed=441s eta=87s
+[gpu1] 1860/2227 elapsed=442s eta=87s
+[gpu0] 1880/2228 elapsed=446s eta=82s
+[gpu1] 1880/2227 elapsed=447s eta=83s
+[gpu0] 1900/2228 elapsed=450s eta=78s
+[gpu1] 1900/2227 elapsed=452s eta=78s
+[gpu0] 1920/2228 elapsed=455s eta=73s
+[gpu1] 1920/2227 elapsed=457s eta=73s
+[gpu0] 1940/2228 elapsed=460s eta=68s
+[gpu1] 1940/2227 elapsed=461s eta=68s
+[gpu0] 1960/2228 elapsed=465s eta=64s
+[gpu1] 1960/2227 elapsed=466s eta=63s
+[gpu0] 1980/2228 elapsed=469s eta=59s
+[gpu1] 1980/2227 elapsed=471s eta=59s
+[gpu0] 2000/2228 elapsed=474s eta=54s
+[gpu1] 2000/2227 elapsed=476s eta=54s
+[gpu0] 2020/2228 elapsed=479s eta=49s
+[gpu1] 2020/2227 elapsed=480s eta=49s
+[gpu0] 2040/2228 elapsed=484s eta=45s
+[gpu1] 2040/2227 elapsed=485s eta=44s
+[gpu0] 2060/2228 elapsed=488s eta=40s
+[gpu1] 2060/2227 elapsed=490s eta=40s
+[gpu0] 2080/2228 elapsed=493s eta=35s
+[gpu1] 2080/2227 elapsed=495s eta=35s
+[gpu0] 2100/2228 elapsed=498s eta=30s
+[gpu1] 2100/2227 elapsed=499s eta=30s
+[gpu0] 2120/2228 elapsed=502s eta=26s
+[gpu1] 2120/2227 elapsed=504s eta=25s
+[gpu0] 2140/2228 elapsed=507s eta=21s
+[gpu1] 2140/2227 elapsed=509s eta=21s
+[gpu0] 2160/2228 elapsed=512s eta=16s
+[gpu1] 2160/2227 elapsed=513s eta=16s
+[gpu0] 2180/2228 elapsed=516s eta=11s
+[gpu1] 2180/2227 elapsed=518s eta=11s
+[gpu0] 2200/2228 elapsed=521s eta=7s
+[gpu1] 2200/2227 elapsed=523s eta=6s
+[gpu0] 2220/2228 elapsed=526s eta=2s
+[gpu0] 2228/2228 elapsed=528s eta=0s
+{'phase': 'worker_done', 'rank': 0, 'n_pred': 2228}
+[gpu1] 2220/2227 elapsed=528s eta=2s
+[gpu1] 2227/2227 elapsed=529s eta=0s
+{'phase': 'worker_done', 'rank': 1, 'n_pred': 2227}
+{
+  "json": "/mnt/data/LuSNAR_Seg/official_split_compare/stock_repro/results/stock_split_eval_20261124_132900.json",
+  "report": "/mnt/data/LuSNAR_Seg/official_split_compare/stock_repro/results/stock_split_eval_20261124_132900.md",
+  "pooled_mIoU": 0.8972790910453667,
+  "scene_mean": 0.8974365774246911,
+  "wall_s": 532.8
+}
+[pipeline 2026-11-24 13:29:01] step2 stock eval end rc=0
+[pipeline 2026-11-24 13:29:01] step3 dev fold-1 seed queue (V_B1C M_ROW, seeds 43 44) begin
+[matrix-cui 2026-11-24 13:29:01] matrix-cui v4 start arms=[V_B1C M_ROW] seeds=[43 44] batch=24 workers=12 night-window=22-08
+[matrix-cui 2026-11-24 13:29:01] arm=V_B1C seed=43 BEGIN (batch=24 workers=12)
+[matrix-cui 2026-11-24 13:29:01] ram_guard PASS: available=54576MiB, PSI=0%, no compile/train/GPU conflicts
+[matrix-cui 2026-11-24 13:29:01] arm=V_B1C seed=43 round: from_iter=0 end=2000
+[matrix-cui 2026-11-24 14:04:33] arm=V_B1C seed=43 round ok reached=2000 duration=2132s
+[matrix-cui 2026-11-24 14:04:33] ram_guard PASS: available=54156MiB, PSI=0%, no compile/train/GPU conflicts
+[matrix-cui 2026-11-24 14:04:33] arm=V_B1C seed=43 round: from_iter=2000 end=4000
+[matrix-cui 2026-11-24 14:32:08] arm=V_B1C seed=43 round ok reached=4000 duration=1655s
+[matrix-cui 2026-11-24 14:32:08] ram_guard PASS: available=53550MiB, PSI=0%, no compile/train/GPU conflicts
+[matrix-cui 2026-11-24 14:32:08] arm=V_B1C seed=43 round: from_iter=4000 end=6000
+[matrix-cui 2026-11-24 14:59:56] arm=V_B1C seed=43 round ok reached=6000 duration=1668s
+[matrix-cui 2026-11-24 14:59:56] ram_guard PASS: available=53130MiB, PSI=0%, no compile/train/GPU conflicts
+[matrix-cui 2026-11-24 14:59:56] arm=V_B1C seed=43 round: from_iter=6000 end=8000
+[matrix-cui 2026-11-24 15:27:49] arm=V_B1C seed=43 round ok reached=8000 duration=1673s
+[matrix-cui 2026-11-24 15:27:49] ram_guard PASS: available=53135MiB, PSI=0%, no compile/train/GPU conflicts
+[matrix-cui 2026-11-24 15:27:49] arm=V_B1C seed=43 round: from_iter=8000 end=10000
+[matrix-cui 2026-11-24 15:55:54] arm=V_B1C seed=43 round ok reached=10000 duration=1685s
+[matrix-cui 2026-11-24 15:55:54] ram_guard PASS: available=53419MiB, PSI=0%, no compile/train/GPU conflicts
+[matrix-cui 2026-11-24 15:55:54] arm=V_B1C seed=43 round: from_iter=10000 end=12000
+[matrix-cui 2026-11-24 16:24:28] arm=V_B1C seed=43 round ok reached=12000 duration=1714s
+[matrix-cui 2026-11-24 16:24:28] ram_guard PASS: available=52147MiB, PSI=0%, no compile/train/GPU conflicts
+[matrix-cui 2026-11-24 16:24:28] arm=V_B1C seed=43 round: from_iter=12000 end=14000
+[matrix-cui 2026-11-24 16:53:14] arm=V_B1C seed=43 round ok reached=14000 duration=1726s
+[matrix-cui 2026-11-24 16:53:14] ram_guard PASS: available=51611MiB, PSI=0%, no compile/train/GPU conflicts
+[matrix-cui 2026-11-24 16:53:14] arm=V_B1C seed=43 round: from_iter=14000 end=16000
+[matrix-cui 2026-11-24 17:21:39] arm=V_B1C seed=43 round ok reached=16000 duration=1705s
+[matrix-cui 2026-11-24 17:21:39] ram_guard PASS: available=51047MiB, PSI=0%, no compile/train/GPU conflicts
+[matrix-cui 2026-11-24 17:21:39] arm=V_B1C seed=43 round: from_iter=16000 end=18000
+[matrix-cui 2026-11-24 17:52:16] arm=V_B1C seed=43 round ok reached=18000 duration=1837s
+[matrix-cui 2026-11-24 17:52:16] ram_guard PASS: available=49782MiB, PSI=0%, no compile/train/GPU conflicts
+[matrix-cui 2026-11-24 17:52:16] arm=V_B1C seed=43 round: from_iter=18000 end=20000

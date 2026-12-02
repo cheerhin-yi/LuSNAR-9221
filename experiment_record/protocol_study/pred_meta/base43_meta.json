@@ -1,0 +1,14 @@
+{
+  "tag": "base43",
+  "checkpoint": "/mnt/data/LuSNAR_Seg/official_split_compare/core_clean/work_dirs/train_S_BASE_20k_core_s43_b24/last.pth",
+  "n": 4455,
+  "pooled_mIoU": 0.9340229259205424,
+  "expected": 0.9340229259205424,
+  "abs_delta": 0.0,
+  "memmap": "/mnt/data/LuSNAR_Seg/official_split_compare/protocol_study/preds/base43_pred_u8.dat",
+  "shape": [
+    4455,
+    1024,
+    1024
+  ]
+}

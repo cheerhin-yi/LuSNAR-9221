@@ -1,0 +1,5 @@
+2026-11-20T22:34:44.183563+08:00
+gpu_uuid, pid, process_name, used_gpu_memory [MiB]
+GPU-5e494b23-dd55-b013-f404-cac95a825604, 360965, /usr/libexec/xdg-desktop-portal-gnome, 10 MiB
+GPU-5e494b23-dd55-b013-f404-cac95a825604, 545547, /usr/bin/x-terminal-emulator, 9 MiB
+GPU-5e494b23-dd55-b013-f404-cac95a825604, 652525, /usr/bin/nautilus, 9 MiB

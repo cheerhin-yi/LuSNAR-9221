@@ -1,0 +1,28 @@
+[supervisor 2026-11-19 21:58:53] supervisor start workers=12 step=2000 target=20000
+[supervisor 2026-11-19 21:58:53] round begin: from_iter=2000 round_end=4000 workers=12
+[supervisor 2026-11-19 22:58:41] round ok: reached=4000 duration=3588s
+[supervisor 2026-11-19 22:58:41] resting 600s (heavy-load spacing) before next round
+[supervisor 2026-11-19 23:08:41] round begin: from_iter=4000 round_end=6000 workers=12
+[supervisor 2026-11-20 00:06:12] round ok: reached=6000 duration=3451s
+[supervisor 2026-11-20 00:06:12] resting 600s (heavy-load spacing) before next round
+[supervisor 2026-11-20 00:16:12] round begin: from_iter=6000 round_end=8000 workers=12
+[supervisor 2026-11-20 01:12:34] round ok: reached=8000 duration=3382s
+[supervisor 2026-11-20 01:12:34] resting 600s (heavy-load spacing) before next round
+[supervisor 2026-11-20 01:22:34] round begin: from_iter=8000 round_end=10000 workers=12
+[supervisor 2026-11-20 02:19:03] round ok: reached=10000 duration=3389s
+[supervisor 2026-11-20 02:19:03] resting 600s (heavy-load spacing) before next round
+[supervisor 2026-11-20 02:29:03] round begin: from_iter=10000 round_end=12000 workers=12
+[supervisor 2026-11-20 03:26:07] round ok: reached=12000 duration=3424s
+[supervisor 2026-11-20 03:26:07] resting 600s (heavy-load spacing) before next round
+[supervisor 2026-11-20 03:36:07] round begin: from_iter=12000 round_end=14000 workers=12
+[supervisor 2026-11-20 04:33:12] round ok: reached=14000 duration=3425s
+[supervisor 2026-11-20 04:33:12] resting 600s (heavy-load spacing) before next round
+[supervisor 2026-11-20 04:43:12] round begin: from_iter=14000 round_end=16000 workers=12
+[supervisor 2026-11-20 05:39:56] round ok: reached=16000 duration=3404s
+[supervisor 2026-11-20 05:39:56] resting 600s (heavy-load spacing) before next round
+[supervisor 2026-11-20 05:49:56] round begin: from_iter=16000 round_end=18000 workers=12
+[supervisor 2026-11-20 06:47:15] round ok: reached=18000 duration=3439s
+[supervisor 2026-11-20 06:47:15] resting 600s (heavy-load spacing) before next round
+[supervisor 2026-11-20 06:57:15] round begin: from_iter=18000 round_end=20000 workers=12
+[supervisor 2026-11-20 07:53:48] round ok: reached=20000 duration=3393s
+[supervisor 2026-11-20 07:53:48] ALL DONE target=20000 reached

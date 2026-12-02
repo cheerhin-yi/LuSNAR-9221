@@ -1,0 +1,72 @@
+{
+  "baseline": {
+    "created_at": "2026-11-20 09:22:04",
+    "checkpoint": "/mnt/data/LuSNAR_Seg/official_split_compare/work_dirs/train_ROW_BLV_20k_paper_split/last.pth",
+    "pooled": 0.9348120444883496,
+    "pc": {
+      "regolith": 0.9932064902087552,
+      "rock": 0.884234971067478,
+      "crater": 0.8438845433828683,
+      "mountain": 0.9546581167904322,
+      "sky": 0.9980761009922144
+    },
+    "scene": 0.938323118117019
+  },
+  "sir": [
+    {
+      "label": "paper_ft_sir01_s101_eval",
+      "pooled": 0.9298756398759395,
+      "pc": {
+        "regolith": 0.9923658277480729,
+        "rock": 0.8844072789000202,
+        "crater": 0.8182030981424738,
+        "mountain": 0.9563162817145197,
+        "sky": 0.9980857128746106
+      },
+      "scene": 0.9341345197011384
+    },
+    {
+      "label": "paper_ft_sir01_s102_eval",
+      "pooled": 0.9330983436400823,
+      "pc": {
+        "regolith": 0.9929284082064477,
+        "rock": 0.8848338770803422,
+        "crater": 0.8348206674771325,
+        "mountain": 0.955024676034997,
+        "sky": 0.9978840894014926
+      },
+      "scene": 0.9364613361762673
+    },
+    {
+      "label": "paper_ft_sir02_s101_eval",
+      "pooled": 0.926948932932144,
+      "pc": {
+        "regolith": 0.992050242137414,
+        "rock": 0.8836127532225897,
+        "crater": 0.8072385195352145,
+        "mountain": 0.953859762493545,
+        "sky": 0.9979833872719562
+      },
+      "scene": 0.9310725894854008
+    },
+    {
+      "label": "paper_ft_sir02_s102_eval",
+      "pooled": 0.9312516885512533,
+      "pc": {
+        "regolith": 0.9926814733324386,
+        "rock": 0.8850360960401246,
+        "crater": 0.8257175404865358,
+        "mountain": 0.9549512279495507,
+        "sky": 0.9978721049476168
+      },
+      "scene": 0.9343833951032879
+    }
+  ],
+  "official_table_v_segformer": {
+    "mIoU": 0.8996,
+    "rock": 0.8169,
+    "crater": 0.8037,
+    "mountain": 0.8916
+  },
+  "note": "Not a same-pipeline baseline comparison vs 89.96. No new test inference."
+}

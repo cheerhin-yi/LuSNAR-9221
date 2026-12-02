@@ -1,0 +1,4 @@
+2026-11-20T22:34:44.183563+08:00
+index, uuid, pci.bus_id, memory.used [MiB], memory.total [MiB], utilization.gpu [%], temperature.gpu, power.draw [W], power.limit [W], pstate
+0, GPU-5e494b23-dd55-b013-f404-cac95a825604, 00000000:01:00.0, 1237 MiB, 49140 MiB, 0 %, 28, 21.51 W, 450.00 W, P8
+1, GPU-14da88af-ffad-d96b-c33b-0172ccebbcf6, 00000000:41:00.0, 18 MiB, 49140 MiB, 0 %, 26, 23.31 W, 450.00 W, P8

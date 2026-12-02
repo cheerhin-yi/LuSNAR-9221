@@ -1,0 +1,1773 @@
+
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+/home/cui/miniconda3/envs/lusnar/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/home/cui/miniconda3/envs/lusnar/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+[rank1]:[W1127 09:22:17.948359020 ProcessGroupNCCL.cpp:4718] [PG ID 0 PG GUID 0 Rank 1]  using GPU 1 as device used by this process is currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect. You can pecify device_id in init_process_group() to force use of a particular device.
+[rank0]:[W1127 09:22:17.038670441 ProcessGroupNCCL.cpp:4718] [PG ID 0 PG GUID 0 Rank 0]  using GPU 0 as device used by this process is currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect. You can pecify device_id in init_process_group() to force use of a particular device.
+{
+  "project": "/mnt/data/LuSNAR_Seg/official_split_compare/core_clean",
+  "scene_root": "/mnt/data/LuSNAR_Seg/official_split_compare/data/train",
+  "train": 8551,
+  "val_scene5": 0,
+  "train_scenes": [
+    1,
+    2,
+    4,
+    6,
+    8,
+    9
+  ],
+  "no_val": true,
+  "recipe": "S_ROW",
+  "flags": {
+    "rcs": false,
+    "mosaic": false,
+    "cc_paste": false,
+    "acw": false,
+    "crater_boost": false,
+    "eps": false,
+    "multi_scale": false,
+    "photometric": false,
+    "ema": false,
+    "row_attn": true,
+    "blv": false,
+    "dice": false,
+    "clean_family": true,
+    "shadow_aug": false,
+    "abl": false,
+    "invform_fallback": false,
+    "fade": false,
+    "tta": false,
+    "segfix": false,
+    "t_b1_tta": false,
+    "hrda": false,
+    "eval_only": false
+  },
+  "world_size": 2,
+  "batch_per_gpu": 24,
+  "seed": 43,
+  "pretrain": "/mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth"
+}
+[info] test dir present at /mnt/data/LuSNAR_Seg/official_split_compare/data/test — training will NOT read labels there
+/home/cui/miniconda3/envs/lusnar/lib/python3.10/site-packages/mmseg/models/builder.py:36: UserWarning: ``build_loss`` would be deprecated soon, please use ``mmseg.registry.MODELS.build()`` 
+  warnings.warn('``build_loss`` would be deprecated soon, please use '
+/home/cui/miniconda3/envs/lusnar/lib/python3.10/site-packages/mmseg/models/builder.py:36: UserWarning: ``build_loss`` would be deprecated soon, please use ``mmseg.registry.MODELS.build()`` 
+  warnings.warn('``build_loss`` would be deprecated soon, please use '
+/home/cui/miniconda3/envs/lusnar/lib/python3.10/site-packages/mmseg/models/losses/cross_entropy_loss.py:250: UserWarning: Default ``avg_non_ignore`` is False, if you would like to ignore the certain label and average loss over non-ignore labels, which is the same with PyTorch official cross_entropy, set ``avg_non_ignore=True``.
+  warnings.warn(
+/home/cui/miniconda3/envs/lusnar/lib/python3.10/site-packages/mmseg/models/losses/cross_entropy_loss.py:250: UserWarning: Default ``avg_non_ignore`` is False, if you would like to ignore the certain label and average loss over non-ignore labels, which is the same with PyTorch official cross_entropy, set ``avg_non_ignore=True``.
+  warnings.warn(
+11/27 09:22:27 - mmengine - INFO - load model from: /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth
+11/27 09:22:27 - mmengine - INFO - Loads checkpoint by local backend from path: /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.0.projection.weight - torch.Size([64, 3, 7, 7]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.0.projection.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.0.norm.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.0.norm.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.0.norm1.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.0.norm1.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.0.attn.attn.in_proj_weight - torch.Size([192, 64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.0.attn.attn.in_proj_bias - torch.Size([192]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.0.attn.attn.out_proj.weight - torch.Size([64, 64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.0.attn.attn.out_proj.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.0.attn.sr.weight - torch.Size([64, 64, 8, 8]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.0.attn.sr.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.0.attn.norm.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.0.attn.norm.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.0.norm2.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.0.norm2.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.0.ffn.layers.0.weight - torch.Size([256, 64, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.0.ffn.layers.0.bias - torch.Size([256]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.0.ffn.layers.1.weight - torch.Size([256, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.0.ffn.layers.1.bias - torch.Size([256]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.0.ffn.layers.4.weight - torch.Size([64, 256, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.0.ffn.layers.4.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.1.norm1.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.1.norm1.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.1.attn.attn.in_proj_weight - torch.Size([192, 64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.1.attn.attn.in_proj_bias - torch.Size([192]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.1.attn.attn.out_proj.weight - torch.Size([64, 64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.1.attn.attn.out_proj.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.1.attn.sr.weight - torch.Size([64, 64, 8, 8]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.1.attn.sr.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.1.attn.norm.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.1.attn.norm.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.1.norm2.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.1.norm2.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.1.ffn.layers.0.weight - torch.Size([256, 64, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.1.ffn.layers.0.bias - torch.Size([256]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.1.ffn.layers.1.weight - torch.Size([256, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.1.ffn.layers.1.bias - torch.Size([256]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.1.ffn.layers.4.weight - torch.Size([64, 256, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.1.ffn.layers.4.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.2.norm1.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.2.norm1.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.2.attn.attn.in_proj_weight - torch.Size([192, 64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.2.attn.attn.in_proj_bias - torch.Size([192]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.2.attn.attn.out_proj.weight - torch.Size([64, 64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.2.attn.attn.out_proj.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.2.attn.sr.weight - torch.Size([64, 64, 8, 8]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.2.attn.sr.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.2.attn.norm.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.2.attn.norm.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.2.norm2.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.2.norm2.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.2.ffn.layers.0.weight - torch.Size([256, 64, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.2.ffn.layers.0.bias - torch.Size([256]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.2.ffn.layers.1.weight - torch.Size([256, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.2.ffn.layers.1.bias - torch.Size([256]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.2.ffn.layers.4.weight - torch.Size([64, 256, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.1.2.ffn.layers.4.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.2.weight - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.0.2.bias - torch.Size([64]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.0.projection.weight - torch.Size([128, 64, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.0.projection.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.0.norm.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.0.norm.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.0.norm1.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.0.norm1.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.0.attn.attn.in_proj_weight - torch.Size([384, 128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.0.attn.attn.in_proj_bias - torch.Size([384]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.0.attn.attn.out_proj.weight - torch.Size([128, 128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.0.attn.attn.out_proj.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.0.attn.sr.weight - torch.Size([128, 128, 4, 4]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.0.attn.sr.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.0.attn.norm.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.0.attn.norm.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.0.norm2.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.0.norm2.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.0.ffn.layers.0.weight - torch.Size([512, 128, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.0.ffn.layers.0.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.0.ffn.layers.1.weight - torch.Size([512, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.0.ffn.layers.1.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.0.ffn.layers.4.weight - torch.Size([128, 512, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.0.ffn.layers.4.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.1.norm1.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.1.norm1.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.1.attn.attn.in_proj_weight - torch.Size([384, 128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.1.attn.attn.in_proj_bias - torch.Size([384]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.1.attn.attn.out_proj.weight - torch.Size([128, 128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.1.attn.attn.out_proj.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.1.attn.sr.weight - torch.Size([128, 128, 4, 4]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.1.attn.sr.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.1.attn.norm.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.1.attn.norm.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.1.norm2.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.1.norm2.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.1.ffn.layers.0.weight - torch.Size([512, 128, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.1.ffn.layers.0.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.1.ffn.layers.1.weight - torch.Size([512, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.1.ffn.layers.1.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.1.ffn.layers.4.weight - torch.Size([128, 512, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.1.ffn.layers.4.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.2.norm1.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.2.norm1.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.2.attn.attn.in_proj_weight - torch.Size([384, 128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.2.attn.attn.in_proj_bias - torch.Size([384]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.2.attn.attn.out_proj.weight - torch.Size([128, 128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.2.attn.attn.out_proj.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.2.attn.sr.weight - torch.Size([128, 128, 4, 4]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.2.attn.sr.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.2.attn.norm.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.2.attn.norm.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.2.norm2.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.2.norm2.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.2.ffn.layers.0.weight - torch.Size([512, 128, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.2.ffn.layers.0.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.2.ffn.layers.1.weight - torch.Size([512, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.2.ffn.layers.1.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.2.ffn.layers.4.weight - torch.Size([128, 512, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.2.ffn.layers.4.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.3.norm1.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.3.norm1.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.3.attn.attn.in_proj_weight - torch.Size([384, 128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.3.attn.attn.in_proj_bias - torch.Size([384]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.3.attn.attn.out_proj.weight - torch.Size([128, 128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.3.attn.attn.out_proj.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.3.attn.sr.weight - torch.Size([128, 128, 4, 4]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.3.attn.sr.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.3.attn.norm.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.3.attn.norm.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.3.norm2.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.3.norm2.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.3.ffn.layers.0.weight - torch.Size([512, 128, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.3.ffn.layers.0.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.3.ffn.layers.1.weight - torch.Size([512, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.3.ffn.layers.1.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.3.ffn.layers.4.weight - torch.Size([128, 512, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.1.3.ffn.layers.4.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.2.weight - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.1.2.bias - torch.Size([128]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.0.projection.weight - torch.Size([320, 128, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.0.projection.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.0.norm.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.0.norm.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.0.norm1.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.0.norm1.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.0.attn.attn.in_proj_weight - torch.Size([960, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.0.attn.attn.in_proj_bias - torch.Size([960]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.0.attn.attn.out_proj.weight - torch.Size([320, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.0.attn.attn.out_proj.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.0.attn.sr.weight - torch.Size([320, 320, 2, 2]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.0.attn.sr.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.0.attn.norm.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.0.attn.norm.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.0.norm2.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.0.norm2.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.0.ffn.layers.0.weight - torch.Size([1280, 320, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.0.ffn.layers.0.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.0.ffn.layers.1.weight - torch.Size([1280, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.0.ffn.layers.1.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.0.ffn.layers.4.weight - torch.Size([320, 1280, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.0.ffn.layers.4.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.1.norm1.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.1.norm1.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.1.attn.attn.in_proj_weight - torch.Size([960, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.1.attn.attn.in_proj_bias - torch.Size([960]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.1.attn.attn.out_proj.weight - torch.Size([320, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.1.attn.attn.out_proj.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.1.attn.sr.weight - torch.Size([320, 320, 2, 2]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.1.attn.sr.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.1.attn.norm.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.1.attn.norm.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.1.norm2.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.1.norm2.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.1.ffn.layers.0.weight - torch.Size([1280, 320, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.1.ffn.layers.0.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.1.ffn.layers.1.weight - torch.Size([1280, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.1.ffn.layers.1.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.1.ffn.layers.4.weight - torch.Size([320, 1280, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.1.ffn.layers.4.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.2.norm1.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.2.norm1.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.2.attn.attn.in_proj_weight - torch.Size([960, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.2.attn.attn.in_proj_bias - torch.Size([960]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.2.attn.attn.out_proj.weight - torch.Size([320, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.2.attn.attn.out_proj.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.2.attn.sr.weight - torch.Size([320, 320, 2, 2]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.2.attn.sr.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.2.attn.norm.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.2.attn.norm.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.2.norm2.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.2.norm2.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.2.ffn.layers.0.weight - torch.Size([1280, 320, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.2.ffn.layers.0.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.2.ffn.layers.1.weight - torch.Size([1280, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.2.ffn.layers.1.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.2.ffn.layers.4.weight - torch.Size([320, 1280, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.2.ffn.layers.4.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.3.norm1.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.3.norm1.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.3.attn.attn.in_proj_weight - torch.Size([960, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.3.attn.attn.in_proj_bias - torch.Size([960]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.3.attn.attn.out_proj.weight - torch.Size([320, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.3.attn.attn.out_proj.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.3.attn.sr.weight - torch.Size([320, 320, 2, 2]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.3.attn.sr.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.3.attn.norm.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.3.attn.norm.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.3.norm2.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.3.norm2.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.3.ffn.layers.0.weight - torch.Size([1280, 320, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.3.ffn.layers.0.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.3.ffn.layers.1.weight - torch.Size([1280, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.3.ffn.layers.1.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.3.ffn.layers.4.weight - torch.Size([320, 1280, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.3.ffn.layers.4.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.4.norm1.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.4.norm1.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.4.attn.attn.in_proj_weight - torch.Size([960, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.4.attn.attn.in_proj_bias - torch.Size([960]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.4.attn.attn.out_proj.weight - torch.Size([320, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.4.attn.attn.out_proj.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.4.attn.sr.weight - torch.Size([320, 320, 2, 2]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.4.attn.sr.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.4.attn.norm.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.4.attn.norm.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.4.norm2.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.4.norm2.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.4.ffn.layers.0.weight - torch.Size([1280, 320, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.4.ffn.layers.0.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.4.ffn.layers.1.weight - torch.Size([1280, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.4.ffn.layers.1.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.4.ffn.layers.4.weight - torch.Size([320, 1280, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.4.ffn.layers.4.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.5.norm1.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.5.norm1.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.5.attn.attn.in_proj_weight - torch.Size([960, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.5.attn.attn.in_proj_bias - torch.Size([960]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.5.attn.attn.out_proj.weight - torch.Size([320, 320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.5.attn.attn.out_proj.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.5.attn.sr.weight - torch.Size([320, 320, 2, 2]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.5.attn.sr.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.5.attn.norm.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.5.attn.norm.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.5.norm2.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.5.norm2.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.5.ffn.layers.0.weight - torch.Size([1280, 320, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.5.ffn.layers.0.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.5.ffn.layers.1.weight - torch.Size([1280, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.5.ffn.layers.1.bias - torch.Size([1280]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.5.ffn.layers.4.weight - torch.Size([320, 1280, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.1.5.ffn.layers.4.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.2.weight - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.2.2.bias - torch.Size([320]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.0.projection.weight - torch.Size([512, 320, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.0.projection.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.0.norm.weight - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.0.norm.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.0.norm1.weight - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.0.norm1.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.0.attn.attn.in_proj_weight - torch.Size([1536, 512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.0.attn.attn.in_proj_bias - torch.Size([1536]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.0.attn.attn.out_proj.weight - torch.Size([512, 512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.0.attn.attn.out_proj.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.0.norm2.weight - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.0.norm2.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.0.ffn.layers.0.weight - torch.Size([2048, 512, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.0.ffn.layers.0.bias - torch.Size([2048]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.0.ffn.layers.1.weight - torch.Size([2048, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.0.ffn.layers.1.bias - torch.Size([2048]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.0.ffn.layers.4.weight - torch.Size([512, 2048, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.0.ffn.layers.4.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.1.norm1.weight - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.1.norm1.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.1.attn.attn.in_proj_weight - torch.Size([1536, 512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.1.attn.attn.in_proj_bias - torch.Size([1536]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.1.attn.attn.out_proj.weight - torch.Size([512, 512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.1.attn.attn.out_proj.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.1.norm2.weight - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.1.norm2.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.1.ffn.layers.0.weight - torch.Size([2048, 512, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.1.ffn.layers.0.bias - torch.Size([2048]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.1.ffn.layers.1.weight - torch.Size([2048, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.1.ffn.layers.1.bias - torch.Size([2048]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.1.ffn.layers.4.weight - torch.Size([512, 2048, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.1.ffn.layers.4.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.2.norm1.weight - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.2.norm1.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.2.attn.attn.in_proj_weight - torch.Size([1536, 512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.2.attn.attn.in_proj_bias - torch.Size([1536]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.2.attn.attn.out_proj.weight - torch.Size([512, 512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.2.attn.attn.out_proj.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.2.norm2.weight - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.2.norm2.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.2.ffn.layers.0.weight - torch.Size([2048, 512, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.2.ffn.layers.0.bias - torch.Size([2048]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.2.ffn.layers.1.weight - torch.Size([2048, 1, 3, 3]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.2.ffn.layers.1.bias - torch.Size([2048]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.2.ffn.layers.4.weight - torch.Size([512, 2048, 1, 1]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.1.2.ffn.layers.4.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.2.weight - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+backbone.layers.3.2.bias - torch.Size([512]): 
+PretrainedInit: load from /mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+decode_head.conv_seg.weight - torch.Size([5, 256, 1, 1]): 
+NormalInit: mean=0, std=0.01, bias=0 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+decode_head.conv_seg.bias - torch.Size([5]): 
+NormalInit: mean=0, std=0.01, bias=0 
+ 
+11/27 09:22:28 - mmengine - INFO - 
+decode_head.convs.0.conv.weight - torch.Size([256, 64, 1, 1]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/27 09:22:28 - mmengine - INFO - 
+decode_head.convs.0.bn.weight - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/27 09:22:28 - mmengine - INFO - 
+decode_head.convs.0.bn.bias - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/27 09:22:28 - mmengine - INFO - 
+decode_head.convs.1.conv.weight - torch.Size([256, 128, 1, 1]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/27 09:22:28 - mmengine - INFO - 
+decode_head.convs.1.bn.weight - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/27 09:22:28 - mmengine - INFO - 
+decode_head.convs.1.bn.bias - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/27 09:22:28 - mmengine - INFO - 
+decode_head.convs.2.conv.weight - torch.Size([256, 320, 1, 1]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/27 09:22:28 - mmengine - INFO - 
+decode_head.convs.2.bn.weight - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/27 09:22:28 - mmengine - INFO - 
+decode_head.convs.2.bn.bias - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/27 09:22:28 - mmengine - INFO - 
+decode_head.convs.3.conv.weight - torch.Size([256, 512, 1, 1]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/27 09:22:28 - mmengine - INFO - 
+decode_head.convs.3.bn.weight - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/27 09:22:28 - mmengine - INFO - 
+decode_head.convs.3.bn.bias - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/27 09:22:28 - mmengine - INFO - 
+decode_head.fusion_conv.conv.weight - torch.Size([256, 1024, 1, 1]): 
+Initialized by user-defined `init_weights` in ConvModule  
+ 
+11/27 09:22:28 - mmengine - INFO - 
+decode_head.fusion_conv.bn.weight - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+11/27 09:22:28 - mmengine - INFO - 
+decode_head.fusion_conv.bn.bias - torch.Size([256]): 
+The value is the same before and after calling `init_weights` of EncoderDecoder  
+ 
+[ddp] backend-ready world_size=2 local_rank=0 device=cuda:0
+[module] RowHeightAttn params=117 in_optimizer=yes zero_init_last=yes
+/home/cui/miniconda3/envs/lusnar/lib/python3.10/site-packages/torch/autograd/graph.py:824: UserWarning: Grad strides do not match bucket view strides. This may indicate grad was not created according to the gradient layout contract, or that the param's strides changed since DDP was constructed.  This is not an error, but may impair performance.
+grad.sizes() = [5, 256, 1, 1], strides() = [256, 1, 256, 256]
+bucket_view.sizes() = [5, 256, 1, 1], strides() = [256, 1, 1, 1] (Triggered internally at /pytorch/torch/csrc/distributed/c10d/reducer.cpp:328.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/cui/miniconda3/envs/lusnar/lib/python3.10/site-packages/torch/autograd/graph.py:824: UserWarning: Grad strides do not match bucket view strides. This may indicate grad was not created according to the gradient layout contract, or that the param's strides changed since DDP was constructed.  This is not an error, but may impair performance.
+grad.sizes() = [5, 256, 1, 1], strides() = [256, 1, 256, 256]
+bucket_view.sizes() = [5, 256, 1, 1], strides() = [256, 1, 1, 1] (Triggered internally at /pytorch/torch/csrc/distributed/c10d/reducer.cpp:328.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[ddp] core + ROW parameter synchronization verified
+{'iter': 1, 'rank': 1, 'local_rank': 1, 'device': 'cuda:1', 'cuda_current': 1, 'mem_mb': 18390.3}
+[module] ROW_BLV_EFFECT {"row_grad_l1": [7.816866874694824, 7.816866874694824], "blv_ce_delta": [0.0, 0.0], "row_weight_l1_after": [0.0029999620746821165, 0.0029999620746821165], "ok": true}
+{'iter': 1, 'rank': 0, 'local_rank': 0, 'device': 'cuda:0', 'cuda_current': 0, 'mem_mb': 18390.3}
+{'iter': 1, 'loss': 1.569414496421814, 'ce': 1.569414496421814, 'dice': 0.0, 'elapsed_s': 15.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 50, 'loss': 0.8597056865692139, 'ce': 0.8597056865692139, 'dice': 0.0, 'elapsed_s': 39.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 100, 'loss': 0.6446149945259094, 'ce': 0.6446149945259094, 'dice': 0.0, 'elapsed_s': 67.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 150, 'loss': 0.4578883647918701, 'ce': 0.4578883647918701, 'dice': 0.0, 'elapsed_s': 94.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 200, 'loss': 0.30291947722435, 'ce': 0.30291947722435, 'dice': 0.0, 'elapsed_s': 125.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 250, 'loss': 0.20916712284088135, 'ce': 0.20916712284088135, 'dice': 0.0, 'elapsed_s': 153.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 300, 'loss': 0.21189403533935547, 'ce': 0.21189403533935547, 'dice': 0.0, 'elapsed_s': 182.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 350, 'loss': 0.15896373987197876, 'ce': 0.15896373987197876, 'dice': 0.0, 'elapsed_s': 209.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 400, 'loss': 0.15947550535202026, 'ce': 0.15947550535202026, 'dice': 0.0, 'elapsed_s': 240.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 450, 'loss': 0.1270275115966797, 'ce': 0.1270275115966797, 'dice': 0.0, 'elapsed_s': 267.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 500, 'loss': 0.11115318536758423, 'ce': 0.11115318536758423, 'dice': 0.0, 'elapsed_s': 295.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 550, 'loss': 0.09033915400505066, 'ce': 0.09033915400505066, 'dice': 0.0, 'elapsed_s': 325.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 600, 'loss': 0.09116119891405106, 'ce': 0.09116119891405106, 'dice': 0.0, 'elapsed_s': 353.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 650, 'loss': 0.07943377643823624, 'ce': 0.07943377643823624, 'dice': 0.0, 'elapsed_s': 382.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 700, 'loss': 0.07167018949985504, 'ce': 0.07167018949985504, 'dice': 0.0, 'elapsed_s': 409.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 750, 'loss': 0.07485508173704147, 'ce': 0.07485508173704147, 'dice': 0.0, 'elapsed_s': 440.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 800, 'loss': 0.05400164797902107, 'ce': 0.05400164797902107, 'dice': 0.0, 'elapsed_s': 467.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 850, 'loss': 0.06054408475756645, 'ce': 0.06054408475756645, 'dice': 0.0, 'elapsed_s': 495.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 900, 'loss': 0.07382224500179291, 'ce': 0.07382224500179291, 'dice': 0.0, 'elapsed_s': 525.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 950, 'loss': 0.057266488671302795, 'ce': 0.057266488671302795, 'dice': 0.0, 'elapsed_s': 553.1, 'mem_mb': 18390.3, 'rank': 0}
+/home/cui/miniconda3/envs/lusnar/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+{'iter': 1000, 'loss': 0.042985256761312485, 'ce': 0.042985256761312485, 'dice': 0.0, 'elapsed_s': 582.6, 'mem_mb': 18390.3, 'rank': 0}
+/home/cui/miniconda3/envs/lusnar/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+{'iter': 1000, 'checkpoint': 'iter_1000', 'no_val': True}
+{'iter': 1050, 'loss': 0.04060506448149681, 'ce': 0.04060506448149681, 'dice': 0.0, 'elapsed_s': 610.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 1100, 'loss': 0.04124938324093819, 'ce': 0.04124938324093819, 'dice': 0.0, 'elapsed_s': 641.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 1150, 'loss': 0.044196125119924545, 'ce': 0.044196125119924545, 'dice': 0.0, 'elapsed_s': 668.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 1200, 'loss': 0.03263614699244499, 'ce': 0.03263614699244499, 'dice': 0.0, 'elapsed_s': 696.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 1250, 'loss': 0.04132375866174698, 'ce': 0.04132375866174698, 'dice': 0.0, 'elapsed_s': 727.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 1300, 'loss': 0.040689677000045776, 'ce': 0.040689677000045776, 'dice': 0.0, 'elapsed_s': 754.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 1350, 'loss': 0.033583950251340866, 'ce': 0.033583950251340866, 'dice': 0.0, 'elapsed_s': 783.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 1400, 'loss': 0.0338686965405941, 'ce': 0.0338686965405941, 'dice': 0.0, 'elapsed_s': 811.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 1450, 'loss': 0.029934367164969444, 'ce': 0.029934367164969444, 'dice': 0.0, 'elapsed_s': 842.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 1500, 'loss': 0.03238007053732872, 'ce': 0.03238007053732872, 'dice': 0.0, 'elapsed_s': 869.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 1550, 'loss': 0.034717485308647156, 'ce': 0.034717485308647156, 'dice': 0.0, 'elapsed_s': 896.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 1600, 'loss': 0.028847133740782738, 'ce': 0.028847133740782738, 'dice': 0.0, 'elapsed_s': 925.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 1650, 'loss': 0.02847888320684433, 'ce': 0.02847888320684433, 'dice': 0.0, 'elapsed_s': 954.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 1700, 'loss': 0.03188512101769447, 'ce': 0.03188512101769447, 'dice': 0.0, 'elapsed_s': 983.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 1750, 'loss': 0.028435388579964638, 'ce': 0.028435388579964638, 'dice': 0.0, 'elapsed_s': 1011.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 1800, 'loss': 0.02463223598897457, 'ce': 0.02463223598897457, 'dice': 0.0, 'elapsed_s': 1042.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 1850, 'loss': 0.021924003958702087, 'ce': 0.021924003958702087, 'dice': 0.0, 'elapsed_s': 1069.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 1900, 'loss': 0.02487628348171711, 'ce': 0.02487628348171711, 'dice': 0.0, 'elapsed_s': 1097.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 1950, 'loss': 0.04153810068964958, 'ce': 0.04153810068964958, 'dice': 0.0, 'elapsed_s': 1126.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 2000, 'loss': 0.017108501866459846, 'ce': 0.017108501866459846, 'dice': 0.0, 'elapsed_s': 1155.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 2000, 'checkpoint': 'iter_2000', 'no_val': True}
+{'iter': 2050, 'loss': 0.03878609836101532, 'ce': 0.03878609836101532, 'dice': 0.0, 'elapsed_s': 1185.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 2100, 'loss': 0.02252747304737568, 'ce': 0.02252747304737568, 'dice': 0.0, 'elapsed_s': 1212.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 2150, 'loss': 0.021570919081568718, 'ce': 0.021570919081568718, 'dice': 0.0, 'elapsed_s': 1243.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 2200, 'loss': 0.025891343131661415, 'ce': 0.025891343131661415, 'dice': 0.0, 'elapsed_s': 1270.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 2250, 'loss': 0.02007455565035343, 'ce': 0.02007455565035343, 'dice': 0.0, 'elapsed_s': 1298.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 2300, 'loss': 0.02181064523756504, 'ce': 0.02181064523756504, 'dice': 0.0, 'elapsed_s': 1327.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 2350, 'loss': 0.016736388206481934, 'ce': 0.016736388206481934, 'dice': 0.0, 'elapsed_s': 1356.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 2400, 'loss': 0.016102250665426254, 'ce': 0.016102250665426254, 'dice': 0.0, 'elapsed_s': 1386.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 2450, 'loss': 0.022131547331809998, 'ce': 0.022131547331809998, 'dice': 0.0, 'elapsed_s': 1413.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 2500, 'loss': 0.021380947902798653, 'ce': 0.021380947902798653, 'dice': 0.0, 'elapsed_s': 1444.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 2550, 'loss': 0.022300027310848236, 'ce': 0.022300027310848236, 'dice': 0.0, 'elapsed_s': 1471.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 2600, 'loss': 0.018120743334293365, 'ce': 0.018120743334293365, 'dice': 0.0, 'elapsed_s': 1499.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 2650, 'loss': 0.020316172391176224, 'ce': 0.020316172391176224, 'dice': 0.0, 'elapsed_s': 1529.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 2700, 'loss': 0.018647151067852974, 'ce': 0.018647151067852974, 'dice': 0.0, 'elapsed_s': 1557.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 2750, 'loss': 0.02403108775615692, 'ce': 0.02403108775615692, 'dice': 0.0, 'elapsed_s': 1587.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 2800, 'loss': 0.018594102934002876, 'ce': 0.018594102934002876, 'dice': 0.0, 'elapsed_s': 1614.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 2850, 'loss': 0.01774248480796814, 'ce': 0.01774248480796814, 'dice': 0.0, 'elapsed_s': 1645.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 2900, 'loss': 0.016610611230134964, 'ce': 0.016610611230134964, 'dice': 0.0, 'elapsed_s': 1673.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 2950, 'loss': 0.012742591090500355, 'ce': 0.012742591090500355, 'dice': 0.0, 'elapsed_s': 1700.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 3000, 'loss': 0.020047662779688835, 'ce': 0.020047662779688835, 'dice': 0.0, 'elapsed_s': 1730.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 3000, 'checkpoint': 'iter_3000', 'no_val': True}
+{'iter': 3050, 'loss': 0.015719175338745117, 'ce': 0.015719175338745117, 'dice': 0.0, 'elapsed_s': 1759.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 3100, 'loss': 0.016626683995127678, 'ce': 0.016626683995127678, 'dice': 0.0, 'elapsed_s': 1788.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 3150, 'loss': 0.014368538744747639, 'ce': 0.014368538744747639, 'dice': 0.0, 'elapsed_s': 1816.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 3200, 'loss': 0.019497931003570557, 'ce': 0.019497931003570557, 'dice': 0.0, 'elapsed_s': 1843.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 3250, 'loss': 0.018436187878251076, 'ce': 0.018436187878251076, 'dice': 0.0, 'elapsed_s': 1874.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 3300, 'loss': 0.014356273226439953, 'ce': 0.014356273226439953, 'dice': 0.0, 'elapsed_s': 1902.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 3350, 'loss': 0.021759940311312675, 'ce': 0.021759940311312675, 'dice': 0.0, 'elapsed_s': 1931.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 3400, 'loss': 0.01707819476723671, 'ce': 0.01707819476723671, 'dice': 0.0, 'elapsed_s': 1960.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 3450, 'loss': 0.013504824601113796, 'ce': 0.013504824601113796, 'dice': 0.0, 'elapsed_s': 1989.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 3500, 'loss': 0.021476591005921364, 'ce': 0.021476591005921364, 'dice': 0.0, 'elapsed_s': 2016.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 3550, 'loss': 0.015353072434663773, 'ce': 0.015353072434663773, 'dice': 0.0, 'elapsed_s': 2044.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 3600, 'loss': 0.015529070980846882, 'ce': 0.015529070980846882, 'dice': 0.0, 'elapsed_s': 2075.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 3650, 'loss': 0.014649269171059132, 'ce': 0.014649269171059132, 'dice': 0.0, 'elapsed_s': 2102.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 3700, 'loss': 0.012867406941950321, 'ce': 0.012867406941950321, 'dice': 0.0, 'elapsed_s': 2131.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 3750, 'loss': 0.015763238072395325, 'ce': 0.015763238072395325, 'dice': 0.0, 'elapsed_s': 2160.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 3800, 'loss': 0.012944553047418594, 'ce': 0.012944553047418594, 'dice': 0.0, 'elapsed_s': 2190.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 3850, 'loss': 0.01403912901878357, 'ce': 0.01403912901878357, 'dice': 0.0, 'elapsed_s': 2217.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 3900, 'loss': 0.012532255612313747, 'ce': 0.012532255612313747, 'dice': 0.0, 'elapsed_s': 2245.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 3950, 'loss': 0.01388542726635933, 'ce': 0.01388542726635933, 'dice': 0.0, 'elapsed_s': 2275.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 4000, 'loss': 0.013800553046166897, 'ce': 0.013800553046166897, 'dice': 0.0, 'elapsed_s': 2303.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 4000, 'checkpoint': 'iter_4000', 'no_val': True}
+{'iter': 4050, 'loss': 0.01045864075422287, 'ce': 0.01045864075422287, 'dice': 0.0, 'elapsed_s': 2332.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 4100, 'loss': 0.01505888532847166, 'ce': 0.01505888532847166, 'dice': 0.0, 'elapsed_s': 2361.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 4150, 'loss': 0.013735081069171429, 'ce': 0.013735081069171429, 'dice': 0.0, 'elapsed_s': 2390.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 4200, 'loss': 0.012138847261667252, 'ce': 0.012138847261667252, 'dice': 0.0, 'elapsed_s': 2418.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 4250, 'loss': 0.020621031522750854, 'ce': 0.020621031522750854, 'dice': 0.0, 'elapsed_s': 2445.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 4300, 'loss': 0.012731462717056274, 'ce': 0.012731462717056274, 'dice': 0.0, 'elapsed_s': 2476.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 4350, 'loss': 0.01586206816136837, 'ce': 0.01586206816136837, 'dice': 0.0, 'elapsed_s': 2504.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 4400, 'loss': 0.01579258032143116, 'ce': 0.01579258032143116, 'dice': 0.0, 'elapsed_s': 2533.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 4450, 'loss': 0.014986949972808361, 'ce': 0.014986949972808361, 'dice': 0.0, 'elapsed_s': 2561.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 4500, 'loss': 0.010446584783494473, 'ce': 0.010446584783494473, 'dice': 0.0, 'elapsed_s': 2592.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 4550, 'loss': 0.014158867299556732, 'ce': 0.014158867299556732, 'dice': 0.0, 'elapsed_s': 2619.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 4600, 'loss': 0.012830019928514957, 'ce': 0.012830019928514957, 'dice': 0.0, 'elapsed_s': 2647.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 4650, 'loss': 0.011778668500483036, 'ce': 0.011778668500483036, 'dice': 0.0, 'elapsed_s': 2678.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 4700, 'loss': 0.010738924145698547, 'ce': 0.010738924145698547, 'dice': 0.0, 'elapsed_s': 2705.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 4750, 'loss': 0.010424479842185974, 'ce': 0.010424479842185974, 'dice': 0.0, 'elapsed_s': 2735.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 4800, 'loss': 0.009958206675946712, 'ce': 0.009958206675946712, 'dice': 0.0, 'elapsed_s': 2762.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 4850, 'loss': 0.011843406595289707, 'ce': 0.011843406595289707, 'dice': 0.0, 'elapsed_s': 2793.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 4900, 'loss': 0.016011184081435204, 'ce': 0.016011184081435204, 'dice': 0.0, 'elapsed_s': 2820.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 4950, 'loss': 0.010165391489863396, 'ce': 0.010165391489863396, 'dice': 0.0, 'elapsed_s': 2847.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 5000, 'loss': 0.010292837396264076, 'ce': 0.010292837396264076, 'dice': 0.0, 'elapsed_s': 2878.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 5000, 'checkpoint': 'iter_5000', 'no_val': True}
+{'iter': 5050, 'loss': 0.012563730590045452, 'ce': 0.012563730590045452, 'dice': 0.0, 'elapsed_s': 2906.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 5100, 'loss': 0.011565995402634144, 'ce': 0.011565995402634144, 'dice': 0.0, 'elapsed_s': 2935.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 5150, 'loss': 0.013854536227881908, 'ce': 0.013854536227881908, 'dice': 0.0, 'elapsed_s': 2963.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 5200, 'loss': 0.009528793394565582, 'ce': 0.009528793394565582, 'dice': 0.0, 'elapsed_s': 2993.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 5250, 'loss': 0.01181649137288332, 'ce': 0.01181649137288332, 'dice': 0.0, 'elapsed_s': 3021.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 5300, 'loss': 0.012433263473212719, 'ce': 0.012433263473212719, 'dice': 0.0, 'elapsed_s': 3048.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 5350, 'loss': 0.012577963061630726, 'ce': 0.012577963061630726, 'dice': 0.0, 'elapsed_s': 3079.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 5400, 'loss': 0.012998578138649464, 'ce': 0.012998578138649464, 'dice': 0.0, 'elapsed_s': 3106.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 5450, 'loss': 0.008115148171782494, 'ce': 0.008115148171782494, 'dice': 0.0, 'elapsed_s': 3136.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 5500, 'loss': 0.007557735312730074, 'ce': 0.007557735312730074, 'dice': 0.0, 'elapsed_s': 3163.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 5550, 'loss': 0.016469480469822884, 'ce': 0.016469480469822884, 'dice': 0.0, 'elapsed_s': 3194.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 5600, 'loss': 0.01322444062680006, 'ce': 0.01322444062680006, 'dice': 0.0, 'elapsed_s': 3221.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 5650, 'loss': 0.008681894280016422, 'ce': 0.008681894280016422, 'dice': 0.0, 'elapsed_s': 3249.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 5700, 'loss': 0.00912986509501934, 'ce': 0.00912986509501934, 'dice': 0.0, 'elapsed_s': 3279.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 5750, 'loss': 0.012647832743823528, 'ce': 0.012647832743823528, 'dice': 0.0, 'elapsed_s': 3307.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 5800, 'loss': 0.01355533953756094, 'ce': 0.01355533953756094, 'dice': 0.0, 'elapsed_s': 3336.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 5850, 'loss': 0.013501265086233616, 'ce': 0.013501265086233616, 'dice': 0.0, 'elapsed_s': 3364.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 5900, 'loss': 0.01808633841574192, 'ce': 0.01808633841574192, 'dice': 0.0, 'elapsed_s': 3394.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 5950, 'loss': 0.009670203551650047, 'ce': 0.009670203551650047, 'dice': 0.0, 'elapsed_s': 3422.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 6000, 'loss': 0.009236526675522327, 'ce': 0.009236526675522327, 'dice': 0.0, 'elapsed_s': 3449.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 6000, 'checkpoint': 'iter_6000', 'no_val': True}
+{'iter': 6050, 'loss': 0.012346196919679642, 'ce': 0.012346196919679642, 'dice': 0.0, 'elapsed_s': 3478.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 6100, 'loss': 0.010963093489408493, 'ce': 0.010963093489408493, 'dice': 0.0, 'elapsed_s': 3507.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 6150, 'loss': 0.012062404304742813, 'ce': 0.012062404304742813, 'dice': 0.0, 'elapsed_s': 3536.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 6200, 'loss': 0.010399471037089825, 'ce': 0.010399471037089825, 'dice': 0.0, 'elapsed_s': 3564.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 6250, 'loss': 0.009932576678693295, 'ce': 0.009932576678693295, 'dice': 0.0, 'elapsed_s': 3595.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 6300, 'loss': 0.009666910395026207, 'ce': 0.009666910395026207, 'dice': 0.0, 'elapsed_s': 3622.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 6350, 'loss': 0.010023988783359528, 'ce': 0.010023988783359528, 'dice': 0.0, 'elapsed_s': 3650.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 6400, 'loss': 0.0073755462653934956, 'ce': 0.0073755462653934956, 'dice': 0.0, 'elapsed_s': 3679.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 6450, 'loss': 0.011239856481552124, 'ce': 0.011239856481552124, 'dice': 0.0, 'elapsed_s': 3708.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 6500, 'loss': 0.007940269075334072, 'ce': 0.007940269075334072, 'dice': 0.0, 'elapsed_s': 3737.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 6550, 'loss': 0.008591905236244202, 'ce': 0.008591905236244202, 'dice': 0.0, 'elapsed_s': 3765.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 6600, 'loss': 0.009667971171438694, 'ce': 0.009667971171438694, 'dice': 0.0, 'elapsed_s': 3795.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 6650, 'loss': 0.009535891003906727, 'ce': 0.009535891003906727, 'dice': 0.0, 'elapsed_s': 3823.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 6700, 'loss': 0.008670459501445293, 'ce': 0.008670459501445293, 'dice': 0.0, 'elapsed_s': 3851.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 6750, 'loss': 0.010034782811999321, 'ce': 0.010034782811999321, 'dice': 0.0, 'elapsed_s': 3880.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 6800, 'loss': 0.01253908034414053, 'ce': 0.01253908034414053, 'dice': 0.0, 'elapsed_s': 3909.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 6850, 'loss': 0.01507411990314722, 'ce': 0.01507411990314722, 'dice': 0.0, 'elapsed_s': 3938.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 6900, 'loss': 0.013657063245773315, 'ce': 0.013657063245773315, 'dice': 0.0, 'elapsed_s': 3966.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 6950, 'loss': 0.009740892797708511, 'ce': 0.009740892797708511, 'dice': 0.0, 'elapsed_s': 3997.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 7000, 'loss': 0.010349695570766926, 'ce': 0.010349695570766926, 'dice': 0.0, 'elapsed_s': 4024.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 7000, 'checkpoint': 'iter_7000', 'no_val': True}
+{'iter': 7050, 'loss': 0.008249850012362003, 'ce': 0.008249850012362003, 'dice': 0.0, 'elapsed_s': 4052.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 7100, 'loss': 0.006399273406714201, 'ce': 0.006399273406714201, 'dice': 0.0, 'elapsed_s': 4081.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 7150, 'loss': 0.011088181287050247, 'ce': 0.011088181287050247, 'dice': 0.0, 'elapsed_s': 4110.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 7200, 'loss': 0.012016753666102886, 'ce': 0.012016753666102886, 'dice': 0.0, 'elapsed_s': 4139.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 7250, 'loss': 0.009011377580463886, 'ce': 0.009011377580463886, 'dice': 0.0, 'elapsed_s': 4166.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 7300, 'loss': 0.007691228296607733, 'ce': 0.007691228296607733, 'dice': 0.0, 'elapsed_s': 4198.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 7350, 'loss': 0.007368326652795076, 'ce': 0.007368326652795076, 'dice': 0.0, 'elapsed_s': 4225.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 7400, 'loss': 0.01073178369551897, 'ce': 0.01073178369551897, 'dice': 0.0, 'elapsed_s': 4253.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 7450, 'loss': 0.010402950458228588, 'ce': 0.010402950458228588, 'dice': 0.0, 'elapsed_s': 4282.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 7500, 'loss': 0.007319170981645584, 'ce': 0.007319170981645584, 'dice': 0.0, 'elapsed_s': 4311.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 7550, 'loss': 0.014532861299812794, 'ce': 0.014532861299812794, 'dice': 0.0, 'elapsed_s': 4341.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 7600, 'loss': 0.008268988691270351, 'ce': 0.008268988691270351, 'dice': 0.0, 'elapsed_s': 4368.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 7650, 'loss': 0.008858492597937584, 'ce': 0.008858492597937584, 'dice': 0.0, 'elapsed_s': 4395.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 7700, 'loss': 0.009902996942400932, 'ce': 0.009902996942400932, 'dice': 0.0, 'elapsed_s': 4426.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 7750, 'loss': 0.006788883823901415, 'ce': 0.006788883823901415, 'dice': 0.0, 'elapsed_s': 4453.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 7800, 'loss': 0.00928584299981594, 'ce': 0.00928584299981594, 'dice': 0.0, 'elapsed_s': 4483.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 7850, 'loss': 0.011004031635820866, 'ce': 0.011004031635820866, 'dice': 0.0, 'elapsed_s': 4512.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 7900, 'loss': 0.005597644951194525, 'ce': 0.005597644951194525, 'dice': 0.0, 'elapsed_s': 4541.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 7950, 'loss': 0.018222717568278313, 'ce': 0.018222717568278313, 'dice': 0.0, 'elapsed_s': 4568.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 8000, 'loss': 0.011913992464542389, 'ce': 0.011913992464542389, 'dice': 0.0, 'elapsed_s': 4595.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 8000, 'checkpoint': 'iter_8000', 'no_val': True}
+{'iter': 8050, 'loss': 0.011168093420565128, 'ce': 0.011168093420565128, 'dice': 0.0, 'elapsed_s': 4626.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 8100, 'loss': 0.009046176448464394, 'ce': 0.009046176448464394, 'dice': 0.0, 'elapsed_s': 4654.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 8150, 'loss': 0.01502462849020958, 'ce': 0.01502462849020958, 'dice': 0.0, 'elapsed_s': 4683.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 8200, 'loss': 0.009298472665250301, 'ce': 0.009298472665250301, 'dice': 0.0, 'elapsed_s': 4712.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 8250, 'loss': 0.008711905218660831, 'ce': 0.008711905218660831, 'dice': 0.0, 'elapsed_s': 4741.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 8300, 'loss': 0.010094703175127506, 'ce': 0.010094703175127506, 'dice': 0.0, 'elapsed_s': 4769.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 8350, 'loss': 0.005550008732825518, 'ce': 0.005550008732825518, 'dice': 0.0, 'elapsed_s': 4796.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 8400, 'loss': 0.012172096408903599, 'ce': 0.012172096408903599, 'dice': 0.0, 'elapsed_s': 4827.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 8450, 'loss': 0.009792194701731205, 'ce': 0.009792194701731205, 'dice': 0.0, 'elapsed_s': 4854.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 8500, 'loss': 0.009121254086494446, 'ce': 0.009121254086494446, 'dice': 0.0, 'elapsed_s': 4883.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 8550, 'loss': 0.01056007668375969, 'ce': 0.01056007668375969, 'dice': 0.0, 'elapsed_s': 4912.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 8600, 'loss': 0.010531251318752766, 'ce': 0.010531251318752766, 'dice': 0.0, 'elapsed_s': 4941.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 8650, 'loss': 0.012138406746089458, 'ce': 0.012138406746089458, 'dice': 0.0, 'elapsed_s': 4969.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 8700, 'loss': 0.008952983655035496, 'ce': 0.008952983655035496, 'dice': 0.0, 'elapsed_s': 4996.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 8750, 'loss': 0.014450046233832836, 'ce': 0.014450046233832836, 'dice': 0.0, 'elapsed_s': 5027.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 8800, 'loss': 0.009271933697164059, 'ce': 0.009271933697164059, 'dice': 0.0, 'elapsed_s': 5055.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 8850, 'loss': 0.01095287874341011, 'ce': 0.01095287874341011, 'dice': 0.0, 'elapsed_s': 5084.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 8900, 'loss': 0.007403928320854902, 'ce': 0.007403928320854902, 'dice': 0.0, 'elapsed_s': 5111.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 8950, 'loss': 0.011486876755952835, 'ce': 0.011486876755952835, 'dice': 0.0, 'elapsed_s': 5143.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 9000, 'loss': 0.011164131574332714, 'ce': 0.011164131574332714, 'dice': 0.0, 'elapsed_s': 5171.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 9000, 'checkpoint': 'iter_9000', 'no_val': True}
+{'iter': 9050, 'loss': 0.007081329822540283, 'ce': 0.007081329822540283, 'dice': 0.0, 'elapsed_s': 5198.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 9100, 'loss': 0.009058820083737373, 'ce': 0.009058820083737373, 'dice': 0.0, 'elapsed_s': 5229.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 9150, 'loss': 0.007265062537044287, 'ce': 0.007265062537044287, 'dice': 0.0, 'elapsed_s': 5257.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 9200, 'loss': 0.008793427608907223, 'ce': 0.008793427608907223, 'dice': 0.0, 'elapsed_s': 5286.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 9250, 'loss': 0.0081461938098073, 'ce': 0.0081461938098073, 'dice': 0.0, 'elapsed_s': 5313.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 9300, 'loss': 0.011568588204681873, 'ce': 0.011568588204681873, 'dice': 0.0, 'elapsed_s': 5344.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 9350, 'loss': 0.009298253804445267, 'ce': 0.009298253804445267, 'dice': 0.0, 'elapsed_s': 5371.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 9400, 'loss': 0.006603086832910776, 'ce': 0.006603086832910776, 'dice': 0.0, 'elapsed_s': 5398.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 9450, 'loss': 0.01004265807569027, 'ce': 0.01004265807569027, 'dice': 0.0, 'elapsed_s': 5429.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 9500, 'loss': 0.00795338861644268, 'ce': 0.00795338861644268, 'dice': 0.0, 'elapsed_s': 5457.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 9550, 'loss': 0.009944313205778599, 'ce': 0.009944313205778599, 'dice': 0.0, 'elapsed_s': 5486.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 9600, 'loss': 0.00942282285541296, 'ce': 0.00942282285541296, 'dice': 0.0, 'elapsed_s': 5514.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 9650, 'loss': 0.009446092881262302, 'ce': 0.009446092881262302, 'dice': 0.0, 'elapsed_s': 5545.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 9700, 'loss': 0.0071048191748559475, 'ce': 0.0071048191748559475, 'dice': 0.0, 'elapsed_s': 5572.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 9750, 'loss': 0.009409867227077484, 'ce': 0.009409867227077484, 'dice': 0.0, 'elapsed_s': 5600.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 9800, 'loss': 0.010415582917630672, 'ce': 0.010415582917630672, 'dice': 0.0, 'elapsed_s': 5630.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 9850, 'loss': 0.010388876311480999, 'ce': 0.010388876311480999, 'dice': 0.0, 'elapsed_s': 5658.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 9900, 'loss': 0.009412188082933426, 'ce': 0.009412188082933426, 'dice': 0.0, 'elapsed_s': 5687.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 9950, 'loss': 0.00860129576176405, 'ce': 0.00860129576176405, 'dice': 0.0, 'elapsed_s': 5715.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 10000, 'loss': 0.00855591706931591, 'ce': 0.00855591706931591, 'dice': 0.0, 'elapsed_s': 5746.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 10000, 'checkpoint': 'iter_10000', 'no_val': True}
+{'iter': 10050, 'loss': 0.00547958305105567, 'ce': 0.00547958305105567, 'dice': 0.0, 'elapsed_s': 5773.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 10100, 'loss': 0.009899558499455452, 'ce': 0.009899558499455452, 'dice': 0.0, 'elapsed_s': 5800.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 10150, 'loss': 0.010925409384071827, 'ce': 0.010925409384071827, 'dice': 0.0, 'elapsed_s': 5831.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 10200, 'loss': 0.010623781941831112, 'ce': 0.010623781941831112, 'dice': 0.0, 'elapsed_s': 5859.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 10250, 'loss': 0.010116939432919025, 'ce': 0.010116939432919025, 'dice': 0.0, 'elapsed_s': 5888.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 10300, 'loss': 0.010340848006308079, 'ce': 0.010340848006308079, 'dice': 0.0, 'elapsed_s': 5915.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 10350, 'loss': 0.007843988947570324, 'ce': 0.007843988947570324, 'dice': 0.0, 'elapsed_s': 5946.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 10400, 'loss': 0.007070101331919432, 'ce': 0.007070101331919432, 'dice': 0.0, 'elapsed_s': 5974.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 10450, 'loss': 0.008864998817443848, 'ce': 0.008864998817443848, 'dice': 0.0, 'elapsed_s': 6001.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 10500, 'loss': 0.008369709365069866, 'ce': 0.008369709365069866, 'dice': 0.0, 'elapsed_s': 6030.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 10550, 'loss': 0.007427098695188761, 'ce': 0.007427098695188761, 'dice': 0.0, 'elapsed_s': 6059.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 10600, 'loss': 0.009867805056273937, 'ce': 0.009867805056273937, 'dice': 0.0, 'elapsed_s': 6089.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 10650, 'loss': 0.008451663888990879, 'ce': 0.008451663888990879, 'dice': 0.0, 'elapsed_s': 6116.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 10700, 'loss': 0.008308645337820053, 'ce': 0.008308645337820053, 'dice': 0.0, 'elapsed_s': 6147.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 10750, 'loss': 0.007765661925077438, 'ce': 0.007765661925077438, 'dice': 0.0, 'elapsed_s': 6175.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 10800, 'loss': 0.0064590624533593655, 'ce': 0.0064590624533593655, 'dice': 0.0, 'elapsed_s': 6202.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 10850, 'loss': 0.009052533656358719, 'ce': 0.009052533656358719, 'dice': 0.0, 'elapsed_s': 6232.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 10900, 'loss': 0.008274131454527378, 'ce': 0.008274131454527378, 'dice': 0.0, 'elapsed_s': 6261.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 10950, 'loss': 0.006463201716542244, 'ce': 0.006463201716542244, 'dice': 0.0, 'elapsed_s': 6290.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 11000, 'loss': 0.008782642893493176, 'ce': 0.008782642893493176, 'dice': 0.0, 'elapsed_s': 6317.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 11000, 'checkpoint': 'iter_11000', 'no_val': True}
+{'iter': 11050, 'loss': 0.008923121728003025, 'ce': 0.008923121728003025, 'dice': 0.0, 'elapsed_s': 6348.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 11100, 'loss': 0.0073622968047857285, 'ce': 0.0073622968047857285, 'dice': 0.0, 'elapsed_s': 6375.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 11150, 'loss': 0.010211022570729256, 'ce': 0.010211022570729256, 'dice': 0.0, 'elapsed_s': 6403.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 11200, 'loss': 0.008668088354170322, 'ce': 0.008668088354170322, 'dice': 0.0, 'elapsed_s': 6432.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 11250, 'loss': 0.009152845479547977, 'ce': 0.009152845479547977, 'dice': 0.0, 'elapsed_s': 6461.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 11300, 'loss': 0.008787457831203938, 'ce': 0.008787457831203938, 'dice': 0.0, 'elapsed_s': 6491.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 11350, 'loss': 0.011387698352336884, 'ce': 0.011387698352336884, 'dice': 0.0, 'elapsed_s': 6518.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 11400, 'loss': 0.0081121064722538, 'ce': 0.0081121064722538, 'dice': 0.0, 'elapsed_s': 6549.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 11450, 'loss': 0.005756962578743696, 'ce': 0.005756962578743696, 'dice': 0.0, 'elapsed_s': 6576.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 11500, 'loss': 0.009905600920319557, 'ce': 0.009905600920319557, 'dice': 0.0, 'elapsed_s': 6604.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 11550, 'loss': 0.006359437480568886, 'ce': 0.006359437480568886, 'dice': 0.0, 'elapsed_s': 6633.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 11600, 'loss': 0.007633726578205824, 'ce': 0.007633726578205824, 'dice': 0.0, 'elapsed_s': 6662.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 11650, 'loss': 0.005998969078063965, 'ce': 0.005998969078063965, 'dice': 0.0, 'elapsed_s': 6691.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 11700, 'loss': 0.005676578264683485, 'ce': 0.005676578264683485, 'dice': 0.0, 'elapsed_s': 6719.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 11750, 'loss': 0.005631322041153908, 'ce': 0.005631322041153908, 'dice': 0.0, 'elapsed_s': 6750.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 11800, 'loss': 0.010217385366559029, 'ce': 0.010217385366559029, 'dice': 0.0, 'elapsed_s': 6777.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 11850, 'loss': 0.006940966937690973, 'ce': 0.006940966937690973, 'dice': 0.0, 'elapsed_s': 6805.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 11900, 'loss': 0.005142001435160637, 'ce': 0.005142001435160637, 'dice': 0.0, 'elapsed_s': 6835.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 11950, 'loss': 0.006032037083059549, 'ce': 0.006032037083059549, 'dice': 0.0, 'elapsed_s': 6864.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 12000, 'loss': 0.009307318367064, 'ce': 0.009307318367064, 'dice': 0.0, 'elapsed_s': 6893.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 12000, 'checkpoint': 'iter_12000', 'no_val': True}
+{'iter': 12050, 'loss': 0.007269272580742836, 'ce': 0.007269272580742836, 'dice': 0.0, 'elapsed_s': 6921.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 12100, 'loss': 0.006572334095835686, 'ce': 0.006572334095835686, 'dice': 0.0, 'elapsed_s': 6948.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 12150, 'loss': 0.008570769801735878, 'ce': 0.008570769801735878, 'dice': 0.0, 'elapsed_s': 6979.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 12200, 'loss': 0.006952039431780577, 'ce': 0.006952039431780577, 'dice': 0.0, 'elapsed_s': 7007.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 12250, 'loss': 0.010245916433632374, 'ce': 0.010245916433632374, 'dice': 0.0, 'elapsed_s': 7036.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 12300, 'loss': 0.007468700874596834, 'ce': 0.007468700874596834, 'dice': 0.0, 'elapsed_s': 7065.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 12350, 'loss': 0.006208342034369707, 'ce': 0.006208342034369707, 'dice': 0.0, 'elapsed_s': 7095.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 12400, 'loss': 0.006438710261136293, 'ce': 0.006438710261136293, 'dice': 0.0, 'elapsed_s': 7122.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 12450, 'loss': 0.00694354297593236, 'ce': 0.00694354297593236, 'dice': 0.0, 'elapsed_s': 7150.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 12500, 'loss': 0.009692590683698654, 'ce': 0.009692590683698654, 'dice': 0.0, 'elapsed_s': 7181.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 12550, 'loss': 0.007502380758523941, 'ce': 0.007502380758523941, 'dice': 0.0, 'elapsed_s': 7208.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 12600, 'loss': 0.01018101442605257, 'ce': 0.01018101442605257, 'dice': 0.0, 'elapsed_s': 7237.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 12650, 'loss': 0.007107292767614126, 'ce': 0.007107292767614126, 'dice': 0.0, 'elapsed_s': 7266.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 12700, 'loss': 0.011838124133646488, 'ce': 0.011838124133646488, 'dice': 0.0, 'elapsed_s': 7296.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 12750, 'loss': 0.014562509022653103, 'ce': 0.014562509022653103, 'dice': 0.0, 'elapsed_s': 7323.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 12800, 'loss': 0.01296296063810587, 'ce': 0.01296296063810587, 'dice': 0.0, 'elapsed_s': 7351.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 12850, 'loss': 0.00853925384581089, 'ce': 0.00853925384581089, 'dice': 0.0, 'elapsed_s': 7381.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 12900, 'loss': 0.008590991608798504, 'ce': 0.008590991608798504, 'dice': 0.0, 'elapsed_s': 7409.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 12950, 'loss': 0.007821210660040379, 'ce': 0.007821210660040379, 'dice': 0.0, 'elapsed_s': 7438.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 13000, 'loss': 0.011528356932103634, 'ce': 0.011528356932103634, 'dice': 0.0, 'elapsed_s': 7467.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 13000, 'checkpoint': 'iter_13000', 'no_val': True}
+{'iter': 13050, 'loss': 0.005611407104879618, 'ce': 0.005611407104879618, 'dice': 0.0, 'elapsed_s': 7497.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 13100, 'loss': 0.010930965654551983, 'ce': 0.010930965654551983, 'dice': 0.0, 'elapsed_s': 7524.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 13150, 'loss': 0.006933473516255617, 'ce': 0.006933473516255617, 'dice': 0.0, 'elapsed_s': 7551.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 13200, 'loss': 0.0072487429715693, 'ce': 0.0072487429715693, 'dice': 0.0, 'elapsed_s': 7582.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 13250, 'loss': 0.0064567681401968, 'ce': 0.0064567681401968, 'dice': 0.0, 'elapsed_s': 7610.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 13300, 'loss': 0.006367623805999756, 'ce': 0.006367623805999756, 'dice': 0.0, 'elapsed_s': 7639.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 13350, 'loss': 0.0056972019374370575, 'ce': 0.0056972019374370575, 'dice': 0.0, 'elapsed_s': 7666.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 13400, 'loss': 0.00816504005342722, 'ce': 0.00816504005342722, 'dice': 0.0, 'elapsed_s': 7697.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 13450, 'loss': 0.009726345539093018, 'ce': 0.009726345539093018, 'dice': 0.0, 'elapsed_s': 7725.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 13500, 'loss': 0.006362924352288246, 'ce': 0.006362924352288246, 'dice': 0.0, 'elapsed_s': 7752.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 13550, 'loss': 0.0074513256549835205, 'ce': 0.0074513256549835205, 'dice': 0.0, 'elapsed_s': 7783.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 13600, 'loss': 0.005343589931726456, 'ce': 0.005343589931726456, 'dice': 0.0, 'elapsed_s': 7811.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 13650, 'loss': 0.008807889185845852, 'ce': 0.008807889185845852, 'dice': 0.0, 'elapsed_s': 7840.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 13700, 'loss': 0.00835507083684206, 'ce': 0.00835507083684206, 'dice': 0.0, 'elapsed_s': 7868.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 13750, 'loss': 0.0068257711827754974, 'ce': 0.0068257711827754974, 'dice': 0.0, 'elapsed_s': 7899.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 13800, 'loss': 0.008847135119140148, 'ce': 0.008847135119140148, 'dice': 0.0, 'elapsed_s': 7926.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 13850, 'loss': 0.007196575403213501, 'ce': 0.007196575403213501, 'dice': 0.0, 'elapsed_s': 7954.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 13900, 'loss': 0.005999196320772171, 'ce': 0.005999196320772171, 'dice': 0.0, 'elapsed_s': 7985.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 13950, 'loss': 0.0064988769590854645, 'ce': 0.0064988769590854645, 'dice': 0.0, 'elapsed_s': 8012.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 14000, 'loss': 0.008335827849805355, 'ce': 0.008335827849805355, 'dice': 0.0, 'elapsed_s': 8041.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 14000, 'checkpoint': 'iter_14000', 'no_val': True}
+{'iter': 14050, 'loss': 0.006489055696874857, 'ce': 0.006489055696874857, 'dice': 0.0, 'elapsed_s': 8069.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 14100, 'loss': 0.008637635037302971, 'ce': 0.008637635037302971, 'dice': 0.0, 'elapsed_s': 8100.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 14150, 'loss': 0.006299490109086037, 'ce': 0.006299490109086037, 'dice': 0.0, 'elapsed_s': 8127.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 14200, 'loss': 0.008121130056679249, 'ce': 0.008121130056679249, 'dice': 0.0, 'elapsed_s': 8155.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 14250, 'loss': 0.0081701735034585, 'ce': 0.0081701735034585, 'dice': 0.0, 'elapsed_s': 8185.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 14300, 'loss': 0.00847941916435957, 'ce': 0.00847941916435957, 'dice': 0.0, 'elapsed_s': 8213.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 14350, 'loss': 0.010146529413759708, 'ce': 0.010146529413759708, 'dice': 0.0, 'elapsed_s': 8242.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 14400, 'loss': 0.007786981295794249, 'ce': 0.007786981295794249, 'dice': 0.0, 'elapsed_s': 8270.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 14450, 'loss': 0.007440956309437752, 'ce': 0.007440956309437752, 'dice': 0.0, 'elapsed_s': 8301.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 14500, 'loss': 0.012008976191282272, 'ce': 0.012008976191282272, 'dice': 0.0, 'elapsed_s': 8328.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 14550, 'loss': 0.0031118907500058413, 'ce': 0.0031118907500058413, 'dice': 0.0, 'elapsed_s': 8356.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 14600, 'loss': 0.0066076344810426235, 'ce': 0.0066076344810426235, 'dice': 0.0, 'elapsed_s': 8386.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 14650, 'loss': 0.00857600662857294, 'ce': 0.00857600662857294, 'dice': 0.0, 'elapsed_s': 8414.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 14700, 'loss': 0.008788886480033398, 'ce': 0.008788886480033398, 'dice': 0.0, 'elapsed_s': 8443.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 14750, 'loss': 0.007664889097213745, 'ce': 0.007664889097213745, 'dice': 0.0, 'elapsed_s': 8471.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 14800, 'loss': 0.006790058687329292, 'ce': 0.006790058687329292, 'dice': 0.0, 'elapsed_s': 8502.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 14850, 'loss': 0.007826527580618858, 'ce': 0.007826527580618858, 'dice': 0.0, 'elapsed_s': 8529.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 14900, 'loss': 0.008338731713593006, 'ce': 0.008338731713593006, 'dice': 0.0, 'elapsed_s': 8556.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 14950, 'loss': 0.007087893784046173, 'ce': 0.007087893784046173, 'dice': 0.0, 'elapsed_s': 8586.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 15000, 'loss': 0.0076544820331037045, 'ce': 0.0076544820331037045, 'dice': 0.0, 'elapsed_s': 8615.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 15000, 'checkpoint': 'iter_15000', 'no_val': True}
+{'iter': 15050, 'loss': 0.005453312303870916, 'ce': 0.005453312303870916, 'dice': 0.0, 'elapsed_s': 8644.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 15100, 'loss': 0.00784381851553917, 'ce': 0.00784381851553917, 'dice': 0.0, 'elapsed_s': 8671.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 15150, 'loss': 0.007904639467597008, 'ce': 0.007904639467597008, 'dice': 0.0, 'elapsed_s': 8702.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 15200, 'loss': 0.008030817843973637, 'ce': 0.008030817843973637, 'dice': 0.0, 'elapsed_s': 8730.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 15250, 'loss': 0.005714963655918837, 'ce': 0.005714963655918837, 'dice': 0.0, 'elapsed_s': 8757.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 15300, 'loss': 0.006421474739909172, 'ce': 0.006421474739909172, 'dice': 0.0, 'elapsed_s': 8787.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 15350, 'loss': 0.007571607828140259, 'ce': 0.007571607828140259, 'dice': 0.0, 'elapsed_s': 8816.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 15400, 'loss': 0.0062614548951387405, 'ce': 0.0062614548951387405, 'dice': 0.0, 'elapsed_s': 8845.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 15450, 'loss': 0.0067430282942950726, 'ce': 0.0067430282942950726, 'dice': 0.0, 'elapsed_s': 8873.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 15500, 'loss': 0.0065169730223715305, 'ce': 0.0065169730223715305, 'dice': 0.0, 'elapsed_s': 8904.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 15550, 'loss': 0.008073742501437664, 'ce': 0.008073742501437664, 'dice': 0.0, 'elapsed_s': 8931.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 15600, 'loss': 0.010221588425338268, 'ce': 0.010221588425338268, 'dice': 0.0, 'elapsed_s': 8959.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 15650, 'loss': 0.0068174097687006, 'ce': 0.0068174097687006, 'dice': 0.0, 'elapsed_s': 8988.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 15700, 'loss': 0.008201982825994492, 'ce': 0.008201982825994492, 'dice': 0.0, 'elapsed_s': 9017.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 15750, 'loss': 0.00781958643347025, 'ce': 0.00781958643347025, 'dice': 0.0, 'elapsed_s': 9046.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 15800, 'loss': 0.007029678672552109, 'ce': 0.007029678672552109, 'dice': 0.0, 'elapsed_s': 9073.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 15850, 'loss': 0.006855694577097893, 'ce': 0.006855694577097893, 'dice': 0.0, 'elapsed_s': 9104.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 15900, 'loss': 0.006722290068864822, 'ce': 0.006722290068864822, 'dice': 0.0, 'elapsed_s': 9132.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 15950, 'loss': 0.005518570076674223, 'ce': 0.005518570076674223, 'dice': 0.0, 'elapsed_s': 9159.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 16000, 'loss': 0.008002315647900105, 'ce': 0.008002315647900105, 'dice': 0.0, 'elapsed_s': 9188.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 16000, 'checkpoint': 'iter_16000', 'no_val': True}
+{'iter': 16050, 'loss': 0.006823323201388121, 'ce': 0.006823323201388121, 'dice': 0.0, 'elapsed_s': 9217.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 16100, 'loss': 0.006691478658467531, 'ce': 0.006691478658467531, 'dice': 0.0, 'elapsed_s': 9247.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 16150, 'loss': 0.005928466096520424, 'ce': 0.005928466096520424, 'dice': 0.0, 'elapsed_s': 9274.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 16200, 'loss': 0.008465653285384178, 'ce': 0.008465653285384178, 'dice': 0.0, 'elapsed_s': 9305.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 16250, 'loss': 0.006809642072767019, 'ce': 0.006809642072767019, 'dice': 0.0, 'elapsed_s': 9332.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 16300, 'loss': 0.0059471516869962215, 'ce': 0.0059471516869962215, 'dice': 0.0, 'elapsed_s': 9360.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 16350, 'loss': 0.006976834032684565, 'ce': 0.006976834032684565, 'dice': 0.0, 'elapsed_s': 9389.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 16400, 'loss': 0.0061146654188632965, 'ce': 0.0061146654188632965, 'dice': 0.0, 'elapsed_s': 9418.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 16450, 'loss': 0.006128062028437853, 'ce': 0.006128062028437853, 'dice': 0.0, 'elapsed_s': 9447.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 16500, 'loss': 0.0066819568164646626, 'ce': 0.0066819568164646626, 'dice': 0.0, 'elapsed_s': 9475.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 16550, 'loss': 0.006950002629309893, 'ce': 0.006950002629309893, 'dice': 0.0, 'elapsed_s': 9502.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 16600, 'loss': 0.005443945061415434, 'ce': 0.005443945061415434, 'dice': 0.0, 'elapsed_s': 9533.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 16650, 'loss': 0.007699205074459314, 'ce': 0.007699205074459314, 'dice': 0.0, 'elapsed_s': 9561.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 16700, 'loss': 0.006703291088342667, 'ce': 0.006703291088342667, 'dice': 0.0, 'elapsed_s': 9591.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 16750, 'loss': 0.004831911064684391, 'ce': 0.004831911064684391, 'dice': 0.0, 'elapsed_s': 9619.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 16800, 'loss': 0.007728781551122665, 'ce': 0.007728781551122665, 'dice': 0.0, 'elapsed_s': 9649.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 16850, 'loss': 0.007833964191377163, 'ce': 0.007833964191377163, 'dice': 0.0, 'elapsed_s': 9676.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 16900, 'loss': 0.004661730024963617, 'ce': 0.004661730024963617, 'dice': 0.0, 'elapsed_s': 9704.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 16950, 'loss': 0.005741773173213005, 'ce': 0.005741773173213005, 'dice': 0.0, 'elapsed_s': 9735.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 17000, 'loss': 0.006298657041043043, 'ce': 0.006298657041043043, 'dice': 0.0, 'elapsed_s': 9762.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 17000, 'checkpoint': 'iter_17000', 'no_val': True}
+{'iter': 17050, 'loss': 0.006659184116870165, 'ce': 0.006659184116870165, 'dice': 0.0, 'elapsed_s': 9791.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 17100, 'loss': 0.007939301431179047, 'ce': 0.007939301431179047, 'dice': 0.0, 'elapsed_s': 9820.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 17150, 'loss': 0.005295459646731615, 'ce': 0.005295459646731615, 'dice': 0.0, 'elapsed_s': 9850.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 17200, 'loss': 0.0051874201744794846, 'ce': 0.0051874201744794846, 'dice': 0.0, 'elapsed_s': 9877.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 17250, 'loss': 0.009387600235641003, 'ce': 0.009387600235641003, 'dice': 0.0, 'elapsed_s': 9904.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 17300, 'loss': 0.007829765789210796, 'ce': 0.007829765789210796, 'dice': 0.0, 'elapsed_s': 9935.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 17350, 'loss': 0.0066117276437580585, 'ce': 0.0066117276437580585, 'dice': 0.0, 'elapsed_s': 9962.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 17400, 'loss': 0.005954356864094734, 'ce': 0.005954356864094734, 'dice': 0.0, 'elapsed_s': 9992.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 17450, 'loss': 0.00698012625798583, 'ce': 0.00698012625798583, 'dice': 0.0, 'elapsed_s': 10021.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 17500, 'loss': 0.005937789101153612, 'ce': 0.005937789101153612, 'dice': 0.0, 'elapsed_s': 10051.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 17550, 'loss': 0.006031474098563194, 'ce': 0.006031474098563194, 'dice': 0.0, 'elapsed_s': 10078.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 17600, 'loss': 0.008694477379322052, 'ce': 0.008694477379322052, 'dice': 0.0, 'elapsed_s': 10105.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 17650, 'loss': 0.004381485749036074, 'ce': 0.004381485749036074, 'dice': 0.0, 'elapsed_s': 10136.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 17700, 'loss': 0.0075572035275399685, 'ce': 0.0075572035275399685, 'dice': 0.0, 'elapsed_s': 10164.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 17750, 'loss': 0.005836090538650751, 'ce': 0.005836090538650751, 'dice': 0.0, 'elapsed_s': 10193.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 17800, 'loss': 0.005816240329295397, 'ce': 0.005816240329295397, 'dice': 0.0, 'elapsed_s': 10220.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 17850, 'loss': 0.007435821462422609, 'ce': 0.007435821462422609, 'dice': 0.0, 'elapsed_s': 10251.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 17900, 'loss': 0.005478568375110626, 'ce': 0.005478568375110626, 'dice': 0.0, 'elapsed_s': 10279.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 17950, 'loss': 0.0052000838331878185, 'ce': 0.0052000838331878185, 'dice': 0.0, 'elapsed_s': 10306.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 18000, 'loss': 0.008249791339039803, 'ce': 0.008249791339039803, 'dice': 0.0, 'elapsed_s': 10337.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 18000, 'checkpoint': 'iter_18000', 'no_val': True}
+{'iter': 18050, 'loss': 0.00702322693541646, 'ce': 0.00702322693541646, 'dice': 0.0, 'elapsed_s': 10364.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 18100, 'loss': 0.009008733555674553, 'ce': 0.009008733555674553, 'dice': 0.0, 'elapsed_s': 10394.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 18150, 'loss': 0.005498663987964392, 'ce': 0.005498663987964392, 'dice': 0.0, 'elapsed_s': 10421.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 18200, 'loss': 0.008090885356068611, 'ce': 0.008090885356068611, 'dice': 0.0, 'elapsed_s': 10452.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 18250, 'loss': 0.004622309934347868, 'ce': 0.004622309934347868, 'dice': 0.0, 'elapsed_s': 10479.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 18300, 'loss': 0.0071751768700778484, 'ce': 0.0071751768700778484, 'dice': 0.0, 'elapsed_s': 10507.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 18350, 'loss': 0.006277196109294891, 'ce': 0.006277196109294891, 'dice': 0.0, 'elapsed_s': 10537.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 18400, 'loss': 0.008900774642825127, 'ce': 0.008900774642825127, 'dice': 0.0, 'elapsed_s': 10565.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 18450, 'loss': 0.004427497740834951, 'ce': 0.004427497740834951, 'dice': 0.0, 'elapsed_s': 10595.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 18500, 'loss': 0.007310157176107168, 'ce': 0.007310157176107168, 'dice': 0.0, 'elapsed_s': 10622.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 18550, 'loss': 0.0034106785897165537, 'ce': 0.0034106785897165537, 'dice': 0.0, 'elapsed_s': 10653.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 18600, 'loss': 0.00727276923134923, 'ce': 0.00727276923134923, 'dice': 0.0, 'elapsed_s': 10680.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 18650, 'loss': 0.005566356237977743, 'ce': 0.005566356237977743, 'dice': 0.0, 'elapsed_s': 10708.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 18700, 'loss': 0.007643000688403845, 'ce': 0.007643000688403845, 'dice': 0.0, 'elapsed_s': 10739.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 18750, 'loss': 0.006267373915761709, 'ce': 0.006267373915761709, 'dice': 0.0, 'elapsed_s': 10767.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 18800, 'loss': 0.006464595440775156, 'ce': 0.006464595440775156, 'dice': 0.0, 'elapsed_s': 10796.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 18850, 'loss': 0.007239284459501505, 'ce': 0.007239284459501505, 'dice': 0.0, 'elapsed_s': 10824.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 18900, 'loss': 0.0055873510427773, 'ce': 0.0055873510427773, 'dice': 0.0, 'elapsed_s': 10855.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 18950, 'loss': 0.006957228761166334, 'ce': 0.006957228761166334, 'dice': 0.0, 'elapsed_s': 10883.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 19000, 'loss': 0.008473344147205353, 'ce': 0.008473344147205353, 'dice': 0.0, 'elapsed_s': 10910.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 19000, 'checkpoint': 'iter_19000', 'no_val': True}
+{'iter': 19050, 'loss': 0.006800616160035133, 'ce': 0.006800616160035133, 'dice': 0.0, 'elapsed_s': 10941.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 19100, 'loss': 0.004992561414837837, 'ce': 0.004992561414837837, 'dice': 0.0, 'elapsed_s': 10968.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 19150, 'loss': 0.0047611393965780735, 'ce': 0.0047611393965780735, 'dice': 0.0, 'elapsed_s': 10997.7, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 19200, 'loss': 0.00817511510103941, 'ce': 0.00817511510103941, 'dice': 0.0, 'elapsed_s': 11025.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 19250, 'loss': 0.009420070797204971, 'ce': 0.009420070797204971, 'dice': 0.0, 'elapsed_s': 11055.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 19300, 'loss': 0.0065934918820858, 'ce': 0.0065934918820858, 'dice': 0.0, 'elapsed_s': 11083.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 19350, 'loss': 0.006118279416114092, 'ce': 0.006118279416114092, 'dice': 0.0, 'elapsed_s': 11110.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 19400, 'loss': 0.006151318084448576, 'ce': 0.006151318084448576, 'dice': 0.0, 'elapsed_s': 11139.6, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 19450, 'loss': 0.004537221044301987, 'ce': 0.004537221044301987, 'dice': 0.0, 'elapsed_s': 11169.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 19500, 'loss': 0.0062656220979988575, 'ce': 0.0062656220979988575, 'dice': 0.0, 'elapsed_s': 11198.3, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 19550, 'loss': 0.006485197693109512, 'ce': 0.006485197693109512, 'dice': 0.0, 'elapsed_s': 11226.0, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 19600, 'loss': 0.005045389290899038, 'ce': 0.005045389290899038, 'dice': 0.0, 'elapsed_s': 11256.9, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 19650, 'loss': 0.005665631499141455, 'ce': 0.005665631499141455, 'dice': 0.0, 'elapsed_s': 11284.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 19700, 'loss': 0.006215587258338928, 'ce': 0.006215587258338928, 'dice': 0.0, 'elapsed_s': 11312.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 19750, 'loss': 0.00501237204298377, 'ce': 0.00501237204298377, 'dice': 0.0, 'elapsed_s': 11341.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 19800, 'loss': 0.004648019094020128, 'ce': 0.004648019094020128, 'dice': 0.0, 'elapsed_s': 11370.2, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 19850, 'loss': 0.006255607586354017, 'ce': 0.006255607586354017, 'dice': 0.0, 'elapsed_s': 11399.8, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 19900, 'loss': 0.0072248843498528, 'ce': 0.0072248843498528, 'dice': 0.0, 'elapsed_s': 11427.4, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 19950, 'loss': 0.004844880197197199, 'ce': 0.004844880197197199, 'dice': 0.0, 'elapsed_s': 11458.5, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 20000, 'loss': 0.006215743720531464, 'ce': 0.006215743720531464, 'dice': 0.0, 'elapsed_s': 11486.1, 'mem_mb': 18390.3, 'rank': 0}
+{'iter': 20000, 'checkpoint': 'last', 'no_val': True}
+DONE {'exp': 'S_ROW', 'run_name': 'train_S_ROW_20k_core_s43_b24', 'iters': 20000, 'target_iters': 20000, 'best_mIoU_scene5': None, 'last_mIoU_scene5': None, 'per_class_IoU_best': None, 'per_class_IoU_last': None, 'iou_rock': None, 'iou_crater': None, 'peak_mem_mb': 18390.3, 'wall_sec': 11486.7, 'world_size': 2, 'flags': {'rcs': False, 'mosaic': False, 'cc_paste': False, 'acw': False, 'crater_boost': False, 'eps': False, 'multi_scale': False, 'photometric': False, 'ema': False, 'row_attn': True, 'blv': False, 'dice': False, 'clean_family': True, 'shadow_aug': False, 'abl': False, 'invform_fallback': False, 'fade': False, 'tta': False, 'segfix': False, 't_b1_tta': False, 'hrda': False, 'eval_only': False}, 'config': {'recipe': 'S_ROW', 'iters': 20000, 'batch_per_gpu': 24, 'crop': 512, 'lr': 6e-05, 'seed': 43, 'workers': 6, 'amp': 'bf16', 'tta_final': False, 'blv_sigma': 0.5, 'sampling': 'uniform', 'train_scenes': [1, 2, 4, 6, 8, 9], 'val_scene': None, 'no_val': True, 'designated_checkpoint': 'last.pth', 'flags': {'rcs': False, 'mosaic': False, 'cc_paste': False, 'acw': False, 'crater_boost': False, 'eps': False, 'multi_scale': False, 'photometric': False, 'ema': False, 'row_attn': True, 'blv': False, 'dice': False, 'clean_family': True, 'shadow_aug': False, 'abl': False, 'invform_fallback': False, 'fade': False, 'tta': False, 'segfix': False, 't_b1_tta': False, 'hrda': False, 'eval_only': False}, 'data_root': '/mnt/data/LuSNAR_Seg/official_split_compare/data', 'train_subdir': 'train', 'pretrain': '/mnt/data/LuSNAR_Seg/pretrained/mit_b2_20220624-66e8bf70.pth'}, 'dry_run': False, 'error': None, 'note': 'no validation loop; Moon_3/5/7 are not read during training'}

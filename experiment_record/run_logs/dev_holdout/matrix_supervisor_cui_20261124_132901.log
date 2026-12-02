@@ -1,0 +1,31 @@
+[matrix-cui 2026-11-24 13:29:01] matrix-cui v4 start arms=[V_B1C M_ROW] seeds=[43 44] batch=24 workers=12 night-window=22-08
+[matrix-cui 2026-11-24 13:29:01] arm=V_B1C seed=43 BEGIN (batch=24 workers=12)
+[matrix-cui 2026-11-24 13:29:01] ram_guard PASS: available=54576MiB, PSI=0%, no compile/train/GPU conflicts
+[matrix-cui 2026-11-24 13:29:01] arm=V_B1C seed=43 round: from_iter=0 end=2000
+[matrix-cui 2026-11-24 14:04:33] arm=V_B1C seed=43 round ok reached=2000 duration=2132s
+[matrix-cui 2026-11-24 14:04:33] ram_guard PASS: available=54156MiB, PSI=0%, no compile/train/GPU conflicts
+[matrix-cui 2026-11-24 14:04:33] arm=V_B1C seed=43 round: from_iter=2000 end=4000
+[matrix-cui 2026-11-24 14:32:08] arm=V_B1C seed=43 round ok reached=4000 duration=1655s
+[matrix-cui 2026-11-24 14:32:08] ram_guard PASS: available=53550MiB, PSI=0%, no compile/train/GPU conflicts
+[matrix-cui 2026-11-24 14:32:08] arm=V_B1C seed=43 round: from_iter=4000 end=6000
+[matrix-cui 2026-11-24 14:59:56] arm=V_B1C seed=43 round ok reached=6000 duration=1668s
+[matrix-cui 2026-11-24 14:59:56] ram_guard PASS: available=53130MiB, PSI=0%, no compile/train/GPU conflicts
+[matrix-cui 2026-11-24 14:59:56] arm=V_B1C seed=43 round: from_iter=6000 end=8000
+[matrix-cui 2026-11-24 15:27:49] arm=V_B1C seed=43 round ok reached=8000 duration=1673s
+[matrix-cui 2026-11-24 15:27:49] ram_guard PASS: available=53135MiB, PSI=0%, no compile/train/GPU conflicts
+[matrix-cui 2026-11-24 15:27:49] arm=V_B1C seed=43 round: from_iter=8000 end=10000
+[matrix-cui 2026-11-24 15:55:54] arm=V_B1C seed=43 round ok reached=10000 duration=1685s
+[matrix-cui 2026-11-24 15:55:54] ram_guard PASS: available=53419MiB, PSI=0%, no compile/train/GPU conflicts
+[matrix-cui 2026-11-24 15:55:54] arm=V_B1C seed=43 round: from_iter=10000 end=12000
+[matrix-cui 2026-11-24 16:24:28] arm=V_B1C seed=43 round ok reached=12000 duration=1714s
+[matrix-cui 2026-11-24 16:24:28] ram_guard PASS: available=52147MiB, PSI=0%, no compile/train/GPU conflicts
+[matrix-cui 2026-11-24 16:24:28] arm=V_B1C seed=43 round: from_iter=12000 end=14000
+[matrix-cui 2026-11-24 16:53:14] arm=V_B1C seed=43 round ok reached=14000 duration=1726s
+[matrix-cui 2026-11-24 16:53:14] ram_guard PASS: available=51611MiB, PSI=0%, no compile/train/GPU conflicts
+[matrix-cui 2026-11-24 16:53:14] arm=V_B1C seed=43 round: from_iter=14000 end=16000
+[matrix-cui 2026-11-24 17:21:39] arm=V_B1C seed=43 round ok reached=16000 duration=1705s
+[matrix-cui 2026-11-24 17:21:39] ram_guard PASS: available=51047MiB, PSI=0%, no compile/train/GPU conflicts
+[matrix-cui 2026-11-24 17:21:39] arm=V_B1C seed=43 round: from_iter=16000 end=18000
+[matrix-cui 2026-11-24 17:52:16] arm=V_B1C seed=43 round ok reached=18000 duration=1837s
+[matrix-cui 2026-11-24 17:52:16] ram_guard PASS: available=49782MiB, PSI=0%, no compile/train/GPU conflicts
+[matrix-cui 2026-11-24 17:52:16] arm=V_B1C seed=43 round: from_iter=18000 end=20000

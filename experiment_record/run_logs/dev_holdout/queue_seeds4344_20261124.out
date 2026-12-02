@@ -1,0 +1,3 @@
+[matrix-cui 2026-11-24 11:08:41] matrix-cui v4 start arms=[V_B1C M_ROW] seeds=[43 44] batch=24 workers=12 night-window=22-08
+[matrix-cui 2026-11-24 11:08:41] arm=V_B1C seed=43 BEGIN (batch=24 workers=12)
+[matrix-cui 2026-11-24 11:08:41] ram_guard WAIT: GPU occupied by another compute job - waiting, no timeout

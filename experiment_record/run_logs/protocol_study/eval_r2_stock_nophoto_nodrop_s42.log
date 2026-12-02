@@ -1,0 +1,248 @@
+{'phase': 'start', 'n': 4455, 'gpus': 2}
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmseg/models/builder.py:36: UserWarning: ``build_loss`` would be deprecated soon, please use ``mmseg.registry.MODELS.build()`` 
+  warnings.warn('``build_loss`` would be deprecated soon, please use '
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmseg/models/losses/cross_entropy_loss.py:250: UserWarning: Default ``avg_non_ignore`` is False, if you would like to ignore the certain label and average loss over non-ignore labels, which is the same with PyTorch official cross_entropy, set ``avg_non_ignore=True``.
+  warnings.warn(
+Loads checkpoint by local backend from path: /mnt/data/LuSNAR_Seg/official_split_compare/protocol_study/work_dirs/r2_stock_nophoto_nodrop_s42/iter_20000.pth
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmseg/models/builder.py:36: UserWarning: ``build_loss`` would be deprecated soon, please use ``mmseg.registry.MODELS.build()`` 
+  warnings.warn('``build_loss`` would be deprecated soon, please use '
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/mmseg/models/losses/cross_entropy_loss.py:250: UserWarning: Default ``avg_non_ignore`` is False, if you would like to ignore the certain label and average loss over non-ignore labels, which is the same with PyTorch official cross_entropy, set ``avg_non_ignore=True``.
+  warnings.warn(
+Loads checkpoint by local backend from path: /mnt/data/LuSNAR_Seg/official_split_compare/protocol_study/work_dirs/r2_stock_nophoto_nodrop_s42/iter_20000.pth
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+/home/cui/miniconda3/envs/lusnar_stock/lib/python3.10/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+[gpu0] 20/2228 elapsed=7s eta=766s
+[gpu1] 20/2227 elapsed=6s eta=681s
+[gpu1] 40/2227 elapsed=12s eta=661s
+[gpu0] 40/2228 elapsed=13s eta=706s
+[gpu0] 60/2228 elapsed=19s eta=684s
+[gpu1] 60/2227 elapsed=18s eta=654s
+[gpu0] 80/2228 elapsed=25s eta=668s
+[gpu1] 80/2227 elapsed=24s eta=646s
+[gpu0] 100/2228 elapsed=31s eta=654s
+[gpu1] 100/2227 elapsed=30s eta=637s
+[gpu1] 120/2227 elapsed=36s eta=630s
+[gpu0] 120/2228 elapsed=37s eta=645s
+[gpu1] 140/2227 elapsed=42s eta=622s
+[gpu0] 140/2228 elapsed=43s eta=635s
+[gpu1] 160/2227 elapsed=48s eta=616s
+[gpu0] 160/2228 elapsed=49s eta=627s
+[gpu1] 180/2227 elapsed=54s eta=611s
+[gpu0] 180/2228 elapsed=55s eta=620s
+[gpu1] 200/2227 elapsed=60s eta=605s
+[gpu0] 200/2228 elapsed=61s eta=614s
+[gpu1] 220/2227 elapsed=66s eta=599s
+[gpu0] 220/2228 elapsed=67s eta=607s
+[gpu1] 240/2227 elapsed=72s eta=594s
+[gpu0] 240/2228 elapsed=73s eta=601s
+[gpu0] 260/2228 elapsed=78s eta=594s
+[gpu1] 260/2227 elapsed=78s eta=587s
+[gpu0] 280/2228 elapsed=84s eta=587s
+[gpu1] 280/2227 elapsed=84s eta=581s
+[gpu1] 300/2227 elapsed=90s eta=576s
+[gpu0] 300/2228 elapsed=90s eta=581s
+[gpu1] 320/2227 elapsed=96s eta=570s
+[gpu0] 320/2228 elapsed=96s eta=575s
+[gpu1] 340/2227 elapsed=102s eta=564s
+[gpu0] 340/2228 elapsed=102s eta=569s
+[gpu1] 360/2227 elapsed=108s eta=558s
+[gpu0] 360/2228 elapsed=108s eta=562s
+[gpu0] 380/2228 elapsed=114s eta=555s
+[gpu1] 380/2227 elapsed=113s eta=551s
+[gpu0] 400/2228 elapsed=119s eta=546s
+[gpu1] 400/2227 elapsed=119s eta=542s
+[gpu0] 420/2228 elapsed=125s eta=537s
+[gpu1] 420/2227 elapsed=124s eta=534s
+[gpu0] 440/2228 elapsed=130s eta=529s
+[gpu1] 440/2227 elapsed=130s eta=526s
+[gpu0] 460/2228 elapsed=135s eta=520s
+[gpu1] 460/2227 elapsed=135s eta=519s
+[gpu0] 480/2228 elapsed=141s eta=513s
+[gpu1] 480/2227 elapsed=141s eta=513s
+[gpu0] 500/2228 elapsed=147s eta=508s
+[gpu1] 500/2227 elapsed=147s eta=507s
+[gpu0] 520/2228 elapsed=153s eta=502s
+[gpu1] 520/2227 elapsed=153s eta=501s
+[gpu0] 540/2228 elapsed=159s eta=496s
+[gpu1] 540/2227 elapsed=159s eta=495s
+[gpu0] 560/2228 elapsed=165s eta=491s
+[gpu1] 560/2227 elapsed=164s eta=490s
+[gpu0] 580/2228 elapsed=171s eta=485s
+[gpu1] 580/2227 elapsed=170s eta=483s
+[gpu0] 600/2228 elapsed=176s eta=479s
+[gpu1] 600/2227 elapsed=176s eta=477s
+[gpu0] 620/2228 elapsed=182s eta=473s
+[gpu1] 620/2227 elapsed=182s eta=472s
+[gpu0] 640/2228 elapsed=188s eta=467s
+[gpu1] 640/2227 elapsed=188s eta=466s
+[gpu0] 660/2228 elapsed=194s eta=462s
+[gpu1] 660/2227 elapsed=194s eta=460s
+[gpu0] 680/2228 elapsed=200s eta=456s
+[gpu1] 680/2227 elapsed=200s eta=454s
+[gpu0] 700/2228 elapsed=206s eta=450s
+[gpu1] 700/2227 elapsed=206s eta=449s
+[gpu0] 720/2228 elapsed=212s eta=444s
+[gpu1] 720/2227 elapsed=212s eta=443s
+[gpu0] 740/2228 elapsed=218s eta=438s
+[gpu1] 740/2227 elapsed=217s eta=437s
+[gpu0] 760/2228 elapsed=224s eta=432s
+[gpu1] 760/2227 elapsed=223s eta=431s
+[gpu0] 780/2228 elapsed=230s eta=427s
+[gpu1] 780/2227 elapsed=229s eta=425s
+[gpu0] 800/2228 elapsed=236s eta=421s
+[gpu1] 800/2227 elapsed=235s eta=419s
+[gpu1] 820/2227 elapsed=241s eta=413s
+[gpu0] 820/2228 elapsed=242s eta=415s
+[gpu1] 840/2227 elapsed=247s eta=408s
+[gpu0] 840/2228 elapsed=248s eta=409s
+[gpu1] 860/2227 elapsed=253s eta=402s
+[gpu0] 860/2228 elapsed=254s eta=403s
+[gpu1] 880/2227 elapsed=259s eta=396s
+[gpu0] 880/2228 elapsed=260s eta=398s
+[gpu1] 900/2227 elapsed=265s eta=390s[gpu0] 900/2228 elapsed=266s eta=392s
+
+[gpu1] 920/2227 elapsed=271s eta=385s
+[gpu0] 920/2228 elapsed=272s eta=386s
+[gpu1] 940/2227 elapsed=277s eta=379s
+[gpu0] 940/2228 elapsed=278s eta=380s
+[gpu0] 960/2228 elapsed=284s eta=375s
+[gpu1] 960/2227 elapsed=283s eta=373s
+[gpu1] 980/2227 elapsed=289s eta=367s
+[gpu0] 980/2228 elapsed=290s eta=369s
+[gpu0] 1000/2228 elapsed=296s eta=363s
+[gpu1] 1000/2227 elapsed=295s eta=362s
+[gpu0] 1020/2228 elapsed=301s eta=357s
+[gpu1] 1020/2227 elapsed=301s eta=356s
+[gpu1] 1040/2227 elapsed=307s eta=350s
+[gpu0] 1040/2228 elapsed=307s eta=351s
+[gpu1] 1060/2227 elapsed=312s eta=344s
+[gpu0] 1060/2228 elapsed=313s eta=345s
+[gpu1] 1080/2227 elapsed=318s eta=338s
+[gpu0] 1080/2228 elapsed=319s eta=339s
+[gpu1] 1100/2227 elapsed=324s eta=332s
+[gpu0] 1100/2228 elapsed=325s eta=333s
+[gpu1] 1120/2227 elapsed=330s eta=326s
+[gpu0] 1120/2228 elapsed=331s eta=327s
+[gpu1] 1140/2227 elapsed=336s eta=320s
+[gpu0] 1140/2228 elapsed=337s eta=321s
+[gpu1] 1160/2227 elapsed=342s eta=314s
+[gpu0] 1160/2228 elapsed=343s eta=315s
+[gpu1] 1180/2227 elapsed=348s eta=308s
+[gpu0] 1180/2228 elapsed=349s eta=310s
+[gpu1] 1200/2227 elapsed=353s eta=302s
+[gpu0] 1200/2228 elapsed=354s eta=304s
+[gpu1] 1220/2227 elapsed=359s eta=297s
+[gpu0] 1220/2228 elapsed=360s eta=298s
+[gpu1] 1240/2227 elapsed=365s eta=291s
+[gpu0] 1240/2228 elapsed=366s eta=292s
+[gpu1] 1260/2227 elapsed=371s eta=285s
+[gpu0] 1260/2228 elapsed=372s eta=286s
+[gpu1] 1280/2227 elapsed=377s eta=279s
+[gpu0] 1280/2228 elapsed=378s eta=280s
+[gpu1] 1300/2227 elapsed=383s eta=273s
+[gpu0] 1300/2228 elapsed=384s eta=274s
+[gpu1] 1320/2227 elapsed=389s eta=267s
+[gpu0] 1320/2228 elapsed=390s eta=268s
+[gpu1] 1340/2227 elapsed=395s eta=261s
+[gpu0] 1340/2228 elapsed=396s eta=262s
+[gpu1] 1360/2227 elapsed=400s eta=255s
+[gpu0] 1360/2228 elapsed=402s eta=256s
+[gpu1] 1380/2227 elapsed=406s eta=249s
+[gpu0] 1380/2228 elapsed=407s eta=250s
+[gpu1] 1400/2227 elapsed=412s eta=243s
+[gpu0] 1400/2228 elapsed=413s eta=244s
+[gpu1] 1420/2227 elapsed=418s eta=237s
+[gpu0] 1420/2228 elapsed=419s eta=238s
+[gpu1] 1440/2227 elapsed=424s eta=232s
+[gpu0] 1440/2228 elapsed=425s eta=233s
+[gpu1] 1460/2227 elapsed=430s eta=226s
+[gpu0] 1460/2228 elapsed=431s eta=227s
+[gpu1] 1480/2227 elapsed=436s eta=220s
+[gpu0] 1480/2228 elapsed=437s eta=221s
+[gpu1] 1500/2227 elapsed=441s eta=214s
+[gpu0] 1500/2228 elapsed=443s eta=215s
+[gpu1] 1520/2227 elapsed=447s eta=208s
+[gpu0] 1520/2228 elapsed=449s eta=209s
+[gpu1] 1540/2227 elapsed=453s eta=202s
+[gpu0] 1540/2228 elapsed=455s eta=203s
+[gpu1] 1560/2227 elapsed=459s eta=196s
+[gpu0] 1560/2228 elapsed=461s eta=197s
+[gpu1] 1580/2227 elapsed=465s eta=190s
+[gpu0] 1580/2228 elapsed=467s eta=191s
+[gpu1] 1600/2227 elapsed=471s eta=184s
+[gpu0] 1600/2228 elapsed=472s eta=185s
+[gpu1] 1620/2227 elapsed=476s eta=179s
+[gpu0] 1620/2228 elapsed=478s eta=179s
+[gpu1] 1640/2227 elapsed=482s eta=173s
+[gpu0] 1640/2228 elapsed=484s eta=174s
+[gpu1] 1660/2227 elapsed=488s eta=167s
+[gpu0] 1660/2228 elapsed=490s eta=168s
+[gpu1] 1680/2227 elapsed=494s eta=161s
+[gpu0] 1680/2228 elapsed=496s eta=162s
+[gpu1] 1700/2227 elapsed=500s eta=155s
+[gpu0] 1700/2228 elapsed=502s eta=156s
+[gpu1] 1720/2227 elapsed=506s eta=149s
+[gpu0] 1720/2228 elapsed=508s eta=150s
+[gpu1] 1740/2227 elapsed=512s eta=143s
+[gpu0] 1740/2228 elapsed=514s eta=144s
+[gpu1] 1760/2227 elapsed=518s eta=138s
+[gpu0] 1760/2228 elapsed=520s eta=138s
+[gpu1] 1780/2227 elapsed=524s eta=132s
+[gpu0] 1780/2228 elapsed=526s eta=132s
+[gpu1] 1800/2227 elapsed=530s eta=126s
+[gpu0] 1800/2228 elapsed=532s eta=126s
+[gpu1] 1820/2227 elapsed=536s eta=120s
+[gpu0] 1820/2228 elapsed=538s eta=121s
+[gpu1] 1840/2227 elapsed=542s eta=114s
+[gpu0] 1840/2228 elapsed=544s eta=115s
+[gpu1] 1860/2227 elapsed=548s eta=108s
+[gpu0] 1860/2228 elapsed=549s eta=109s
+[gpu1] 1880/2227 elapsed=553s eta=102s
+[gpu0] 1880/2228 elapsed=555s eta=103s
+[gpu1] 1900/2227 elapsed=558s eta=96s
+[gpu0] 1900/2228 elapsed=560s eta=97s
+[gpu1] 1920/2227 elapsed=564s eta=90s
+[gpu0] 1920/2228 elapsed=565s eta=91s
+[gpu1] 1940/2227 elapsed=569s eta=84s
+[gpu0] 1940/2228 elapsed=571s eta=85s
+[gpu1] 1960/2227 elapsed=575s eta=78s
+[gpu0] 1960/2228 elapsed=576s eta=79s
+[gpu1] 1980/2227 elapsed=581s eta=72s
+[gpu0] 1980/2228 elapsed=582s eta=73s
+[gpu1] 2000/2227 elapsed=587s eta=67s
+[gpu0] 2000/2228 elapsed=588s eta=67s
+[gpu1] 2020/2227 elapsed=593s eta=61s
+[gpu0] 2020/2228 elapsed=594s eta=61s
+[gpu1] 2040/2227 elapsed=599s eta=55s
+[gpu0] 2040/2228 elapsed=600s eta=55s
+[gpu1] 2060/2227 elapsed=605s eta=49s
+[gpu0] 2060/2228 elapsed=606s eta=49s
+[gpu1] 2080/2227 elapsed=611s eta=43s
+[gpu0] 2080/2228 elapsed=612s eta=44s
+[gpu1] 2100/2227 elapsed=617s eta=37s
+[gpu0] 2100/2228 elapsed=618s eta=38s
+[gpu1] 2120/2227 elapsed=623s eta=31s
+[gpu0] 2120/2228 elapsed=624s eta=32s
+[gpu1] 2140/2227 elapsed=628s eta=26s
+[gpu0] 2140/2228 elapsed=630s eta=26s
+[gpu1] 2160/2227 elapsed=634s eta=20s
+[gpu0] 2160/2228 elapsed=635s eta=20s
+[gpu1] 2180/2227 elapsed=640s eta=14s
+[gpu0] 2180/2228 elapsed=641s eta=14s
+[gpu1] 2200/2227 elapsed=646s eta=8s
+[gpu0] 2200/2228 elapsed=647s eta=8s
+[gpu1] 2220/2227 elapsed=652s eta=2s
+[gpu0] 2220/2228 elapsed=653s eta=2s
+[gpu1] 2227/2227 elapsed=654s eta=0s
+{'phase': 'worker_done', 'rank': 1, 'n_pred': 2227}
+[gpu0] 2228/2228 elapsed=656s eta=0s
+{'phase': 'worker_done', 'rank': 0, 'n_pred': 2228}
+{
+  "json": "/mnt/data/LuSNAR_Seg/official_split_compare/protocol_study/results/r2_stock_nophoto_nodrop_s42/stock_split_eval_20261201_022858.json",
+  "report": "/mnt/data/LuSNAR_Seg/official_split_compare/protocol_study/results/r2_stock_nophoto_nodrop_s42/stock_split_eval_20261201_022858.md",
+  "pooled_mIoU": 0.9027247887914017,
+  "scene_mean": 0.9013826281268079,
+  "wall_s": 659.1
+}
